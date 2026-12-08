@@ -1,0 +1,63 @@
+---
+title: "CMP: watch the surface become flat"
+---
+
+import { CmpLesson, LessonStep, LessonAction } from '../../../../components/cmp/lesson'
+
+# CMP: watch the surface become flat
+
+<CmpLesson>
+<LessonStep id="machine" number={1} title="The machine">
+
+The wafer is held beneath the carrier head with its working face down against the pad. The gold close-up shows that same working surface, flipped and enlarged. Layer thickness and surface relief are exaggerated.
+
+<LessonAction action="head">Find the carrier head</LessonAction>
+
+Drag to rotate or select a part. Disable camera following to keep your own viewpoint.
+
+</LessonStep>
+<LessonStep id="contact" number={2} title="Contact comes first">
+
+Open the carrier-head section to see the membrane, wafer and retaining ring. Pressure is transmitted from the back of the wafer.
+
+<LessonAction action="contact">Show the contact section</LessonAction>
+
+Start the demonstration and lift the head. New removal stops; the surface already produced stays. Lowering the head continues from that state.
+
+<LessonAction action="lift">Lift or lower the head</LessonAction>
+
+</LessonStep>
+<LessonStep id="motion" number={3} title="Change the conditions">
+
+Pressure and RPM change future accumulated removal, without recalculating the past. The rotation centers are offset, so equal RPM can still produce relative slip.
+
+<LessonAction action="run">Start or pause</LessonAction>
+
+Stop both rotations to stop relative motion. Turning off slurry also pauses new removal in this wet teaching model; dry friction is not simulated.
+
+<LessonAction action="slurry">Toggle slurry</LessonAction>
+
+</LessonStep>
+<LessonStep id="surface" number={4} title="Read one surface">
+
+The gold line is the current height profile; the dashed line preserves the original profile along the same section. The model preferentially lowers peaks.
+
+<LessonAction action="surface">Inspect the surface</LessonAction>
+
+Move the probe with the slider. The 3D point and curve read the same height field. Values are relative and cannot be converted into real thickness or removal rate.
+
+</LessonStep>
+<LessonStep id="history" number={5} title="Pause, review, continue">
+
+Pause to preserve the current state. The history slider replays states recorded during this experiment; its time is demonstration time.
+
+<LessonAction action="pause">Pause here</LessonAction>
+
+Resuming at an earlier point replaces the old future with a new continuation. Reset clears this experiment. Visible motion alone does not mean material is being removed.
+
+<LessonAction action="rewind">Return to the start</LessonAction>
+
+<LessonAction action="resume">Continue from here</LessonAction>
+
+</LessonStep>
+</CmpLesson>

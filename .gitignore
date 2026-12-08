@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+public/_pagefind/
+.env*
+!.env.example
+artifacts/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/config.local.json
+.DS_Store

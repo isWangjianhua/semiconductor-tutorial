@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T08:55:47.231653Z",
+  "title": "Design System: 半导体制造概论 · Nextra Docs",
+  "extensions": {
+    "colorMeta": {
+      "native-primary-light": {
+        "role": "primary",
+        "displayName": "native-primary-light",
+        "canonical": "hsl(212 100% 45%)",
+        "tonalRamp": [
+          "hsl(212 100% 32%)",
+          "hsl(212 100% 39%)",
+          "hsl(212 100% 45%)",
+          "hsl(212 100% 50%)",
+          "hsl(212 100% 66%)",
+          "hsl(212 100% 77%)",
+          "hsl(212 100% 86%)",
+          "hsl(212 100% 94%)"
+        ]
+      },
+      "native-primary-dark": {
+        "role": "primary",
+        "displayName": "native-primary-dark",
+        "canonical": "hsl(204 100% 55%)",
+        "tonalRamp": [
+          "hsl(204 100% 42%)",
+          "hsl(204 100% 49%)",
+          "hsl(204 100% 55%)",
+          "hsl(204 100% 60%)",
+          "hsl(204 100% 76%)",
+          "hsl(204 100% 87%)",
+          "hsl(204 100% 96%)",
+          "hsl(204 100% 104%)"
+        ]
+      },
+      "native-background-light": {
+        "role": "neutral",
+        "displayName": "native-background-light",
+        "canonical": "rgb(250,250,250)",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "native-background-dark": {
+        "role": "neutral",
+        "displayName": "native-background-dark",
+        "canonical": "rgb(17,17,17)",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "native-body-light": {
+        "role": "neutral",
+        "displayName": "native-body-light",
+        "canonical": "oklch(37.2% 0.044 257.287)",
+        "tonalRamp": [
+          "oklch(15% 0.0440 257.287)",
+          "oklch(26% 0.0440 257.287)",
+          "oklch(38% 0.0440 257.287)",
+          "oklch(50% 0.0440 257.287)",
+          "oklch(62% 0.0440 257.287)",
+          "oklch(74% 0.0440 257.287)",
+          "oklch(86% 0.0440 257.287)",
+          "oklch(95% 0.0440 257.287)"
+        ]
+      },
+      "native-body-dark": {
+        "role": "neutral",
+        "displayName": "native-body-dark",
+        "canonical": "oklch(92.9% 0.013 255.508)",
+        "tonalRamp": [
+          "oklch(15% 0.0130 255.508)",
+          "oklch(26% 0.0130 255.508)",
+          "oklch(38% 0.0130 255.508)",
+          "oklch(50% 0.0130 255.508)",
+          "oklch(62% 0.0130 255.508)",
+          "oklch(74% 0.0130 255.508)",
+          "oklch(86% 0.0130 255.508)",
+          "oklch(95% 0.0130 255.508)"
+        ]
+      },
+      "native-heading-light": {
+        "role": "neutral",
+        "displayName": "native-heading-light",
+        "canonical": "oklch(20.8% 0.042 265.755)",
+        "tonalRamp": [
+          "oklch(15% 0.0420 265.755)",
+          "oklch(26% 0.0420 265.755)",
+          "oklch(38% 0.0420 265.755)",
+          "oklch(50% 0.0420 265.755)",
+          "oklch(62% 0.0420 265.755)",
+          "oklch(74% 0.0420 265.755)",
+          "oklch(86% 0.0420 265.755)",
+          "oklch(95% 0.0420 265.755)"
+        ]
+      },
+      "native-heading-dark": {
+        "role": "neutral",
+        "displayName": "native-heading-dark",
+        "canonical": "oklch(96.8% 0.007 247.896)",
+        "tonalRamp": [
+          "oklch(15% 0.0070 247.896)",
+          "oklch(26% 0.0070 247.896)",
+          "oklch(38% 0.0070 247.896)",
+          "oklch(50% 0.0070 247.896)",
+          "oklch(62% 0.0070 247.896)",
+          "oklch(74% 0.0070 247.896)",
+          "oklch(86% 0.0070 247.896)",
+          "oklch(95% 0.0070 247.896)"
+        ]
+      },
+      "native-border-light": {
+        "role": "neutral",
+        "displayName": "native-border-light",
+        "canonical": "oklch(92.8% 0.006 264.531)",
+        "tonalRamp": [
+          "oklch(15% 0.0060 264.531)",
+          "oklch(26% 0.0060 264.531)",
+          "oklch(38% 0.0060 264.531)",
+          "oklch(50% 0.0060 264.531)",
+          "oklch(62% 0.0060 264.531)",
+          "oklch(74% 0.0060 264.531)",
+          "oklch(86% 0.0060 264.531)",
+          "oklch(95% 0.0060 264.531)"
+        ]
+      },
+      "native-border-dark": {
+        "role": "neutral",
+        "displayName": "native-border-dark",
+        "canonical": "oklch(26.9% 0 0)",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "native-info-background": {
+        "role": "secondary",
+        "displayName": "native-info-background",
+        "canonical": "oklch(93.2% 0.032 255.585)",
+        "tonalRamp": [
+          "oklch(15% 0.0320 255.585)",
+          "oklch(26% 0.0320 255.585)",
+          "oklch(38% 0.0320 255.585)",
+          "oklch(50% 0.0320 255.585)",
+          "oklch(62% 0.0320 255.585)",
+          "oklch(74% 0.0320 255.585)",
+          "oklch(86% 0.0320 255.585)",
+          "oklch(95% 0.0320 255.585)"
+        ]
+      },
+      "native-info-ink": {
+        "role": "secondary",
+        "displayName": "native-info-ink",
+        "canonical": "oklch(48.8% 0.243 264.376)",
+        "tonalRamp": [
+          "oklch(15% 0.2430 264.376)",
+          "oklch(26% 0.2430 264.376)",
+          "oklch(38% 0.2430 264.376)",
+          "oklch(50% 0.2430 264.376)",
+          "oklch(62% 0.2430 264.376)",
+          "oklch(74% 0.2430 264.376)",
+          "oklch(86% 0.2430 264.376)",
+          "oklch(95% 0.2430 264.376)"
+        ]
+      },
+      "native-tip-background": {
+        "role": "secondary",
+        "displayName": "native-tip-background",
+        "canonical": "oklch(96.2% 0.044 156.743)",
+        "tonalRamp": [
+          "oklch(15% 0.0440 156.743)",
+          "oklch(26% 0.0440 156.743)",
+          "oklch(38% 0.0440 156.743)",
+          "oklch(50% 0.0440 156.743)",
+          "oklch(62% 0.0440 156.743)",
+          "oklch(74% 0.0440 156.743)",
+          "oklch(86% 0.0440 156.743)",
+          "oklch(95% 0.0440 156.743)"
+        ]
+      },
+      "native-tip-ink": {
+        "role": "secondary",
+        "displayName": "native-tip-ink",
+        "canonical": "oklch(52.7% 0.154 150.069)",
+        "tonalRamp": [
+          "oklch(15% 0.1540 150.069)",
+          "oklch(26% 0.1540 150.069)",
+          "oklch(38% 0.1540 150.069)",
+          "oklch(50% 0.1540 150.069)",
+          "oklch(62% 0.1540 150.069)",
+          "oklch(74% 0.1540 150.069)",
+          "oklch(86% 0.1540 150.069)",
+          "oklch(95% 0.1540 150.069)"
+        ]
+      },
+      "course-surface-light": {
+        "role": "neutral",
+        "displayName": "course-surface-light",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-surface-dark": {
+        "role": "neutral",
+        "displayName": "course-surface-dark",
+        "canonical": "#111",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-panel-light": {
+        "role": "neutral",
+        "displayName": "course-panel-light",
+        "canonical": "#fafafa",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-panel-dark": {
+        "role": "neutral",
+        "displayName": "course-panel-dark",
+        "canonical": "#171717",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-ink-light": {
+        "role": "neutral",
+        "displayName": "course-ink-light",
+        "canonical": "#171717",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-ink-dark": {
+        "role": "neutral",
+        "displayName": "course-ink-dark",
+        "canonical": "#ededed",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-muted-light": {
+        "role": "neutral",
+        "displayName": "course-muted-light",
+        "canonical": "#525252",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-muted-dark": {
+        "role": "neutral",
+        "displayName": "course-muted-dark",
+        "canonical": "#a3a3a3",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-border-light": {
+        "role": "neutral",
+        "displayName": "course-border-light",
+        "canonical": "#e5e7eb",
+        "tonalRamp": [
+          "oklch(15% 0.0058 264.531)",
+          "oklch(26% 0.0058 264.531)",
+          "oklch(38% 0.0058 264.531)",
+          "oklch(50% 0.0058 264.531)",
+          "oklch(62% 0.0058 264.531)",
+          "oklch(74% 0.0058 264.531)",
+          "oklch(86% 0.0058 264.531)",
+          "oklch(95% 0.0058 264.531)"
+        ]
+      },
+      "course-border-dark": {
+        "role": "neutral",
+        "displayName": "course-border-dark",
+        "canonical": "#303030",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-hover-light": {
+        "role": "neutral",
+        "displayName": "course-hover-light",
+        "canonical": "#f3f4f6",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-hover-dark": {
+        "role": "neutral",
+        "displayName": "course-hover-dark",
+        "canonical": "#262626",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "course-accent-light": {
+        "role": "primary",
+        "displayName": "course-accent-light",
+        "canonical": "#0066d6",
+        "tonalRamp": [
+          "oklch(15% 0.1899 257.243)",
+          "oklch(26% 0.1899 257.243)",
+          "oklch(38% 0.1899 257.243)",
+          "oklch(50% 0.1899 257.243)",
+          "oklch(62% 0.1899 257.243)",
+          "oklch(74% 0.1899 257.243)",
+          "oklch(86% 0.1899 257.243)",
+          "oklch(95% 0.1899 257.243)"
+        ]
+      },
+      "course-accent-dark": {
+        "role": "primary",
+        "displayName": "course-accent-dark",
+        "canonical": "#38bdf8",
+        "tonalRamp": [
+          "oklch(15% 0.1390 232.661)",
+          "oklch(26% 0.1390 232.661)",
+          "oklch(38% 0.1390 232.661)",
+          "oklch(50% 0.1390 232.661)",
+          "oklch(62% 0.1390 232.661)",
+          "oklch(74% 0.1390 232.661)",
+          "oklch(86% 0.1390 232.661)",
+          "oklch(95% 0.1390 232.661)"
+        ]
+      },
+      "course-error-light": {
+        "role": "secondary",
+        "displayName": "course-error-light",
+        "canonical": "#b91c1c",
+        "tonalRamp": [
+          "oklch(15% 0.1905 27.518)",
+          "oklch(26% 0.1905 27.518)",
+          "oklch(38% 0.1905 27.518)",
+          "oklch(50% 0.1905 27.518)",
+          "oklch(62% 0.1905 27.518)",
+          "oklch(74% 0.1905 27.518)",
+          "oklch(86% 0.1905 27.518)",
+          "oklch(95% 0.1905 27.518)"
+        ]
+      },
+      "course-error-dark": {
+        "role": "secondary",
+        "displayName": "course-error-dark",
+        "canonical": "#f87171",
+        "tonalRamp": [
+          "oklch(15% 0.1661 22.216)",
+          "oklch(26% 0.1661 22.216)",
+          "oklch(38% 0.1661 22.216)",
+          "oklch(50% 0.1661 22.216)",
+          "oklch(62% 0.1661 22.216)",
+          "oklch(74% 0.1661 22.216)",
+          "oklch(86% 0.1661 22.216)",
+          "oklch(95% 0.1661 22.216)"
+        ]
+      },
+      "course-selected-light": {
+        "role": "neutral",
+        "displayName": "course-selected-light",
+        "canonical": "#e0f2fe",
+        "tonalRamp": [
+          "oklch(15% 0.0250 236.824)",
+          "oklch(26% 0.0250 236.824)",
+          "oklch(38% 0.0250 236.824)",
+          "oklch(50% 0.0250 236.824)",
+          "oklch(62% 0.0250 236.824)",
+          "oklch(74% 0.0250 236.824)",
+          "oklch(86% 0.0250 236.824)",
+          "oklch(95% 0.0250 236.824)"
+        ]
+      },
+      "course-selected-dark": {
+        "role": "neutral",
+        "displayName": "course-selected-dark",
+        "canonical": "#112d3d",
+        "tonalRamp": [
+          "oklch(15% 0.0448 236.394)",
+          "oklch(26% 0.0448 236.394)",
+          "oklch(38% 0.0448 236.394)",
+          "oklch(50% 0.0448 236.394)",
+          "oklch(62% 0.0448 236.394)",
+          "oklch(74% 0.0448 236.394)",
+          "oklch(86% 0.0448 236.394)",
+          "oklch(95% 0.0448 236.394)"
+        ]
+      },
+      "course-gold-light": {
+        "role": "secondary",
+        "displayName": "course-gold-light",
+        "canonical": "#a77b33",
+        "tonalRamp": [
+          "oklch(15% 0.1038 76.762)",
+          "oklch(26% 0.1038 76.762)",
+          "oklch(38% 0.1038 76.762)",
+          "oklch(50% 0.1038 76.762)",
+          "oklch(62% 0.1038 76.762)",
+          "oklch(74% 0.1038 76.762)",
+          "oklch(86% 0.1038 76.762)",
+          "oklch(95% 0.1038 76.762)"
+        ]
+      },
+      "course-gold-dark": {
+        "role": "secondary",
+        "displayName": "course-gold-dark",
+        "canonical": "#dfb168",
+        "tonalRamp": [
+          "oklch(15% 0.1057 77.813)",
+          "oklch(26% 0.1057 77.813)",
+          "oklch(38% 0.1057 77.813)",
+          "oklch(50% 0.1057 77.813)",
+          "oklch(62% 0.1057 77.813)",
+          "oklch(74% 0.1057 77.813)",
+          "oklch(86% 0.1057 77.813)",
+          "oklch(95% 0.1057 77.813)"
+        ]
+      },
+      "launcher-background": {
+        "role": "neutral",
+        "displayName": "launcher-background",
+        "canonical": "#262626",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "launcher-border-hover": {
+        "role": "neutral",
+        "displayName": "launcher-border-hover",
+        "canonical": "#404040",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "launcher-ink": {
+        "role": "neutral",
+        "displayName": "launcher-ink",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "oklch(20.5% 0 0)",
+          "oklch(26.9% 0 0)",
+          "oklch(37.1% 0 0)",
+          "oklch(43.9% 0 0)",
+          "oklch(55.6% 0 0)",
+          "oklch(70.8% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(98.5% 0 0)"
+        ]
+      },
+      "cmp-stage": {
+        "role": "neutral",
+        "displayName": "cmp-stage",
+        "canonical": "#25282b",
+        "tonalRamp": [
+          "oklch(15% 0.0070 248.084)",
+          "oklch(26% 0.0070 248.084)",
+          "oklch(38% 0.0070 248.084)",
+          "oklch(50% 0.0070 248.084)",
+          "oklch(62% 0.0070 248.084)",
+          "oklch(74% 0.0070 248.084)",
+          "oklch(86% 0.0070 248.084)",
+          "oklch(95% 0.0070 248.084)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "page-title",
+        "purpose": "原生 h1。"
+      },
+      "section-title": {
+        "displayName": "section-title",
+        "purpose": "原生 h2。"
+      },
+      "subsection-title": {
+        "displayName": "subsection-title",
+        "purpose": "原生 h3。"
+      },
+      "body": {
+        "displayName": "body",
+        "purpose": "原生教材段落，leading-7。"
+      },
+      "navigation": {
+        "displayName": "navigation",
+        "purpose": "原生章树与导航。"
+      },
+      "mono": {
+        "displayName": "mono",
+        "purpose": "原生代码与快捷键。"
+      },
+      "assistant-body": {
+        "displayName": "assistant-body",
+        "purpose": "保留 AI 组件字级；公共静态版不挂载。局部问答消息。"
+      },
+      "assistant-input": {
+        "displayName": "assistant-input",
+        "purpose": "保留 AI 组件字级；公共静态版不挂载。局部问答输入框。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "ai-launcher",
+        "value": "0 6px 20px #00000018",
+        "purpose": "保留组件样式；公共 GitHub Pages 静态版不挂载。问答浮动入口。"
+      },
+      {
+        "name": "ai-panel",
+        "value": "0 12px 36px #00000024",
+        "purpose": "保留组件样式；公共 GitHub Pages 静态版不挂载。问答面板。"
+      },
+      {
+        "name": "native-search-results",
+        "value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+        "purpose": "原生搜索结果 shadow-xl。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "native-state",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "原生状态过渡；侧栏仅过渡宽度，高度随视口立即更新。"
+      },
+      {
+        "name": "native-search",
+        "value": "200ms cubic-bezier(0, 0, 0.2, 1)",
+        "purpose": "原生搜索浮层过渡。"
+      },
+      {
+        "name": "assistant-reveal",
+        "value": "180ms ease-out; translateY(10px) to translateY(0); opacity .65 to 1",
+        "purpose": "保留组件动效；公共 GitHub Pages 静态版不挂载。问答面板入场；降低动态效果时取消。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "native-sm",
+        "value": "640px"
+      },
+      {
+        "name": "native-md",
+        "value": "768px"
+      },
+      {
+        "name": "course-mobile-max",
+        "value": "767px"
+      },
+      {
+        "name": "cmp-stacked-max",
+        "value": "1199px"
+      },
+      {
+        "name": "native-xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Native chapter link",
+      "kind": "nav",
+      "refersTo": "native-chapter-link",
+      "description": "原生章树默认、悬停与当前状态。",
+      "html": "<nav class=\"ds-tree\" aria-label=\"全书章节\"><a class=\"ds-link ds-focus\" href=\"#fundamentals\">第 1 部　基础</a><a class=\"ds-link ds-focus\" href=\"#cmp\" aria-current=\"page\">09　化学机械平坦化</a></nav>",
+      "css": ".ds-tree{display:grid;gap:4px;font-family:var(--x-font-sans,system-ui,sans-serif)}.ds-link{display:flex;border-radius:4px;padding:6px 8px;font-size:14px;line-height:20px;text-decoration:none;color:var(--x-color-gray-600,oklch(44.6% .03 256.802));transition:color 150ms cubic-bezier(.4,0,.2,1),background-color 150ms cubic-bezier(.4,0,.2,1)}.ds-link:hover{background:var(--x-color-gray-100,oklch(96.7% .003 264.542));color:var(--x-color-gray-900,oklch(21% .034 264.665))}.ds-link[aria-current=page]{background:var(--x-color-primary-100,hsl(212 100% 94%));color:var(--x-color-primary-800,hsl(212 100% 32%));font-weight:600}:host-context(.dark) .ds-link{color:var(--x-color-neutral-400,oklch(70.8% 0 0))}:host-context(.dark) .ds-link:hover{background:color-mix(in oklab,var(--x-color-primary-100,hsl(204 100% 104%)) 5%,transparent);color:var(--x-color-gray-50,oklch(98.5% .002 247.839))}:host-context(.dark) .ds-link[aria-current=page]{background:color-mix(in oklab,var(--x-color-primary-400,hsl(204 100% 76%)) 10%,transparent);color:var(--x-color-primary-600,hsl(204 100% 55%))}.ds-focus:focus-visible{outline:none;box-shadow:0 0 0 1px var(--x-color-primary-300,hsl(212 100% 77%)),0 0 0 3px var(--x-color-primary-200,hsl(212 100% 86%))}:host-context(.dark) .ds-focus:focus-visible{box-shadow:0 0 0 1px var(--x-color-primary-700,hsl(204 100% 49%)),0 0 0 3px var(--x-color-primary-800,hsl(204 100% 42%))}"
+    },
+    {
+      "name": "Native search",
+      "kind": "input",
+      "refersTo": "native-search",
+      "description": "模板搜索框的静态样式预览，不包含 Pagefind 运行时。",
+      "html": "<input class=\"ds-search ds-focus\" type=\"search\" aria-label=\"搜索教程\" placeholder=\"搜索教程…\"/>",
+      "css": ".ds-search{width:16rem;max-width:100%;padding:8px 12px;border:0;border-radius:8px;background:rgb(0 0 0 / .05);color:var(--x-color-gray-900,oklch(21% .034 264.665));font:14px/1.25 var(--x-font-sans,system-ui,sans-serif);transition:all 150ms cubic-bezier(.4,0,.2,1)}.ds-search::placeholder{color:var(--x-color-gray-600,oklch(44.6% .03 256.802))}.ds-search:focus{background:transparent}:host-context(.dark) .ds-search{background:color-mix(in oklab,var(--x-color-gray-50,oklch(98.5% .002 247.839)) 10%,transparent);color:var(--x-color-gray-300,oklch(87.2% .01 258.338))}:host-context(.dark) .ds-search::placeholder{color:var(--x-color-gray-400,oklch(70.7% .022 261.325))}:host-context(.dark) .ds-search:focus{background:transparent}@media(max-width:767px){.ds-search{width:100%;font-size:16px}}.ds-focus:focus-visible{outline:none;box-shadow:0 0 0 1px var(--x-color-primary-300,hsl(212 100% 77%)),0 0 0 3px var(--x-color-primary-200,hsl(212 100% 86%))}:host-context(.dark) .ds-focus:focus-visible{box-shadow:0 0 0 1px var(--x-color-primary-700,hsl(204 100% 49%)),0 0 0 3px var(--x-color-primary-800,hsl(204 100% 42%))}"
+    },
+    {
+      "name": "Experiment entry",
+      "kind": "card",
+      "refersTo": "experiment-entry",
+      "description": "第 9 章局部实验入口，标题上方不再保留重复小标签。",
+      "html": "<a class=\"ds-entry\" href=\"#cmp-experiment\"><div><strong>在同一台机台上，看表面如何变平</strong><p>改变接触与运动条件，对照三维工作面和高度曲线。</p></div><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-entry{display:flex;justify-content:space-between;align-items:center;gap:24px;border:1px solid var(--course-border,#e5e7eb);border-radius:8px;background:var(--course-panel,#fafafa);padding:20px 24px;margin:28px 0;color:var(--course-ink,#171717);text-decoration:none;font-family:var(--x-font-sans,system-ui,sans-serif)}.ds-entry:hover{background:var(--course-hover,#f3f4f6)}.ds-entry strong{font-size:17px;font-weight:600}.ds-entry p{font-size:14px;line-height:1.7;margin:8px 0 0;color:var(--course-muted,#525252)}.ds-entry>svg{flex-shrink:0;color:var(--course-accent,#0066d6)}@media(max-width:767px){.ds-entry{padding:18px}.ds-entry strong{font-size:16px}}"
+    },
+    {
+      "name": "AI launcher",
+      "kind": "button",
+      "refersTo": "ai-launcher",
+      "description": "保留的右下角浮动入口组件；公共 GitHub Pages 静态版不挂载。此样式标本仅移除固定定位。",
+      "html": "<button class=\"ds-launcher ds-focus\" type=\"button\" aria-expanded=\"false\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14v12H9l-4 4V4Zm4 4h6M9 12h4\"/></svg><span>AI 问答</span></button>",
+      "css": ".ds-launcher{display:flex;align-items:center;gap:9px;min-height:48px;padding:12px 18px;border:1px solid #404040;border-radius:999px;background:#262626;color:#fff;font:14px var(--x-font-sans,system-ui,sans-serif);cursor:pointer;box-shadow:0 6px 20px #00000018}.ds-launcher:hover,.ds-launcher[aria-expanded=true]{background:#404040}@media(max-width:767px){.ds-launcher{min-height:46px;padding:11px 16px;font-size:13px}}.ds-focus:focus-visible{outline:2px solid var(--course-accent,#0066d6);outline-offset:3px}"
+    },
+    {
+      "name": "AI question",
+      "kind": "input",
+      "refersTo": "ai-question",
+      "description": "保留的局部问答输入组件，带显式标签和三行初始高度；公共 GitHub Pages 静态版不挂载。",
+      "html": "<label class=\"ds-label\" for=\"ds-question\">关于这一节，你想问什么？</label><textarea class=\"ds-question ds-focus\" id=\"ds-question\" rows=\"3\" maxlength=\"4000\" placeholder=\"例如：这一章和前一章有什么联系？\"></textarea>",
+      "css": ".ds-label{display:block;font:12px var(--x-font-sans,system-ui,sans-serif);margin-bottom:8px;color:var(--course-ink,#171717)}.ds-question{display:block;width:100%;resize:none;border:1px solid var(--course-border,#e5e7eb);border-radius:7px;background:var(--course-surface,#fff);color:var(--course-ink,#171717);padding:10px 12px;font:13px/1.7 var(--x-font-sans,system-ui,sans-serif);caret-color:var(--course-accent,#0066d6)}.ds-question::placeholder{color:var(--course-muted,#525252)}.ds-focus:focus-visible{outline:2px solid var(--course-accent,#0066d6);outline-offset:3px}"
+    },
+    {
+      "name": "AI submit",
+      "kind": "button",
+      "refersTo": "ai-submit",
+      "description": "保留组件的发送与未连接服务时的禁用状态；公共 GitHub Pages 静态版不挂载，样式预览不发送请求。",
+      "html": "<div class=\"ds-submit-examples\"><button class=\"ds-submit ds-focus\" type=\"button\">发送问题<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button><button class=\"ds-submit ds-focus\" type=\"button\" disabled>发送问题<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button></div>",
+      "css": ".ds-submit-examples{display:flex;gap:12px;align-items:center}.ds-submit{display:flex;align-items:center;gap:8px;padding:8px 12px;min-height:36px;border:0;border-radius:6px;background:var(--course-accent,#0066d6);color:#fff;font:12px var(--x-font-sans,system-ui,sans-serif);white-space:nowrap;cursor:pointer}.ds-submit>svg{width:15px;height:15px}:host-context(.dark) .ds-submit{color:#0b1720}.ds-submit:disabled{background:var(--course-hover,#f3f4f6);color:var(--course-muted,#525252);cursor:default}.ds-focus:focus-visible{outline:2px solid var(--course-accent,#0066d6);outline-offset:3px}"
+    },
+    {
+      "name": "CMP step",
+      "kind": "chip",
+      "refersTo": "cmp-step",
+      "description": "实验五段连续步骤的当前状态。",
+      "html": "<nav class=\"ds-steps\" aria-label=\"实验步骤\"><button class=\"ds-step ds-focus\" type=\"button\"><span>3</span><span>比较运动</span></button><button class=\"ds-step ds-focus\" type=\"button\" aria-current=\"step\"><span>4</span><span>读取表面</span></button><button class=\"ds-step ds-focus\" type=\"button\"><span>5</span><span>理解边界</span></button></nav>",
+      "css": ".ds-steps{display:flex;gap:3px;border-top:1px solid var(--course-border,#e5e7eb);padding:8px}.ds-step{display:flex;align-items:center;justify-content:center;flex:1;min-width:0;gap:5px;padding:6px 4px;border:0;border-radius:5px;background:transparent;color:var(--course-muted,#525252);font:10px/1.75 var(--x-font-sans,system-ui,sans-serif);white-space:nowrap;cursor:pointer}.ds-step>span:first-child{font-variant-numeric:tabular-nums}.ds-step>span:last-child{overflow:hidden;text-overflow:ellipsis;min-width:0}.ds-step[aria-current=step]{background:var(--course-selected,#e0f2fe);color:var(--course-accent,#0066d6);font-weight:600}.ds-step:hover{background:var(--course-hover,#f3f4f6)}@media(max-width:767px){.ds-step{padding:6px;font-size:11px;min-height:32px}.ds-step>span:last-child{display:none}}.ds-focus:focus-visible{outline:2px solid var(--course-accent,#0066d6);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Nextra Docs",
+    "overview": "这是一套沿用 Nextra Docs 原生模板的教材阅读系统。系统字体、中性背景、蓝色阅读状态、细分隔线与三栏结构直接来自安装的 Nextra / Docs Theme（4.6.1）；本文件记录已完成的实现，不建立另一套视觉概念。五种语言共用同一排版和导航规则。\n\n第 9 章 CMP 实验是已挂载的局部工具。AI 问答的样式与组件继续保留，但公共 GitHub Pages 静态版不挂载 Ask AI 入口或面板；`app/[lang]/layout.jsx` 已移除挂载，`server/assistant-route.js` 仅归档，不发布问答接口。`--course-*` 仍限定于这些局部扩展及其入口、来源标注，不是正文主题变量。原三维机台的白色涂层、金色工作面与石墨舞台只属于实验场景。本站不新增装饰性栅格图片。",
+    "keyCharacteristics": [
+      "原生 Nextra 字体、正文、导航与系统/浅色/深色主题。",
+      "章节树、阅读栏与本章目录形成可折叠的文档框架。",
+      "中性界面以蓝色标示链接、当前位置和键盘焦点。",
+      "章节内 CMP 实验保留原有视觉；AI 工具规范保留，公共静态版不挂载。"
+    ],
+    "rules": [
+      {
+        "name": "The Native Ownership Rule",
+        "body": "让 Nextra 控制文档主题、文字和布局；新增 `--course-*` 用途必须留在局部工具边界内。",
+        "section": "colors"
+      },
+      {
+        "name": "The Inherited Type Rule",
+        "body": "正文优先使用原生 MDX 组件；局部工具的字号规则不提升为全站标题或段落规则。",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** 让 Nextra 原生组件管理正文、导航、搜索和系统/浅色/深色主题。",
+      "**Do** 把 `--course-*` 限定到问答、实验及其局部入口与来源标注。",
+      "**Do** 在五种语言中保留同一层级、自然换行与连续前后阅读导航。",
+      "**Do** 为自定义交互保留可见键盘焦点、真实连接状态和降低动态效果分支。",
+      "**Do** 将 CMP 的材质、金色高度线和相对教学读数限制在第 9 章实验。"
+    ],
+    "donts": [
+      "**Don't** 恢复纸色底、绿灰正文、Manrope、强制浅色或覆盖原生阅读宽度的全站样式。",
+      "**Don't** 将原生 Know-how 绿色语义提示误认成全局绿色主题，或删除其模板语义。",
+      "**Don't** 在实验入口标题上方重新加入小标签或眉题。",
+      "**Don't** 把 AI 移回顶栏，或把未连接的接口展示为已完成的模型回答。",
+      "**Don't** 用新增装饰图片替代真实教材内容或原书尚未提供的图示。"
+    ]
+  }
+}

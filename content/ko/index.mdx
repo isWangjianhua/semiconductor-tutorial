@@ -1,0 +1,177 @@
+---
+title: "반도체 제조 입문"
+---
+
+# 반도체 제조 입문
+
+웨이퍼 한 장을 따라 모래에서 칩까지의 여정을 걸어 봅니다
+
+
+## 이 책은 무엇을 다루나요
+
+손톱만 한 칩 하나에 수십억 개의 트랜지스터가 들어 있습니다. 이 트랜지스터는 모두 얇은 실리콘 웨이퍼 위에서, 수백에서 천 개가 넘는 공정을 몇 달에 걸쳐 거치며 '만들어진' 것입니다.
+
+이 책은 **웨이퍼 한 장**을 따라갑니다. 모래에서 출발해 팹(반도체 공장) 안을 한 단계씩 지나며 리소그래피, 박막, 식각, 이온 주입, 연마, 금속 배선을 거치고, 테스트와 패키징을 지나 마침내 스마트폰과 컴퓨터에 들어가는 칩이 되기까지의 과정을 따라갑니다.
+
+어려운 물리와 수식은 다루지 않고, 다음 세 가지에 집중합니다.
+
+- **공정 흐름**: 각 단계가 무엇을 하는지, 왜 그렇게 하는지, 왜 그 순서인지.
+- **용어**: 영어와 중국어 이름, 그리고 팹 안에서 실제로 어떻게 쓰이는지.
+- **노하우**: 교과서에는 잘 나오지 않지만 현장에서는 반드시 마주치는 것들.
+
+## 이런 분께 추천합니다
+
+- 칩이 어떻게 만들어지는지 알고 싶은 이공계 독자. 예를 들어 소프트웨어, 펌웨어, 전기전자 엔지니어와 학생.
+- 반도체 업계에 들어갈 준비를 하며, 제조 흐름과 현장 용어를 먼저 익히고 싶은 신입.
+- 이미 업계에서 일하고 있지만 자기 담당 분야만 잘 알고, 전체 그림을 보고 싶은 분.
+
+반도체 물리나 화학 배경 지식은 필요 없습니다. 고등학교 수준의 과학 지식이면 충분합니다.
+
+## 각 장에 있는 세 가지 길잡이
+
+| 표시 | 내용 |
+|---|---|
+| 📍 웨이퍼의 현재 위치 | 웨이퍼가 여정의 어느 단계에 있는지, 앞뒤 단계는 무엇인지 |
+| 📖 용어 상자 | 정의, 현장에서 쓰는 법, 관련 용어, 흔한 혼동 |
+| 🔧 노하우 상자 | 현장의 방법과, 왜 그렇게 하는지, 안 하면 어떻게 되는지 |
+
+예를 들어 제5장 '리소그래피'의 노하우 상자는 이렇습니다.
+
+<BookNote kind="practice" title={"노하우｜리소그래피는 '다시 할 수 있는' 마지막 기회"}>
+
+- **상황**: 검사에서 패턴 크기나 정렬이 규격을 벗어났다.
+- **방법**: 감광액을 모두 벗겨 내고 다시 도포하고 노광한다. 이를 **리워크**라고 한다.
+- **이유**: 이 시점에서는 웨이퍼 위에 감광액 한 층만 올라가 있을 뿐, 아래 재료는 아직 건드리지 않았다.
+- **안 하면 어떻게 되나**: 식각으로 넘어가면 잘못된 패턴이 재료에 영구히 새겨져, 웨이퍼를 폐기해야 할 수도 있다.
+
+</BookNote>
+
+
+## 전체 지도
+
+```mermaid
+flowchart LR
+    S["모래"] --> W["빈 웨이퍼<br>제3장"]
+    subgraph FAB["팹（제4～19장）"]
+        M["공정 모듈<br>제4～11장"] --> Q["계측과 제어<br>제16～19장"]
+        Q -- "다음 층으로" --> M
+    end
+    W --> M
+    Q --> T["웨이퍼 테스트<br>제20장"]
+    T --> P["패키징<br>제21～22장"]
+    P --> F["최종 테스트<br>제23장"]
+    F --> C["칩 출하"]
+```
+
+팹 안에서 웨이퍼는 '재료 증착, 리소그래피로 패턴 형성, 식각 또는 이온 주입, 세정, 계측'이라는 루프를 계속 반복하며 한 층씩 쌓아 올려집니다. 제12～15장에서는 이 모듈들을 하나의 흐름으로 연결하고, 제24장과 제25장에서는 공장 시스템과 펌웨어의 관점에서 여정 전체를 다시 살펴봅니다.
+
+
+## 목차
+
+### 제0부 시작하기 전에
+
+| 장 | 내용 |
+|---|---|
+| [제0장 반도체 제조의 전체 그림](/ko/course/0-before-you-start/00-overview/) | 칩이 설계에서 출하까지 거치는 여정과 산업의 분업 |
+| [제1장 팹은 어떻게 돌아가는가](/ko/course/0-before-you-start/01-how-a-fab-works/) | 클린룸, 자동 반송, 장비, 유틸리티, 팹에서 일하는 사람들 |
+
+### 제1부 기초
+
+| 장 | 내용 |
+|---|---|
+| [제2장 물리에서 트랜지스터까지](/ko/course/1-fundamentals/02-transistor-basics/) | 반도체, 도핑, MOSFET, CMOS를 제조에 필요한 만큼만 |
+| [제3장 모래에서 웨이퍼까지](/ko/course/1-fundamentals/03-sand-to-wafer/) | 정제, 결정 성장, 절단, 연마로 완벽한 빈 웨이퍼 만들기 |
+
+### 제2부 공정 모듈
+
+| 장 | 내용 |
+|---|---|
+| [제4장 팹의 7개 모듈](/ko/course/2-process-modules/04-fab-modules/) | PH, DF, TF, ET, IMP, CMP, WET의 분담과 퍼니스가 맡는 공정 |
+| [제5장 리소그래피](/ko/course/2-process-modules/05-lithography/) | 마스크, 감광액, 노광 장비로 회로를 웨이퍼에 '인쇄'하기 |
+| [제6장 박막](/ko/course/2-process-modules/06-thin-films/) | 열산화, CVD, PVD, ALD, 에피택시 |
+| [제7장 식각](/ko/course/2-process-modules/07-etching/) | 건식과 습식, 플라즈마, 선택비, 종점 검출 |
+| [제8장 이온 주입과 열처리](/ko/course/2-process-modules/08-ion-implantation/) | 도즈, 에너지, 어닐링, 열 예산 |
+| [제9장 CMP](/ko/course/2-process-modules/09-cmp/) | 웨이퍼를 평평하게 연마하기: 슬러리, 디싱, 이로전, 더미 패턴 |
+| [제10장 세정과 오염 관리](/ko/course/2-process-modules/10-cleaning/) | RCA 세정, Q-타임, 교차 오염 |
+| [제11장 금속 배선](/ko/course/2-process-modules/11-metallization/) | 콘택, 구리 다마신, Low-k 소재 |
+
+### 제3부 공정 통합
+
+| 장 | 내용 |
+|---|---|
+| [제12장 CMOS 공정 흐름 한눈에 보기](/ko/course/3-integration/12-cmos-process-flow/) | FEOL, MOL, BEOL과 마스크 수 |
+| [제13장 첨단 트랜지스터 구조](/ko/course/3-integration/13-advanced-transistors/) | FinFET, GAA, 후면 전력 공급 |
+| [제14장 메모리 공정](/ko/course/3-integration/14-memory/) | DRAM, 3D NAND, HBM |
+| [제15장 '몇 나노'란 무엇인가](/ko/course/3-integration/15-process-nodes/) | 공정 노드, 피치, 트랜지스터 밀도 |
+
+### 제4부 품질과 수율
+
+| 장 | 내용 |
+|---|---|
+| [제16장 계측과 검사](/ko/course/4-yield-and-quality/16-metrology/) | 막 두께, CD, 오버레이, 결함 검사, 샘플링 |
+| [제17장 수율과 불량 분석](/ko/course/4-yield-and-quality/17-yield-analysis/) | 웨이퍼 맵 읽기, 공통성 분석, 불량 분석 |
+| [제18장 공정 제어](/ko/course/4-yield-and-quality/18-process-control/) | SPC, Cpk, R2R, FDC |
+| [제19장 이상 처리와 엔지니어링 변경](/ko/course/4-yield-and-quality/19-abnormality-handling/) | OCAP, 홀드, MRB, 변경 관리 |
+
+### 제5부 후공정: 테스트와 패키징
+
+| 장 | 내용 |
+|---|---|
+| [제20장 웨이퍼 테스트](/ko/course/5-backend/20-wafer-test/) | WAT와 CP로 양품 다이 찾기 |
+| [제21장 패키징](/ko/course/5-backend/21-packaging/) | 다이싱, 와이어 본딩, 플립칩, 주요 패키지 형태 |
+| [제22장 첨단 패키징](/ko/course/5-backend/22-advanced-packaging/) | 2.5D, 3D 적층, 하이브리드 본딩, 칩렛 |
+| [제23장 최종 테스트와 신뢰성](/ko/course/5-backend/23-final-test-and-reliability/) | 번인, 욕조 곡선, 신뢰성 시험, 고장 메커니즘 |
+
+### 제6부 팹 밖으로
+
+| 장 | 내용 |
+|---|---|
+| [제24장 시스템이 팹을 운영하는 방법](/ko/course/6-beyond-the-fab/24-fab-systems/) | MES, 장비 자동화, 인터록, 웨이퍼 이력 |
+| [제25장 공정이 펌웨어에 미치는 영향](/ko/course/6-beyond-the-fab/25-process-and-firmware/) | DRAM 리프레시, Row Hammer, ECC, NAND, 칩 리비전 |
+
+### 부록
+
+| 부록 | 내용 |
+|---|---|
+| [부록 A 용어집](/ko/appendix/glossary/) | 200개가 넘는 용어의 한국어·영어·중국어 대조와 약어 |
+| [부록 B 현장 용어](/ko/appendix/fab-jargon/) | 팹에서 자주 듣는 표현과 예문 |
+| [부록 C 참고 자료](/ko/appendix/further-reading/) | 교과서, 산업 표준, 학회 |
+
+
+## 읽는 방법 추천
+
+처음부터 차례대로 읽는 것이 전체를 이해하는 가장 좋은 방법이지만, 목적에 맞게 다음 경로로 시작할 수도 있습니다.
+
+| 경로 | 추천 장 |
+|---|---|
+| 🚀 전체를 빠르게 훑어보기 | 제0, 1, 12, 15장 |
+| 💻 소프트웨어·펌웨어 엔지니어 | 제0, 2, 12, 14, 15, 23, 24, 25장 |
+| 🏭 반도체 업계 입문 준비 | 전체를 차례로. 특히 제1, 4, 12, 16～19장과 부록 B |
+| 📦 패키징과 테스트에 관심 | 제0, 12, 20～23장 |
+
+
+## 참여하기
+
+이 책은 열린 프로젝트입니다. 언제든 함께해 주세요.
+
+- **잘못된 내용을 발견했다면**: [Issues](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/../../issues)에서 'Erratum' 템플릿으로 알려 주세요.
+- **내용이나 그림을 추가하고 싶다면**: [기여 가이드](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/CONTRIBUTING.md)와 [스타일 가이드](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/STYLE_GUIDE.md)를 읽어 주세요.
+- **다른 언어로 번역하고 싶다면**: [번역 가이드](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/TRANSLATIONS.md)를 읽어 주세요.
+
+이 책이 도움이 되었다면 ⭐ Star를 눌러 주세요. 더 많은 사람에게 전해집니다.
+
+
+## 면책 조항
+
+- 이 책은 공개된 자료와 업계의 일반적인 지식을 바탕으로 합니다. 특정 기업의 기밀 정보, 공정 조건, 내부 절차는 포함하지 않습니다.
+- 특정 반도체 기업과는 관계가 없으며, 업계에서 일반적으로 쓰는 기술 용어만 사용합니다.
+- 수치는 대부분 규모나 대략적인 값입니다. 실제 값은 공정, 제품, 기업에 따라 다릅니다.
+- 잘못되었거나 오래된 내용을 발견하면 Issue로 알려 주세요.
+
+## 라이선스
+
+이 책의 글과 그림은 [크리에이티브 커먼즈 저작자표시-비영리-동일조건변경허락 4.0 국제 라이선스](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE)(CC BY-NC-SA 4.0)로 제공됩니다. 출처를 밝히고, 비영리 목적으로, 같은 라이선스로 공유한다면 자유롭게 전재, 변형, 번역할 수 있습니다.
+
+원문은 번체 중국어로 쓰였으며, 한국어판은 그 번역입니다. 내용에 차이가 있으면 중국어판을 기준으로 합니다.
+
+<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/README.md" />

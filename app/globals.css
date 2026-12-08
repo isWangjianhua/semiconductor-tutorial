@@ -1,0 +1,68 @@
+/* Nextra owns the site's typography, page layout, colors and theme behavior. */
+/* Keep native collapse motion, but let the sidebar track viewport height immediately. */
+.nextra-sidebar{transition-property:width}
+:root{--course-surface:#fff;--course-panel:#fafafa;--course-ink:#171717;--course-muted:#525252;--course-border:#e5e7eb;--course-hover:#f3f4f6;--course-accent:#0066d6;--course-error:#b91c1c;--course-selected:#e0f2fe;--course-gold:#a77b33}
+.dark{--course-surface:#111;--course-panel:#171717;--course-ink:#ededed;--course-muted:#a3a3a3;--course-border:#303030;--course-hover:#262626;--course-accent:#38bdf8;--course-error:#f87171;--course-selected:#112d3d;--course-gold:#dfb168}
+.course-brand{font-size:17px;font-weight:650;white-space:nowrap;letter-spacing:-.025em}
+.course-language-switch{display:flex;align-items:center;gap:6px;color:inherit;flex-shrink:0}
+.course-language-switch select{font:inherit;font-size:12px;background:transparent;border:0;color:inherit;padding:8px 2px;max-width:82px;cursor:pointer}
+.course-language-switch option{color:var(--course-ink);background:var(--course-surface)}
+.course-language-switch select:focus-visible{outline:2px solid var(--course-accent);outline-offset:3px}
+.book-note-title{font-weight:600;display:block}
+.chapter-attribution{margin-top:32px;border-top:1px solid var(--course-border);padding-top:18px;font-size:12px;color:var(--course-muted)}
+.chapter-attribution>a{display:inline-flex;align-items:center;gap:7px;color:var(--course-accent)}
+.chapter-attribution p{margin-top:10px;font-size:12px;line-height:1.7}
+.chapter-attribution svg{width:13px;height:13px}
+.book-experiment-entry{display:flex;justify-content:space-between;align-items:center;gap:24px;border:1px solid var(--course-border);border-radius:8px;background:var(--course-panel);padding:20px 24px;margin:28px 0;color:var(--course-ink)!important;text-decoration:none!important}
+.book-experiment-entry:hover{background:var(--course-hover)}
+.book-experiment-entry strong{font-size:17px;font-weight:600}
+.book-experiment-entry p{font-size:14px;line-height:1.7;margin:8px 0 0;color:var(--course-muted)}
+.book-experiment-entry>svg{flex-shrink:0;color:var(--course-accent)}
+/* A floating learning tool, outside the reading/navigation hierarchy. */
+.tutorial-ai-trigger{position:fixed;right:24px;bottom:24px;z-index:45;display:flex;align-items:center;gap:9px;min-height:48px;padding:12px 18px;border:1px solid #404040;border-radius:999px;background:#262626;color:#fff;font:inherit;font-size:14px;cursor:pointer;box-shadow:0 6px 20px #00000018}
+.tutorial-ai-trigger:hover,.tutorial-ai-trigger[aria-expanded=true]{background:#404040}
+.tutorial-ai-trigger:focus-visible,.tutorial-assistant button:focus-visible,.tutorial-assistant textarea:focus-visible{outline:2px solid var(--course-accent);outline-offset:3px}
+.tutorial-assistant{position:fixed;inset:auto 24px 84px auto;margin:0;width:380px;max-width:calc(100vw - 32px);height:min(650px,calc(100dvh - 120px));max-height:none;padding:0;border:1px solid var(--course-border);border-radius:12px;background:var(--course-surface);color:var(--course-ink);z-index:45;box-shadow:0 12px 36px #00000024;overflow:hidden;font:inherit}
+.tutorial-assistant[open]{display:flex;flex-direction:column;animation:assistant-reveal .18s ease-out}
+@keyframes assistant-reveal{from{transform:translateY(10px);opacity:.65}to{transform:translateY(0);opacity:1}}
+.tutorial-assistant::backdrop{background:#0008}
+.tutorial-assistant button,.tutorial-assistant textarea{font:inherit}
+.assistant-header{display:flex;align-items:center;justify-content:space-between;padding:17px 20px;border-bottom:1px solid var(--course-border);flex-shrink:0}
+.assistant-header>div{display:flex;align-items:center;gap:9px}
+.assistant-header h2{font-size:16px;font-weight:600;line-height:1.5;margin:0}
+.assistant-header button{display:grid;place-items:center;width:32px;height:32px;background:transparent;border:0;border-radius:6px;color:var(--course-muted);cursor:pointer}
+.assistant-header button:hover{background:var(--course-hover)}
+.assistant-context{display:flex;align-items:baseline;gap:10px;padding:12px 20px;border-bottom:1px solid var(--course-border);font-size:12px;flex-shrink:0}
+.assistant-context>span{color:var(--course-muted);font-size:11px;white-space:nowrap}
+.assistant-context strong{font-weight:500;line-height:1.6;font-size:12px}
+.assistant-transcript{padding:23px 20px;overflow:auto;flex:1;min-height:0;scrollbar-width:thin}
+.assistant-welcome h3{font-size:22px;font-weight:600;line-height:1.45;letter-spacing:-.025em;margin:0 0 13px}
+.assistant-welcome>p{font-size:13px;line-height:1.75;color:var(--course-muted);margin:0}
+.assistant-suggestions{margin-top:20px;border-top:1px solid var(--course-border)}
+.assistant-suggestions button{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;padding:13px 0;border:0;border-bottom:1px solid var(--course-border);background:transparent;color:var(--course-ink);font-size:12px;line-height:1.65;cursor:pointer}
+.assistant-suggestions button:hover{color:var(--course-accent)}
+.assistant-suggestions svg{flex-shrink:0;color:var(--course-muted)}
+.assistant-message{padding-bottom:23px}
+.assistant-message>span{font-size:11px;color:var(--course-muted)}
+.assistant-message>p{font-size:14px;line-height:1.8;margin:7px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.assistant-message-user{border-bottom:1px solid var(--course-border);margin-bottom:23px}
+.assistant-citations{display:flex;flex-direction:column;gap:6px;margin-top:15px}
+.assistant-citations a{font-size:12px;line-height:1.6;color:var(--course-accent);text-decoration:underline;text-underline-offset:3px}
+.assistant-citations a>span{margin-right:7px;font-size:10px}
+.assistant-pending,.assistant-error{font-size:13px;line-height:1.75;color:var(--course-muted)}
+.assistant-error{color:var(--course-error)}
+.assistant-form{padding:15px 20px 18px;background:var(--course-panel);border-top:1px solid var(--course-border);flex-shrink:0}
+.assistant-connection{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;font-size:11px;color:var(--course-muted)}
+.assistant-connection button{border:0;background:transparent;color:var(--course-accent);font-size:11px;cursor:pointer;padding:3px 0}
+.assistant-input-label{display:block;font-size:12px;margin-bottom:8px}
+.assistant-form textarea{display:block;width:100%;resize:none;border:1px solid var(--course-border);border-radius:7px;background:var(--course-surface);color:var(--course-ink);padding:10px 12px;font-size:13px;line-height:1.7;caret-color:var(--course-accent)}
+.assistant-form textarea::placeholder{color:var(--course-muted)}
+.assistant-submit{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.assistant-submit>span{font-size:10px;line-height:1.6;color:var(--course-muted);max-width:185px}
+.assistant-submit button{display:flex;align-items:center;gap:8px;padding:8px 12px;min-height:36px;border:0;border-radius:6px;background:var(--course-accent);color:#fff;font-size:12px;white-space:nowrap;cursor:pointer}
+.dark .assistant-submit button{color:#0b1720}
+.assistant-submit button:disabled{background:var(--course-hover);color:var(--course-muted);cursor:default}
+@media(max-width:767px){.course-brand{font-size:14px;display:block;max-width:165px;overflow:hidden;text-overflow:ellipsis}.course-language-switch{gap:0}.course-language-switch>svg{display:none}.course-language-switch select{font-size:11px;max-width:55px}.tutorial-ai-trigger{right:16px;bottom:max(16px,env(safe-area-inset-bottom));min-height:46px;padding:11px 16px;font-size:13px}.tutorial-assistant{inset:12px 12px 78px;max-width:none;width:auto;height:auto;max-height:calc(100dvh - 90px)}.assistant-welcome h3{font-size:21px}.book-experiment-entry{padding:18px}.book-experiment-entry strong{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.tutorial-assistant[open]{animation:none}}
+/* Keep the native copy action from squeezing long titles on narrow screens. */
+@media(max-width:767px){article>[class~="x:float-end"]{display:none}}

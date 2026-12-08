@@ -1,0 +1,3122 @@
+{
+  "zh-CN": {
+    "repository": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+    "commit": "c0a2b06f7a8112d36903ac687fa425dfa0b2fe26",
+    "language": "zh-CN",
+    "title": "半导体制造概论",
+    "lead": "跟着一片晶圆，走完从沙子到芯片的旅程",
+    "parts": [
+      {
+        "number": 0,
+        "title": "开始之前",
+        "chapters": [
+          {
+            "number": 0,
+            "id": "00-overview",
+            "title": "半导体制造全景",
+            "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+            "source": "zh-CN/0-before-you-start/00-overview/README.md",
+            "href": "/zh-CN/course/0-before-you-start/00-overview/"
+          },
+          {
+            "number": 1,
+            "id": "01-how-a-fab-works",
+            "title": "晶圆厂如何运行",
+            "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+            "source": "zh-CN/0-before-you-start/01-how-a-fab-works/README.md",
+            "href": "/zh-CN/course/0-before-you-start/01-how-a-fab-works/"
+          }
+        ],
+        "id": "0-before-you-start",
+        "href": "/zh-CN/course/0-before-you-start/",
+        "description": "在跟着晶圆出发之前，先看一张完整的地图，再认识整趟旅程的「场地」：晶圆厂。",
+        "fullTitle": "第 0 部　开始之前"
+      },
+      {
+        "number": 1,
+        "title": "基础",
+        "chapters": [
+          {
+            "number": 2,
+            "id": "02-transistor-basics",
+            "title": "从物理到晶体管",
+            "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+            "source": "zh-CN/1-fundamentals/02-transistor-basics/README.md",
+            "href": "/zh-CN/course/1-fundamentals/02-transistor-basics/"
+          },
+          {
+            "number": 3,
+            "id": "03-sand-to-wafer",
+            "title": "从沙子到晶圆",
+            "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+            "source": "zh-CN/1-fundamentals/03-sand-to-wafer/README.md",
+            "href": "/zh-CN/course/1-fundamentals/03-sand-to-wafer/"
+          }
+        ],
+        "id": "1-fundamentals",
+        "href": "/zh-CN/course/1-fundamentals/",
+        "description": "认识我们要制造的东西：晶体管，以及一切的起点：一片空白的硅晶圆。这一部只讲工艺需要的程度，不需要物理背景。",
+        "fullTitle": "第 1 部　基础"
+      },
+      {
+        "number": 2,
+        "title": "工艺模块",
+        "chapters": [
+          {
+            "number": 4,
+            "id": "04-fab-modules",
+            "title": "晶圆厂的七个 Module",
+            "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+            "source": "zh-CN/2-process-modules/04-fab-modules/README.md",
+            "href": "/zh-CN/course/2-process-modules/04-fab-modules/"
+          },
+          {
+            "number": 5,
+            "id": "05-lithography",
+            "title": "光刻",
+            "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+            "source": "zh-CN/2-process-modules/05-lithography/README.md",
+            "href": "/zh-CN/course/2-process-modules/05-lithography/"
+          },
+          {
+            "number": 6,
+            "id": "06-thin-films",
+            "title": "薄膜",
+            "description": "热氧化、CVD、PVD、ALD 与外延",
+            "source": "zh-CN/2-process-modules/06-thin-films/README.md",
+            "href": "/zh-CN/course/2-process-modules/06-thin-films/"
+          },
+          {
+            "number": 7,
+            "id": "07-etching",
+            "title": "刻蚀",
+            "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+            "source": "zh-CN/2-process-modules/07-etching/README.md",
+            "href": "/zh-CN/course/2-process-modules/07-etching/"
+          },
+          {
+            "number": 8,
+            "id": "08-ion-implantation",
+            "title": "离子注入与热处理",
+            "description": "剂量、能量、退火与热预算",
+            "source": "zh-CN/2-process-modules/08-ion-implantation/README.md",
+            "href": "/zh-CN/course/2-process-modules/08-ion-implantation/"
+          },
+          {
+            "number": 9,
+            "id": "09-cmp",
+            "title": "CMP",
+            "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+            "source": "zh-CN/2-process-modules/09-cmp/README.md",
+            "href": "/zh-CN/course/2-process-modules/09-cmp/"
+          },
+          {
+            "number": 10,
+            "id": "10-cleaning",
+            "title": "清洗与污染控制",
+            "description": "RCA 清洗、Q-Time 与交叉污染",
+            "source": "zh-CN/2-process-modules/10-cleaning/README.md",
+            "href": "/zh-CN/course/2-process-modules/10-cleaning/"
+          },
+          {
+            "number": 11,
+            "id": "11-metallization",
+            "title": "金属化",
+            "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+            "source": "zh-CN/2-process-modules/11-metallization/README.md",
+            "href": "/zh-CN/course/2-process-modules/11-metallization/"
+          }
+        ],
+        "id": "2-process-modules",
+        "href": "/zh-CN/course/2-process-modules/",
+        "description": "晶圆厂里的步骤多达数百到上千个，但大部分都是由几种基本的「工艺模块」反复组合而成。这一部先用一章介绍工厂里负责各段工艺的七个 Module，再逐一介绍每个模块：它在做什么、用什么设备、要看哪些指标、常出什么问题。",
+        "fullTitle": "第 2 部　工艺模块"
+      },
+      {
+        "number": 3,
+        "title": "工艺集成",
+        "chapters": [
+          {
+            "number": 12,
+            "id": "12-cmos-process-flow",
+            "title": "走一遍完整的 CMOS 流程",
+            "description": "FEOL、MOL、BEOL 与掩模版层数",
+            "source": "zh-CN/3-integration/12-cmos-process-flow/README.md",
+            "href": "/zh-CN/course/3-integration/12-cmos-process-flow/"
+          },
+          {
+            "number": 13,
+            "id": "13-advanced-transistors",
+            "title": "先进晶体管结构",
+            "description": "FinFET、GAA 与背面供电",
+            "source": "zh-CN/3-integration/13-advanced-transistors/README.md",
+            "href": "/zh-CN/course/3-integration/13-advanced-transistors/"
+          },
+          {
+            "number": 14,
+            "id": "14-memory",
+            "title": "存储器工艺",
+            "description": "DRAM、3D NAND 与 HBM",
+            "source": "zh-CN/3-integration/14-memory/README.md",
+            "href": "/zh-CN/course/3-integration/14-memory/"
+          },
+          {
+            "number": 15,
+            "id": "15-process-nodes",
+            "title": "「几纳米」是什么意思",
+            "description": "工艺节点、间距与晶体管密度",
+            "source": "zh-CN/3-integration/15-process-nodes/README.md",
+            "href": "/zh-CN/course/3-integration/15-process-nodes/"
+          }
+        ],
+        "id": "3-integration",
+        "href": "/zh-CN/course/3-integration/",
+        "description": "把第 2 部的模块串成一条完整的流程，看晶体管如何从平面走向立体，以及同样的模块如何做出存储器。最后读懂新闻里常说的「几纳米」到底是什么意思。",
+        "fullTitle": "第 3 部　工艺集成"
+      },
+      {
+        "number": 4,
+        "title": "质量与良率",
+        "chapters": [
+          {
+            "number": 16,
+            "id": "16-metrology",
+            "title": "测量与检测",
+            "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+            "source": "zh-CN/4-yield-and-quality/16-metrology/README.md",
+            "href": "/zh-CN/course/4-yield-and-quality/16-metrology/"
+          },
+          {
+            "number": 17,
+            "id": "17-yield-analysis",
+            "title": "良率与失效分析",
+            "description": "晶圆图判读、共因分析与失效分析",
+            "source": "zh-CN/4-yield-and-quality/17-yield-analysis/README.md",
+            "href": "/zh-CN/course/4-yield-and-quality/17-yield-analysis/"
+          },
+          {
+            "number": 18,
+            "id": "18-process-control",
+            "title": "工艺控制",
+            "description": "SPC、Cpk、R2R 与 FDC",
+            "source": "zh-CN/4-yield-and-quality/18-process-control/README.md",
+            "href": "/zh-CN/course/4-yield-and-quality/18-process-control/"
+          },
+          {
+            "number": 19,
+            "id": "19-abnormality-handling",
+            "title": "异常处理与工程变更",
+            "description": "OCAP、Hold、MRB 与变更管理",
+            "source": "zh-CN/4-yield-and-quality/19-abnormality-handling/README.md",
+            "href": "/zh-CN/course/4-yield-and-quality/19-abnormality-handling/"
+          }
+        ],
+        "id": "4-yield-and-quality",
+        "href": "/zh-CN/course/4-yield-and-quality/",
+        "description": "做得出来还不够，每一片都要做得一样好。这一部介绍工厂如何测量与检测、如何分析良率、如何让工艺保持稳定，以及出问题时如何处理。",
+        "fullTitle": "第 4 部　质量与良率"
+      },
+      {
+        "number": 5,
+        "title": "后段：测试与封装",
+        "chapters": [
+          {
+            "number": 20,
+            "id": "20-wafer-test",
+            "title": "晶圆测试",
+            "description": "WAT 与 CP，找出好的裸片",
+            "source": "zh-CN/5-backend/20-wafer-test/README.md",
+            "href": "/zh-CN/course/5-backend/20-wafer-test/"
+          },
+          {
+            "number": 21,
+            "id": "21-packaging",
+            "title": "封装",
+            "description": "切割、引线键合、倒装芯片与常见的封装形式",
+            "source": "zh-CN/5-backend/21-packaging/README.md",
+            "href": "/zh-CN/course/5-backend/21-packaging/"
+          },
+          {
+            "number": 22,
+            "id": "22-advanced-packaging",
+            "title": "先进封装",
+            "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+            "source": "zh-CN/5-backend/22-advanced-packaging/README.md",
+            "href": "/zh-CN/course/5-backend/22-advanced-packaging/"
+          },
+          {
+            "number": 23,
+            "id": "23-final-test-and-reliability",
+            "title": "最终测试与可靠性",
+            "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+            "source": "zh-CN/5-backend/23-final-test-and-reliability/README.md",
+            "href": "/zh-CN/course/5-backend/23-final-test-and-reliability/"
+          }
+        ],
+        "id": "5-backend",
+        "href": "/zh-CN/course/5-backend/",
+        "description": "晶圆离开晶圆厂之后，还要经过测试、切割、封装与最终测试，才会变成可以装进产品里的芯片。",
+        "fullTitle": "第 5 部　后段：测试与封装"
+      },
+      {
+        "number": 6,
+        "title": "走出晶圆厂",
+        "chapters": [
+          {
+            "number": 24,
+            "id": "24-fab-systems",
+            "title": "工厂如何被系统管理",
+            "description": "MES、设备自动化、防呆与晶圆履历",
+            "source": "zh-CN/6-beyond-the-fab/24-fab-systems/README.md",
+            "href": "/zh-CN/course/6-beyond-the-fab/24-fab-systems/"
+          },
+          {
+            "number": 25,
+            "id": "25-process-and-firmware",
+            "title": "工艺如何影响固件",
+            "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+            "source": "zh-CN/6-beyond-the-fab/25-process-and-firmware/README.md",
+            "href": "/zh-CN/course/6-beyond-the-fab/25-process-and-firmware/"
+          }
+        ],
+        "id": "6-beyond-the-fab",
+        "href": "/zh-CN/course/6-beyond-the-fab/",
+        "description": "最后从两个不同的角度，重新看一次整趟旅程：工厂的系统如何管理每一片晶圆，以及工艺的物理限制如何影响固件与软件。",
+        "fullTitle": "第 6 部　走出晶圆厂"
+      }
+    ],
+    "appendices": [
+      {
+        "letter": "A",
+        "title": "附录 A　术语总表",
+        "source": "zh-CN/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/zh-CN/appendix/glossary/"
+      },
+      {
+        "letter": "B",
+        "title": "附录 B　现场行话",
+        "source": "zh-CN/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/zh-CN/appendix/fab-jargon/"
+      },
+      {
+        "letter": "C",
+        "title": "附录 C　延伸阅读",
+        "source": "zh-CN/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/zh-CN/appendix/further-reading/"
+      }
+    ],
+    "pages": [
+      {
+        "source": "zh-CN/0-before-you-start/README.md",
+        "href": "/zh-CN/course/0-before-you-start/",
+        "title": "第 0 部 开始之前",
+        "output": "zh-CN/course/0-before-you-start/index.mdx"
+      },
+      {
+        "number": 0,
+        "id": "00-overview",
+        "title": "半导体制造全景",
+        "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+        "source": "zh-CN/0-before-you-start/00-overview/README.md",
+        "href": "/zh-CN/course/0-before-you-start/00-overview/",
+        "output": "zh-CN/course/0-before-you-start/00-overview.mdx"
+      },
+      {
+        "number": 1,
+        "id": "01-how-a-fab-works",
+        "title": "晶圆厂如何运行",
+        "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+        "source": "zh-CN/0-before-you-start/01-how-a-fab-works/README.md",
+        "href": "/zh-CN/course/0-before-you-start/01-how-a-fab-works/",
+        "output": "zh-CN/course/0-before-you-start/01-how-a-fab-works.mdx"
+      },
+      {
+        "source": "zh-CN/1-fundamentals/README.md",
+        "href": "/zh-CN/course/1-fundamentals/",
+        "title": "第 1 部 基础",
+        "output": "zh-CN/course/1-fundamentals/index.mdx"
+      },
+      {
+        "number": 2,
+        "id": "02-transistor-basics",
+        "title": "从物理到晶体管",
+        "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+        "source": "zh-CN/1-fundamentals/02-transistor-basics/README.md",
+        "href": "/zh-CN/course/1-fundamentals/02-transistor-basics/",
+        "output": "zh-CN/course/1-fundamentals/02-transistor-basics.mdx"
+      },
+      {
+        "number": 3,
+        "id": "03-sand-to-wafer",
+        "title": "从沙子到晶圆",
+        "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+        "source": "zh-CN/1-fundamentals/03-sand-to-wafer/README.md",
+        "href": "/zh-CN/course/1-fundamentals/03-sand-to-wafer/",
+        "output": "zh-CN/course/1-fundamentals/03-sand-to-wafer.mdx"
+      },
+      {
+        "source": "zh-CN/2-process-modules/README.md",
+        "href": "/zh-CN/course/2-process-modules/",
+        "title": "第 2 部 工艺模块",
+        "output": "zh-CN/course/2-process-modules/index.mdx"
+      },
+      {
+        "number": 4,
+        "id": "04-fab-modules",
+        "title": "晶圆厂的七个 Module",
+        "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+        "source": "zh-CN/2-process-modules/04-fab-modules/README.md",
+        "href": "/zh-CN/course/2-process-modules/04-fab-modules/",
+        "output": "zh-CN/course/2-process-modules/04-fab-modules.mdx"
+      },
+      {
+        "number": 5,
+        "id": "05-lithography",
+        "title": "光刻",
+        "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+        "source": "zh-CN/2-process-modules/05-lithography/README.md",
+        "href": "/zh-CN/course/2-process-modules/05-lithography/",
+        "output": "zh-CN/course/2-process-modules/05-lithography.mdx"
+      },
+      {
+        "number": 6,
+        "id": "06-thin-films",
+        "title": "薄膜",
+        "description": "热氧化、CVD、PVD、ALD 与外延",
+        "source": "zh-CN/2-process-modules/06-thin-films/README.md",
+        "href": "/zh-CN/course/2-process-modules/06-thin-films/",
+        "output": "zh-CN/course/2-process-modules/06-thin-films.mdx"
+      },
+      {
+        "number": 7,
+        "id": "07-etching",
+        "title": "刻蚀",
+        "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+        "source": "zh-CN/2-process-modules/07-etching/README.md",
+        "href": "/zh-CN/course/2-process-modules/07-etching/",
+        "output": "zh-CN/course/2-process-modules/07-etching.mdx"
+      },
+      {
+        "number": 8,
+        "id": "08-ion-implantation",
+        "title": "离子注入与热处理",
+        "description": "剂量、能量、退火与热预算",
+        "source": "zh-CN/2-process-modules/08-ion-implantation/README.md",
+        "href": "/zh-CN/course/2-process-modules/08-ion-implantation/",
+        "output": "zh-CN/course/2-process-modules/08-ion-implantation.mdx"
+      },
+      {
+        "number": 9,
+        "id": "09-cmp",
+        "title": "CMP",
+        "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+        "source": "zh-CN/2-process-modules/09-cmp/README.md",
+        "href": "/zh-CN/course/2-process-modules/09-cmp/",
+        "output": "zh-CN/course/2-process-modules/09-cmp/index.mdx"
+      },
+      {
+        "number": 10,
+        "id": "10-cleaning",
+        "title": "清洗与污染控制",
+        "description": "RCA 清洗、Q-Time 与交叉污染",
+        "source": "zh-CN/2-process-modules/10-cleaning/README.md",
+        "href": "/zh-CN/course/2-process-modules/10-cleaning/",
+        "output": "zh-CN/course/2-process-modules/10-cleaning.mdx"
+      },
+      {
+        "number": 11,
+        "id": "11-metallization",
+        "title": "金属化",
+        "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+        "source": "zh-CN/2-process-modules/11-metallization/README.md",
+        "href": "/zh-CN/course/2-process-modules/11-metallization/",
+        "output": "zh-CN/course/2-process-modules/11-metallization.mdx"
+      },
+      {
+        "source": "zh-CN/3-integration/README.md",
+        "href": "/zh-CN/course/3-integration/",
+        "title": "第 3 部 工艺集成",
+        "output": "zh-CN/course/3-integration/index.mdx"
+      },
+      {
+        "number": 12,
+        "id": "12-cmos-process-flow",
+        "title": "走一遍完整的 CMOS 流程",
+        "description": "FEOL、MOL、BEOL 与掩模版层数",
+        "source": "zh-CN/3-integration/12-cmos-process-flow/README.md",
+        "href": "/zh-CN/course/3-integration/12-cmos-process-flow/",
+        "output": "zh-CN/course/3-integration/12-cmos-process-flow.mdx"
+      },
+      {
+        "number": 13,
+        "id": "13-advanced-transistors",
+        "title": "先进晶体管结构",
+        "description": "FinFET、GAA 与背面供电",
+        "source": "zh-CN/3-integration/13-advanced-transistors/README.md",
+        "href": "/zh-CN/course/3-integration/13-advanced-transistors/",
+        "output": "zh-CN/course/3-integration/13-advanced-transistors.mdx"
+      },
+      {
+        "number": 14,
+        "id": "14-memory",
+        "title": "存储器工艺",
+        "description": "DRAM、3D NAND 与 HBM",
+        "source": "zh-CN/3-integration/14-memory/README.md",
+        "href": "/zh-CN/course/3-integration/14-memory/",
+        "output": "zh-CN/course/3-integration/14-memory.mdx"
+      },
+      {
+        "number": 15,
+        "id": "15-process-nodes",
+        "title": "「几纳米」是什么意思",
+        "description": "工艺节点、间距与晶体管密度",
+        "source": "zh-CN/3-integration/15-process-nodes/README.md",
+        "href": "/zh-CN/course/3-integration/15-process-nodes/",
+        "output": "zh-CN/course/3-integration/15-process-nodes.mdx"
+      },
+      {
+        "source": "zh-CN/4-yield-and-quality/README.md",
+        "href": "/zh-CN/course/4-yield-and-quality/",
+        "title": "第 4 部 质量与良率",
+        "output": "zh-CN/course/4-yield-and-quality/index.mdx"
+      },
+      {
+        "number": 16,
+        "id": "16-metrology",
+        "title": "测量与检测",
+        "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+        "source": "zh-CN/4-yield-and-quality/16-metrology/README.md",
+        "href": "/zh-CN/course/4-yield-and-quality/16-metrology/",
+        "output": "zh-CN/course/4-yield-and-quality/16-metrology.mdx"
+      },
+      {
+        "number": 17,
+        "id": "17-yield-analysis",
+        "title": "良率与失效分析",
+        "description": "晶圆图判读、共因分析与失效分析",
+        "source": "zh-CN/4-yield-and-quality/17-yield-analysis/README.md",
+        "href": "/zh-CN/course/4-yield-and-quality/17-yield-analysis/",
+        "output": "zh-CN/course/4-yield-and-quality/17-yield-analysis.mdx"
+      },
+      {
+        "number": 18,
+        "id": "18-process-control",
+        "title": "工艺控制",
+        "description": "SPC、Cpk、R2R 与 FDC",
+        "source": "zh-CN/4-yield-and-quality/18-process-control/README.md",
+        "href": "/zh-CN/course/4-yield-and-quality/18-process-control/",
+        "output": "zh-CN/course/4-yield-and-quality/18-process-control.mdx"
+      },
+      {
+        "number": 19,
+        "id": "19-abnormality-handling",
+        "title": "异常处理与工程变更",
+        "description": "OCAP、Hold、MRB 与变更管理",
+        "source": "zh-CN/4-yield-and-quality/19-abnormality-handling/README.md",
+        "href": "/zh-CN/course/4-yield-and-quality/19-abnormality-handling/",
+        "output": "zh-CN/course/4-yield-and-quality/19-abnormality-handling.mdx"
+      },
+      {
+        "source": "zh-CN/5-backend/README.md",
+        "href": "/zh-CN/course/5-backend/",
+        "title": "第 5 部 后段：测试与封装",
+        "output": "zh-CN/course/5-backend/index.mdx"
+      },
+      {
+        "number": 20,
+        "id": "20-wafer-test",
+        "title": "晶圆测试",
+        "description": "WAT 与 CP，找出好的裸片",
+        "source": "zh-CN/5-backend/20-wafer-test/README.md",
+        "href": "/zh-CN/course/5-backend/20-wafer-test/",
+        "output": "zh-CN/course/5-backend/20-wafer-test.mdx"
+      },
+      {
+        "number": 21,
+        "id": "21-packaging",
+        "title": "封装",
+        "description": "切割、引线键合、倒装芯片与常见的封装形式",
+        "source": "zh-CN/5-backend/21-packaging/README.md",
+        "href": "/zh-CN/course/5-backend/21-packaging/",
+        "output": "zh-CN/course/5-backend/21-packaging.mdx"
+      },
+      {
+        "number": 22,
+        "id": "22-advanced-packaging",
+        "title": "先进封装",
+        "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+        "source": "zh-CN/5-backend/22-advanced-packaging/README.md",
+        "href": "/zh-CN/course/5-backend/22-advanced-packaging/",
+        "output": "zh-CN/course/5-backend/22-advanced-packaging.mdx"
+      },
+      {
+        "number": 23,
+        "id": "23-final-test-and-reliability",
+        "title": "最终测试与可靠性",
+        "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+        "source": "zh-CN/5-backend/23-final-test-and-reliability/README.md",
+        "href": "/zh-CN/course/5-backend/23-final-test-and-reliability/",
+        "output": "zh-CN/course/5-backend/23-final-test-and-reliability.mdx"
+      },
+      {
+        "source": "zh-CN/6-beyond-the-fab/README.md",
+        "href": "/zh-CN/course/6-beyond-the-fab/",
+        "title": "第 6 部 走出晶圆厂",
+        "output": "zh-CN/course/6-beyond-the-fab/index.mdx"
+      },
+      {
+        "number": 24,
+        "id": "24-fab-systems",
+        "title": "工厂如何被系统管理",
+        "description": "MES、设备自动化、防呆与晶圆履历",
+        "source": "zh-CN/6-beyond-the-fab/24-fab-systems/README.md",
+        "href": "/zh-CN/course/6-beyond-the-fab/24-fab-systems/",
+        "output": "zh-CN/course/6-beyond-the-fab/24-fab-systems.mdx"
+      },
+      {
+        "number": 25,
+        "id": "25-process-and-firmware",
+        "title": "工艺如何影响固件",
+        "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+        "source": "zh-CN/6-beyond-the-fab/25-process-and-firmware/README.md",
+        "href": "/zh-CN/course/6-beyond-the-fab/25-process-and-firmware/",
+        "output": "zh-CN/course/6-beyond-the-fab/25-process-and-firmware.mdx"
+      },
+      {
+        "source": "zh-CN/appendix/README.md",
+        "href": "/zh-CN/appendix/",
+        "title": "附录",
+        "output": "zh-CN/appendix/index.mdx"
+      },
+      {
+        "letter": "A",
+        "title": "术语总表",
+        "source": "zh-CN/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/zh-CN/appendix/glossary/",
+        "output": "zh-CN/appendix/glossary.mdx"
+      },
+      {
+        "letter": "B",
+        "title": "现场行话",
+        "source": "zh-CN/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/zh-CN/appendix/fab-jargon/",
+        "output": "zh-CN/appendix/fab-jargon.mdx"
+      },
+      {
+        "letter": "C",
+        "title": "延伸阅读",
+        "source": "zh-CN/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/zh-CN/appendix/further-reading/",
+        "output": "zh-CN/appendix/further-reading.mdx"
+      }
+    ]
+  },
+  "zh-TW": {
+    "repository": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+    "commit": "c0a2b06f7a8112d36903ac687fa425dfa0b2fe26",
+    "language": "zh-TW",
+    "title": "半導體製造概論",
+    "lead": "跟著一片晶圓，走完從沙子到晶片的旅程",
+    "parts": [
+      {
+        "number": 0,
+        "title": "開始之前",
+        "chapters": [
+          {
+            "number": 0,
+            "id": "00-overview",
+            "title": "半導體製造全景",
+            "description": "一顆晶片從設計到出貨的旅程，以及產業如何分工",
+            "source": "zh-TW/0-before-you-start/00-overview/README.md",
+            "href": "/zh-TW/course/0-before-you-start/00-overview/"
+          },
+          {
+            "number": 1,
+            "id": "01-how-a-fab-works",
+            "title": "晶圓廠如何運作",
+            "description": "無塵室、自動搬運、機台、廠務，以及工廠裡的各種職務",
+            "source": "zh-TW/0-before-you-start/01-how-a-fab-works/README.md",
+            "href": "/zh-TW/course/0-before-you-start/01-how-a-fab-works/"
+          }
+        ],
+        "id": "0-before-you-start",
+        "href": "/zh-TW/course/0-before-you-start/",
+        "description": "在跟著晶圓出發之前，先看一張完整的地圖，再認識整趟旅程的「場地」：晶圓廠。",
+        "fullTitle": "第 0 部　開始之前"
+      },
+      {
+        "number": 1,
+        "title": "基礎",
+        "chapters": [
+          {
+            "number": 2,
+            "id": "02-transistor-basics",
+            "title": "從物理到電晶體",
+            "description": "半導體、摻雜、MOSFET 與 CMOS，只講製程需要的程度",
+            "source": "zh-TW/1-fundamentals/02-transistor-basics/README.md",
+            "href": "/zh-TW/course/1-fundamentals/02-transistor-basics/"
+          },
+          {
+            "number": 3,
+            "id": "03-sand-to-wafer",
+            "title": "從沙子到晶圓",
+            "description": "純化、長晶、切片與拋光，做出一片完美的空白晶圓",
+            "source": "zh-TW/1-fundamentals/03-sand-to-wafer/README.md",
+            "href": "/zh-TW/course/1-fundamentals/03-sand-to-wafer/"
+          }
+        ],
+        "id": "1-fundamentals",
+        "href": "/zh-TW/course/1-fundamentals/",
+        "description": "認識我們要製造的東西：電晶體，以及一切的起點：一片空白的矽晶圓。這一部只講製程需要的程度，不需要物理背景。",
+        "fullTitle": "第 1 部　基礎"
+      },
+      {
+        "number": 2,
+        "title": "製程模組",
+        "chapters": [
+          {
+            "number": 4,
+            "id": "04-fab-modules",
+            "title": "晶圓廠的七個 Module",
+            "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，與爐管負責的製程",
+            "source": "zh-TW/2-process-modules/04-fab-modules/README.md",
+            "href": "/zh-TW/course/2-process-modules/04-fab-modules/"
+          },
+          {
+            "number": 5,
+            "id": "05-lithography",
+            "title": "微影",
+            "description": "光罩、光阻與曝光機，把電路圖「印」到晶圓上",
+            "source": "zh-TW/2-process-modules/05-lithography/README.md",
+            "href": "/zh-TW/course/2-process-modules/05-lithography/"
+          },
+          {
+            "number": 6,
+            "id": "06-thin-films",
+            "title": "薄膜",
+            "description": "熱氧化、CVD、PVD、ALD 與磊晶",
+            "source": "zh-TW/2-process-modules/06-thin-films/README.md",
+            "href": "/zh-TW/course/2-process-modules/06-thin-films/"
+          },
+          {
+            "number": 7,
+            "id": "07-etching",
+            "title": "蝕刻",
+            "description": "乾蝕刻與濕蝕刻、電漿、選擇比與終點偵測",
+            "source": "zh-TW/2-process-modules/07-etching/README.md",
+            "href": "/zh-TW/course/2-process-modules/07-etching/"
+          },
+          {
+            "number": 8,
+            "id": "08-ion-implantation",
+            "title": "離子佈植與熱處理",
+            "description": "劑量、能量、退火與熱預算",
+            "source": "zh-TW/2-process-modules/08-ion-implantation/README.md",
+            "href": "/zh-TW/course/2-process-modules/08-ion-implantation/"
+          },
+          {
+            "number": 9,
+            "id": "09-cmp",
+            "title": "CMP",
+            "description": "把晶圓磨平：研磨液、碟化、侵蝕與假圖形",
+            "source": "zh-TW/2-process-modules/09-cmp/README.md",
+            "href": "/zh-TW/course/2-process-modules/09-cmp/"
+          },
+          {
+            "number": 10,
+            "id": "10-cleaning",
+            "title": "清洗與污染控制",
+            "description": "RCA 清洗、Q-Time 與交叉污染",
+            "source": "zh-TW/2-process-modules/10-cleaning/README.md",
+            "href": "/zh-TW/course/2-process-modules/10-cleaning/"
+          },
+          {
+            "number": 11,
+            "id": "11-metallization",
+            "title": "金屬化",
+            "description": "接觸窗、銅的大馬士革製程與低介電常數材料",
+            "source": "zh-TW/2-process-modules/11-metallization/README.md",
+            "href": "/zh-TW/course/2-process-modules/11-metallization/"
+          }
+        ],
+        "id": "2-process-modules",
+        "href": "/zh-TW/course/2-process-modules/",
+        "description": "晶圓廠裡的步驟多達數百到上千個，但大部分都是由幾種基本的「製程模組」反覆組合而成。這一部先用一章介紹工廠裡負責各段製程的七個 Module，再逐一介紹每個模組：它在做什麼、用什麼機台、要看哪些指標、常出什麼問題。",
+        "fullTitle": "第 2 部　製程模組"
+      },
+      {
+        "number": 3,
+        "title": "製程整合",
+        "chapters": [
+          {
+            "number": 12,
+            "id": "12-cmos-process-flow",
+            "title": "走一遍完整的 CMOS 流程",
+            "description": "FEOL、MOL、BEOL 與光罩層數",
+            "source": "zh-TW/3-integration/12-cmos-process-flow/README.md",
+            "href": "/zh-TW/course/3-integration/12-cmos-process-flow/"
+          },
+          {
+            "number": 13,
+            "id": "13-advanced-transistors",
+            "title": "先進電晶體結構",
+            "description": "FinFET、GAA 與背面供電",
+            "source": "zh-TW/3-integration/13-advanced-transistors/README.md",
+            "href": "/zh-TW/course/3-integration/13-advanced-transistors/"
+          },
+          {
+            "number": 14,
+            "id": "14-memory",
+            "title": "記憶體製程",
+            "description": "DRAM、3D NAND 與 HBM",
+            "source": "zh-TW/3-integration/14-memory/README.md",
+            "href": "/zh-TW/course/3-integration/14-memory/"
+          },
+          {
+            "number": 15,
+            "id": "15-process-nodes",
+            "title": "「幾奈米」是什麼意思",
+            "description": "製程節點、間距與電晶體密度",
+            "source": "zh-TW/3-integration/15-process-nodes/README.md",
+            "href": "/zh-TW/course/3-integration/15-process-nodes/"
+          }
+        ],
+        "id": "3-integration",
+        "href": "/zh-TW/course/3-integration/",
+        "description": "把第 2 部的模組串成一條完整的流程，看電晶體如何從平面走向立體，以及同樣的模組如何做出記憶體。最後讀懂新聞裡常說的「幾奈米」到底是什麼意思。",
+        "fullTitle": "第 3 部　製程整合"
+      },
+      {
+        "number": 4,
+        "title": "品質與良率",
+        "chapters": [
+          {
+            "number": 16,
+            "id": "16-metrology",
+            "title": "量測與檢測",
+            "description": "膜厚、線寬、對準與缺陷檢測，以及抽樣",
+            "source": "zh-TW/4-yield-and-quality/16-metrology/README.md",
+            "href": "/zh-TW/course/4-yield-and-quality/16-metrology/"
+          },
+          {
+            "number": 17,
+            "id": "17-yield-analysis",
+            "title": "良率與故障分析",
+            "description": "晶圓圖判讀、共通性分析與故障分析",
+            "source": "zh-TW/4-yield-and-quality/17-yield-analysis/README.md",
+            "href": "/zh-TW/course/4-yield-and-quality/17-yield-analysis/"
+          },
+          {
+            "number": 18,
+            "id": "18-process-control",
+            "title": "製程控制",
+            "description": "SPC、Cpk、R2R 與 FDC",
+            "source": "zh-TW/4-yield-and-quality/18-process-control/README.md",
+            "href": "/zh-TW/course/4-yield-and-quality/18-process-control/"
+          },
+          {
+            "number": 19,
+            "id": "19-abnormality-handling",
+            "title": "異常處理與工程變更",
+            "description": "OCAP、Hold、MRB 與變更管理",
+            "source": "zh-TW/4-yield-and-quality/19-abnormality-handling/README.md",
+            "href": "/zh-TW/course/4-yield-and-quality/19-abnormality-handling/"
+          }
+        ],
+        "id": "4-yield-and-quality",
+        "href": "/zh-TW/course/4-yield-and-quality/",
+        "description": "做得出來還不夠，每一片都要做得一樣好。這一部介紹工廠如何量測與檢測、如何分析良率、如何讓製程保持穩定，以及出問題時如何處理。",
+        "fullTitle": "第 4 部　品質與良率"
+      },
+      {
+        "number": 5,
+        "title": "後段：測試與封裝",
+        "chapters": [
+          {
+            "number": 20,
+            "id": "20-wafer-test",
+            "title": "晶圓測試",
+            "description": "WAT 與 CP，找出好的晶粒",
+            "source": "zh-TW/5-backend/20-wafer-test/README.md",
+            "href": "/zh-TW/course/5-backend/20-wafer-test/"
+          },
+          {
+            "number": 21,
+            "id": "21-packaging",
+            "title": "封裝",
+            "description": "切割、打線、覆晶與常見的封裝形式",
+            "source": "zh-TW/5-backend/21-packaging/README.md",
+            "href": "/zh-TW/course/5-backend/21-packaging/"
+          },
+          {
+            "number": 22,
+            "id": "22-advanced-packaging",
+            "title": "先進封裝",
+            "description": "2.5D、3D 堆疊、混合鍵合與 Chiplet",
+            "source": "zh-TW/5-backend/22-advanced-packaging/README.md",
+            "href": "/zh-TW/course/5-backend/22-advanced-packaging/"
+          },
+          {
+            "number": 23,
+            "id": "23-final-test-and-reliability",
+            "title": "最終測試與可靠度",
+            "description": "預燒、浴缸曲線、可靠度測試與失效機制",
+            "source": "zh-TW/5-backend/23-final-test-and-reliability/README.md",
+            "href": "/zh-TW/course/5-backend/23-final-test-and-reliability/"
+          }
+        ],
+        "id": "5-backend",
+        "href": "/zh-TW/course/5-backend/",
+        "description": "晶圓離開晶圓廠之後，還要經過測試、切割、封裝與最終測試，才會變成可以裝進產品裡的晶片。",
+        "fullTitle": "第 5 部　後段：測試與封裝"
+      },
+      {
+        "number": 6,
+        "title": "走出晶圓廠",
+        "chapters": [
+          {
+            "number": 24,
+            "id": "24-fab-systems",
+            "title": "工廠如何被系統管理",
+            "description": "MES、機台自動化、防呆與晶圓履歷",
+            "source": "zh-TW/6-beyond-the-fab/24-fab-systems/README.md",
+            "href": "/zh-TW/course/6-beyond-the-fab/24-fab-systems/"
+          },
+          {
+            "number": 25,
+            "id": "25-process-and-firmware",
+            "title": "製程如何影響韌體",
+            "description": "DRAM 刷新、Row Hammer、ECC、NAND 與晶片改版",
+            "source": "zh-TW/6-beyond-the-fab/25-process-and-firmware/README.md",
+            "href": "/zh-TW/course/6-beyond-the-fab/25-process-and-firmware/"
+          }
+        ],
+        "id": "6-beyond-the-fab",
+        "href": "/zh-TW/course/6-beyond-the-fab/",
+        "description": "最後從兩個不同的角度，重新看一次整趟旅程：工廠的系統如何管理每一片晶圓，以及製程的物理限制如何影響韌體與軟體。",
+        "fullTitle": "第 6 部　走出晶圓廠"
+      }
+    ],
+    "appendices": [
+      {
+        "letter": "A",
+        "title": "附錄 A　術語總表",
+        "source": "zh-TW/appendix/glossary.md",
+        "description": "兩百多個術語的中英對照與縮寫，也是全書用詞的依據",
+        "id": "glossary",
+        "href": "/zh-TW/appendix/glossary/"
+      },
+      {
+        "letter": "B",
+        "title": "附錄 B　現場行話",
+        "source": "zh-TW/appendix/fab-jargon.md",
+        "description": "晶圓廠裡常聽到的說法與例句",
+        "id": "fab-jargon",
+        "href": "/zh-TW/appendix/fab-jargon/"
+      },
+      {
+        "letter": "C",
+        "title": "附錄 C　延伸閱讀",
+        "source": "zh-TW/appendix/further-reading.md",
+        "description": "教科書、產業標準與研討會",
+        "id": "further-reading",
+        "href": "/zh-TW/appendix/further-reading/"
+      }
+    ],
+    "pages": [
+      {
+        "source": "zh-TW/0-before-you-start/README.md",
+        "href": "/zh-TW/course/0-before-you-start/",
+        "title": "第 0 部 开始之前",
+        "output": "zh-TW/course/0-before-you-start/index.mdx"
+      },
+      {
+        "number": 0,
+        "id": "00-overview",
+        "title": "半导体制造全景",
+        "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+        "source": "zh-TW/0-before-you-start/00-overview/README.md",
+        "href": "/zh-TW/course/0-before-you-start/00-overview/",
+        "output": "zh-TW/course/0-before-you-start/00-overview.mdx"
+      },
+      {
+        "number": 1,
+        "id": "01-how-a-fab-works",
+        "title": "晶圆厂如何运行",
+        "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+        "source": "zh-TW/0-before-you-start/01-how-a-fab-works/README.md",
+        "href": "/zh-TW/course/0-before-you-start/01-how-a-fab-works/",
+        "output": "zh-TW/course/0-before-you-start/01-how-a-fab-works.mdx"
+      },
+      {
+        "source": "zh-TW/1-fundamentals/README.md",
+        "href": "/zh-TW/course/1-fundamentals/",
+        "title": "第 1 部 基础",
+        "output": "zh-TW/course/1-fundamentals/index.mdx"
+      },
+      {
+        "number": 2,
+        "id": "02-transistor-basics",
+        "title": "从物理到晶体管",
+        "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+        "source": "zh-TW/1-fundamentals/02-transistor-basics/README.md",
+        "href": "/zh-TW/course/1-fundamentals/02-transistor-basics/",
+        "output": "zh-TW/course/1-fundamentals/02-transistor-basics.mdx"
+      },
+      {
+        "number": 3,
+        "id": "03-sand-to-wafer",
+        "title": "从沙子到晶圆",
+        "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+        "source": "zh-TW/1-fundamentals/03-sand-to-wafer/README.md",
+        "href": "/zh-TW/course/1-fundamentals/03-sand-to-wafer/",
+        "output": "zh-TW/course/1-fundamentals/03-sand-to-wafer.mdx"
+      },
+      {
+        "source": "zh-TW/2-process-modules/README.md",
+        "href": "/zh-TW/course/2-process-modules/",
+        "title": "第 2 部 工艺模块",
+        "output": "zh-TW/course/2-process-modules/index.mdx"
+      },
+      {
+        "number": 4,
+        "id": "04-fab-modules",
+        "title": "晶圆厂的七个 Module",
+        "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+        "source": "zh-TW/2-process-modules/04-fab-modules/README.md",
+        "href": "/zh-TW/course/2-process-modules/04-fab-modules/",
+        "output": "zh-TW/course/2-process-modules/04-fab-modules.mdx"
+      },
+      {
+        "number": 5,
+        "id": "05-lithography",
+        "title": "光刻",
+        "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+        "source": "zh-TW/2-process-modules/05-lithography/README.md",
+        "href": "/zh-TW/course/2-process-modules/05-lithography/",
+        "output": "zh-TW/course/2-process-modules/05-lithography.mdx"
+      },
+      {
+        "number": 6,
+        "id": "06-thin-films",
+        "title": "薄膜",
+        "description": "热氧化、CVD、PVD、ALD 与外延",
+        "source": "zh-TW/2-process-modules/06-thin-films/README.md",
+        "href": "/zh-TW/course/2-process-modules/06-thin-films/",
+        "output": "zh-TW/course/2-process-modules/06-thin-films.mdx"
+      },
+      {
+        "number": 7,
+        "id": "07-etching",
+        "title": "刻蚀",
+        "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+        "source": "zh-TW/2-process-modules/07-etching/README.md",
+        "href": "/zh-TW/course/2-process-modules/07-etching/",
+        "output": "zh-TW/course/2-process-modules/07-etching.mdx"
+      },
+      {
+        "number": 8,
+        "id": "08-ion-implantation",
+        "title": "离子注入与热处理",
+        "description": "剂量、能量、退火与热预算",
+        "source": "zh-TW/2-process-modules/08-ion-implantation/README.md",
+        "href": "/zh-TW/course/2-process-modules/08-ion-implantation/",
+        "output": "zh-TW/course/2-process-modules/08-ion-implantation.mdx"
+      },
+      {
+        "number": 9,
+        "id": "09-cmp",
+        "title": "CMP",
+        "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+        "source": "zh-TW/2-process-modules/09-cmp/README.md",
+        "href": "/zh-TW/course/2-process-modules/09-cmp/",
+        "output": "zh-TW/course/2-process-modules/09-cmp/index.mdx"
+      },
+      {
+        "number": 10,
+        "id": "10-cleaning",
+        "title": "清洗与污染控制",
+        "description": "RCA 清洗、Q-Time 与交叉污染",
+        "source": "zh-TW/2-process-modules/10-cleaning/README.md",
+        "href": "/zh-TW/course/2-process-modules/10-cleaning/",
+        "output": "zh-TW/course/2-process-modules/10-cleaning.mdx"
+      },
+      {
+        "number": 11,
+        "id": "11-metallization",
+        "title": "金属化",
+        "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+        "source": "zh-TW/2-process-modules/11-metallization/README.md",
+        "href": "/zh-TW/course/2-process-modules/11-metallization/",
+        "output": "zh-TW/course/2-process-modules/11-metallization.mdx"
+      },
+      {
+        "source": "zh-TW/3-integration/README.md",
+        "href": "/zh-TW/course/3-integration/",
+        "title": "第 3 部 工艺集成",
+        "output": "zh-TW/course/3-integration/index.mdx"
+      },
+      {
+        "number": 12,
+        "id": "12-cmos-process-flow",
+        "title": "走一遍完整的 CMOS 流程",
+        "description": "FEOL、MOL、BEOL 与掩模版层数",
+        "source": "zh-TW/3-integration/12-cmos-process-flow/README.md",
+        "href": "/zh-TW/course/3-integration/12-cmos-process-flow/",
+        "output": "zh-TW/course/3-integration/12-cmos-process-flow.mdx"
+      },
+      {
+        "number": 13,
+        "id": "13-advanced-transistors",
+        "title": "先进晶体管结构",
+        "description": "FinFET、GAA 与背面供电",
+        "source": "zh-TW/3-integration/13-advanced-transistors/README.md",
+        "href": "/zh-TW/course/3-integration/13-advanced-transistors/",
+        "output": "zh-TW/course/3-integration/13-advanced-transistors.mdx"
+      },
+      {
+        "number": 14,
+        "id": "14-memory",
+        "title": "存储器工艺",
+        "description": "DRAM、3D NAND 与 HBM",
+        "source": "zh-TW/3-integration/14-memory/README.md",
+        "href": "/zh-TW/course/3-integration/14-memory/",
+        "output": "zh-TW/course/3-integration/14-memory.mdx"
+      },
+      {
+        "number": 15,
+        "id": "15-process-nodes",
+        "title": "「几纳米」是什么意思",
+        "description": "工艺节点、间距与晶体管密度",
+        "source": "zh-TW/3-integration/15-process-nodes/README.md",
+        "href": "/zh-TW/course/3-integration/15-process-nodes/",
+        "output": "zh-TW/course/3-integration/15-process-nodes.mdx"
+      },
+      {
+        "source": "zh-TW/4-yield-and-quality/README.md",
+        "href": "/zh-TW/course/4-yield-and-quality/",
+        "title": "第 4 部 质量与良率",
+        "output": "zh-TW/course/4-yield-and-quality/index.mdx"
+      },
+      {
+        "number": 16,
+        "id": "16-metrology",
+        "title": "测量与检测",
+        "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+        "source": "zh-TW/4-yield-and-quality/16-metrology/README.md",
+        "href": "/zh-TW/course/4-yield-and-quality/16-metrology/",
+        "output": "zh-TW/course/4-yield-and-quality/16-metrology.mdx"
+      },
+      {
+        "number": 17,
+        "id": "17-yield-analysis",
+        "title": "良率与失效分析",
+        "description": "晶圆图判读、共因分析与失效分析",
+        "source": "zh-TW/4-yield-and-quality/17-yield-analysis/README.md",
+        "href": "/zh-TW/course/4-yield-and-quality/17-yield-analysis/",
+        "output": "zh-TW/course/4-yield-and-quality/17-yield-analysis.mdx"
+      },
+      {
+        "number": 18,
+        "id": "18-process-control",
+        "title": "工艺控制",
+        "description": "SPC、Cpk、R2R 与 FDC",
+        "source": "zh-TW/4-yield-and-quality/18-process-control/README.md",
+        "href": "/zh-TW/course/4-yield-and-quality/18-process-control/",
+        "output": "zh-TW/course/4-yield-and-quality/18-process-control.mdx"
+      },
+      {
+        "number": 19,
+        "id": "19-abnormality-handling",
+        "title": "异常处理与工程变更",
+        "description": "OCAP、Hold、MRB 与变更管理",
+        "source": "zh-TW/4-yield-and-quality/19-abnormality-handling/README.md",
+        "href": "/zh-TW/course/4-yield-and-quality/19-abnormality-handling/",
+        "output": "zh-TW/course/4-yield-and-quality/19-abnormality-handling.mdx"
+      },
+      {
+        "source": "zh-TW/5-backend/README.md",
+        "href": "/zh-TW/course/5-backend/",
+        "title": "第 5 部 后段：测试与封装",
+        "output": "zh-TW/course/5-backend/index.mdx"
+      },
+      {
+        "number": 20,
+        "id": "20-wafer-test",
+        "title": "晶圆测试",
+        "description": "WAT 与 CP，找出好的裸片",
+        "source": "zh-TW/5-backend/20-wafer-test/README.md",
+        "href": "/zh-TW/course/5-backend/20-wafer-test/",
+        "output": "zh-TW/course/5-backend/20-wafer-test.mdx"
+      },
+      {
+        "number": 21,
+        "id": "21-packaging",
+        "title": "封装",
+        "description": "切割、引线键合、倒装芯片与常见的封装形式",
+        "source": "zh-TW/5-backend/21-packaging/README.md",
+        "href": "/zh-TW/course/5-backend/21-packaging/",
+        "output": "zh-TW/course/5-backend/21-packaging.mdx"
+      },
+      {
+        "number": 22,
+        "id": "22-advanced-packaging",
+        "title": "先进封装",
+        "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+        "source": "zh-TW/5-backend/22-advanced-packaging/README.md",
+        "href": "/zh-TW/course/5-backend/22-advanced-packaging/",
+        "output": "zh-TW/course/5-backend/22-advanced-packaging.mdx"
+      },
+      {
+        "number": 23,
+        "id": "23-final-test-and-reliability",
+        "title": "最终测试与可靠性",
+        "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+        "source": "zh-TW/5-backend/23-final-test-and-reliability/README.md",
+        "href": "/zh-TW/course/5-backend/23-final-test-and-reliability/",
+        "output": "zh-TW/course/5-backend/23-final-test-and-reliability.mdx"
+      },
+      {
+        "source": "zh-TW/6-beyond-the-fab/README.md",
+        "href": "/zh-TW/course/6-beyond-the-fab/",
+        "title": "第 6 部 走出晶圆厂",
+        "output": "zh-TW/course/6-beyond-the-fab/index.mdx"
+      },
+      {
+        "number": 24,
+        "id": "24-fab-systems",
+        "title": "工厂如何被系统管理",
+        "description": "MES、设备自动化、防呆与晶圆履历",
+        "source": "zh-TW/6-beyond-the-fab/24-fab-systems/README.md",
+        "href": "/zh-TW/course/6-beyond-the-fab/24-fab-systems/",
+        "output": "zh-TW/course/6-beyond-the-fab/24-fab-systems.mdx"
+      },
+      {
+        "number": 25,
+        "id": "25-process-and-firmware",
+        "title": "工艺如何影响固件",
+        "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+        "source": "zh-TW/6-beyond-the-fab/25-process-and-firmware/README.md",
+        "href": "/zh-TW/course/6-beyond-the-fab/25-process-and-firmware/",
+        "output": "zh-TW/course/6-beyond-the-fab/25-process-and-firmware.mdx"
+      },
+      {
+        "source": "zh-TW/appendix/README.md",
+        "href": "/zh-TW/appendix/",
+        "title": "附录",
+        "output": "zh-TW/appendix/index.mdx"
+      },
+      {
+        "letter": "A",
+        "title": "术语总表",
+        "source": "zh-TW/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/zh-TW/appendix/glossary/",
+        "output": "zh-TW/appendix/glossary.mdx"
+      },
+      {
+        "letter": "B",
+        "title": "现场行话",
+        "source": "zh-TW/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/zh-TW/appendix/fab-jargon/",
+        "output": "zh-TW/appendix/fab-jargon.mdx"
+      },
+      {
+        "letter": "C",
+        "title": "延伸阅读",
+        "source": "zh-TW/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/zh-TW/appendix/further-reading/",
+        "output": "zh-TW/appendix/further-reading.mdx"
+      }
+    ]
+  },
+  "en": {
+    "repository": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+    "commit": "c0a2b06f7a8112d36903ac687fa425dfa0b2fe26",
+    "language": "en",
+    "title": "Introduction to Semiconductor Manufacturing",
+    "lead": "Follow one wafer on its journey from sand to chip",
+    "parts": [
+      {
+        "number": 0,
+        "title": "Before You Start",
+        "chapters": [
+          {
+            "number": 0,
+            "id": "00-overview",
+            "title": "The Big Picture",
+            "description": "The journey of a chip from design to shipment, and how the industry divides the work",
+            "source": "en/0-before-you-start/00-overview/README.md",
+            "href": "/en/course/0-before-you-start/00-overview/"
+          },
+          {
+            "number": 1,
+            "id": "01-how-a-fab-works",
+            "title": "How a Fab Works",
+            "description": "Cleanrooms, automated material handling, tools, facilities and the people in the fab",
+            "source": "en/0-before-you-start/01-how-a-fab-works/README.md",
+            "href": "/en/course/0-before-you-start/01-how-a-fab-works/"
+          }
+        ],
+        "id": "0-before-you-start",
+        "href": "/en/course/0-before-you-start/",
+        "description": "Before setting off with the wafer, take a look at the complete map, and then at the place where the whole journey happens: the fab.",
+        "fullTitle": "Part 0: Before You Start"
+      },
+      {
+        "number": 1,
+        "title": "Fundamentals",
+        "chapters": [
+          {
+            "number": 2,
+            "id": "02-transistor-basics",
+            "title": "From Physics to Transistors",
+            "description": "Semiconductors, doping, MOSFETs and CMOS, only as deep as manufacturing needs",
+            "source": "en/1-fundamentals/02-transistor-basics/README.md",
+            "href": "/en/course/1-fundamentals/02-transistor-basics/"
+          },
+          {
+            "number": 3,
+            "id": "03-sand-to-wafer",
+            "title": "From Sand to Wafer",
+            "description": "Purification, crystal growth, slicing and polishing a perfect blank wafer",
+            "source": "en/1-fundamentals/03-sand-to-wafer/README.md",
+            "href": "/en/course/1-fundamentals/03-sand-to-wafer/"
+          }
+        ],
+        "id": "1-fundamentals",
+        "href": "/en/course/1-fundamentals/",
+        "description": "Meet the thing we are building, the transistor, and the starting point of everything, a blank silicon wafer. This part goes only as deep as manufacturing needs, so no physics background is required.",
+        "fullTitle": "Part 1: Fundamentals"
+      },
+      {
+        "number": 2,
+        "title": "Process Modules",
+        "chapters": [
+          {
+            "number": 4,
+            "id": "04-fab-modules",
+            "title": "The Seven Fab Modules",
+            "description": "How PH, DF, TF, ET, IMP, CMP and WET divide the work, and what the furnace does",
+            "source": "en/2-process-modules/04-fab-modules/README.md",
+            "href": "/en/course/2-process-modules/04-fab-modules/"
+          },
+          {
+            "number": 5,
+            "id": "05-lithography",
+            "title": "Lithography",
+            "description": "Masks, photoresist and scanners: printing the circuit onto the wafer",
+            "source": "en/2-process-modules/05-lithography/README.md",
+            "href": "/en/course/2-process-modules/05-lithography/"
+          },
+          {
+            "number": 6,
+            "id": "06-thin-films",
+            "title": "Thin Films",
+            "description": "Thermal oxidation, CVD, PVD, ALD and epitaxy",
+            "source": "en/2-process-modules/06-thin-films/README.md",
+            "href": "/en/course/2-process-modules/06-thin-films/"
+          },
+          {
+            "number": 7,
+            "id": "07-etching",
+            "title": "Etching",
+            "description": "Dry and wet etching, plasma, selectivity and endpoint detection",
+            "source": "en/2-process-modules/07-etching/README.md",
+            "href": "/en/course/2-process-modules/07-etching/"
+          },
+          {
+            "number": 8,
+            "id": "08-ion-implantation",
+            "title": "Ion Implantation and Thermal Processing",
+            "description": "Dose, energy, annealing and thermal budget",
+            "source": "en/2-process-modules/08-ion-implantation/README.md",
+            "href": "/en/course/2-process-modules/08-ion-implantation/"
+          },
+          {
+            "number": 9,
+            "id": "09-cmp",
+            "title": "CMP",
+            "description": "Polishing the wafer flat: slurry, dishing, erosion and dummy fill",
+            "source": "en/2-process-modules/09-cmp/README.md",
+            "href": "/en/course/2-process-modules/09-cmp/"
+          },
+          {
+            "number": 10,
+            "id": "10-cleaning",
+            "title": "Cleaning and Contamination Control",
+            "description": "RCA cleaning, Q-time and cross-contamination",
+            "source": "en/2-process-modules/10-cleaning/README.md",
+            "href": "/en/course/2-process-modules/10-cleaning/"
+          },
+          {
+            "number": 11,
+            "id": "11-metallization",
+            "title": "Metallization",
+            "description": "Contacts, copper damascene and low-k dielectrics",
+            "source": "en/2-process-modules/11-metallization/README.md",
+            "href": "/en/course/2-process-modules/11-metallization/"
+          }
+        ],
+        "id": "2-process-modules",
+        "href": "/en/course/2-process-modules/",
+        "description": "A fab runs hundreds to more than a thousand process steps, but most of them are combinations of a few basic process modules. This part first spends a chapter on the seven modules that run each part of the process in a fab. It then introduces each module in turn: what it does, which tools it uses, which numbers matter, and what typically goes wrong.",
+        "fullTitle": "Part 2: Process Modules"
+      },
+      {
+        "number": 3,
+        "title": "Process Integration",
+        "chapters": [
+          {
+            "number": 12,
+            "id": "12-cmos-process-flow",
+            "title": "A Complete CMOS Process Flow",
+            "description": "FEOL, MOL, BEOL and the number of mask layers",
+            "source": "en/3-integration/12-cmos-process-flow/README.md",
+            "href": "/en/course/3-integration/12-cmos-process-flow/"
+          },
+          {
+            "number": 13,
+            "id": "13-advanced-transistors",
+            "title": "Advanced Transistor Structures",
+            "description": "FinFET, GAA and backside power delivery",
+            "source": "en/3-integration/13-advanced-transistors/README.md",
+            "href": "/en/course/3-integration/13-advanced-transistors/"
+          },
+          {
+            "number": 14,
+            "id": "14-memory",
+            "title": "Memory Processes",
+            "description": "DRAM, 3D NAND and HBM",
+            "source": "en/3-integration/14-memory/README.md",
+            "href": "/en/course/3-integration/14-memory/"
+          },
+          {
+            "number": 15,
+            "id": "15-process-nodes",
+            "title": "What Does \"3 nm\" Really Mean?",
+            "description": "Process nodes, pitches and transistor density",
+            "source": "en/3-integration/15-process-nodes/README.md",
+            "href": "/en/course/3-integration/15-process-nodes/"
+          }
+        ],
+        "id": "3-integration",
+        "href": "/en/course/3-integration/",
+        "description": "Connect the modules from Part 2 into one complete flow, see how transistors went from planar to three-dimensional, and see how the same modules are used to build memory. Finally, find out what the \"nanometers\" in the news really mean.",
+        "fullTitle": "Part 3: Process Integration"
+      },
+      {
+        "number": 4,
+        "title": "Quality and Yield",
+        "chapters": [
+          {
+            "number": 16,
+            "id": "16-metrology",
+            "title": "Metrology and Inspection",
+            "description": "Film thickness, CD, overlay, defect inspection and sampling",
+            "source": "en/4-yield-and-quality/16-metrology/README.md",
+            "href": "/en/course/4-yield-and-quality/16-metrology/"
+          },
+          {
+            "number": 17,
+            "id": "17-yield-analysis",
+            "title": "Yield and Failure Analysis",
+            "description": "Reading wafer maps, commonality analysis and failure analysis",
+            "source": "en/4-yield-and-quality/17-yield-analysis/README.md",
+            "href": "/en/course/4-yield-and-quality/17-yield-analysis/"
+          },
+          {
+            "number": 18,
+            "id": "18-process-control",
+            "title": "Process Control",
+            "description": "SPC, Cpk, R2R and FDC",
+            "source": "en/4-yield-and-quality/18-process-control/README.md",
+            "href": "/en/course/4-yield-and-quality/18-process-control/"
+          },
+          {
+            "number": 19,
+            "id": "19-abnormality-handling",
+            "title": "Handling Abnormalities and Engineering Changes",
+            "description": "OCAP, holds, MRB and change management",
+            "source": "en/4-yield-and-quality/19-abnormality-handling/README.md",
+            "href": "/en/course/4-yield-and-quality/19-abnormality-handling/"
+          }
+        ],
+        "id": "4-yield-and-quality",
+        "href": "/en/course/4-yield-and-quality/",
+        "description": "Being able to make a chip is not enough. Every wafer has to come out equally good. This part explains how a fab measures and inspects, analyzes yield, keeps its processes stable, and responds when something goes wrong.",
+        "fullTitle": "Part 4: Quality and Yield"
+      },
+      {
+        "number": 5,
+        "title": "Back End — Test and Packaging",
+        "chapters": [
+          {
+            "number": 20,
+            "id": "20-wafer-test",
+            "title": "Wafer Test",
+            "description": "WAT and CP: finding the good dies",
+            "source": "en/5-backend/20-wafer-test/README.md",
+            "href": "/en/course/5-backend/20-wafer-test/"
+          },
+          {
+            "number": 21,
+            "id": "21-packaging",
+            "title": "Packaging",
+            "description": "Dicing, wire bonding, flip chip and common package types",
+            "source": "en/5-backend/21-packaging/README.md",
+            "href": "/en/course/5-backend/21-packaging/"
+          },
+          {
+            "number": 22,
+            "id": "22-advanced-packaging",
+            "title": "Advanced Packaging",
+            "description": "2.5D, 3D stacking, hybrid bonding and chiplets",
+            "source": "en/5-backend/22-advanced-packaging/README.md",
+            "href": "/en/course/5-backend/22-advanced-packaging/"
+          },
+          {
+            "number": 23,
+            "id": "23-final-test-and-reliability",
+            "title": "Final Test and Reliability",
+            "description": "Burn-in, the bathtub curve, reliability tests and failure mechanisms",
+            "source": "en/5-backend/23-final-test-and-reliability/README.md",
+            "href": "/en/course/5-backend/23-final-test-and-reliability/"
+          }
+        ],
+        "id": "5-backend",
+        "href": "/en/course/5-backend/",
+        "description": "After the wafer leaves the fab, it still has to be tested, diced, packaged and tested again before it becomes a chip that can go into a product.",
+        "fullTitle": "Part 5: Back End — Test and Packaging"
+      },
+      {
+        "number": 6,
+        "title": "Beyond the Fab",
+        "chapters": [
+          {
+            "number": 24,
+            "id": "24-fab-systems",
+            "title": "How Systems Run the Fab",
+            "description": "MES, equipment automation, interlocks and wafer history",
+            "source": "en/6-beyond-the-fab/24-fab-systems/README.md",
+            "href": "/en/course/6-beyond-the-fab/24-fab-systems/"
+          },
+          {
+            "number": 25,
+            "id": "25-process-and-firmware",
+            "title": "How the Process Shapes Firmware",
+            "description": "DRAM refresh, Row Hammer, ECC, NAND and chip revisions",
+            "source": "en/6-beyond-the-fab/25-process-and-firmware/README.md",
+            "href": "/en/course/6-beyond-the-fab/25-process-and-firmware/"
+          }
+        ],
+        "id": "6-beyond-the-fab",
+        "href": "/en/course/6-beyond-the-fab/",
+        "description": "Finally, look at the whole journey again from two different angles: how factory systems manage every single wafer, and how the physical limits of the process show up in firmware and software.",
+        "fullTitle": "Part 6: Beyond the Fab"
+      }
+    ],
+    "appendices": [
+      {
+        "letter": "A",
+        "title": "Appendix A: Glossary",
+        "source": "en/appendix/glossary.md",
+        "description": "Over two hundred terms in English and Traditional Chinese, with abbreviations",
+        "id": "glossary",
+        "href": "/en/appendix/glossary/"
+      },
+      {
+        "letter": "B",
+        "title": "Appendix B: Fab Jargon",
+        "source": "en/appendix/fab-jargon.md",
+        "description": "Everyday expressions heard in a fab, with example sentences",
+        "id": "fab-jargon",
+        "href": "/en/appendix/fab-jargon/"
+      },
+      {
+        "letter": "C",
+        "title": "Appendix C: Further Reading",
+        "source": "en/appendix/further-reading.md",
+        "description": "Textbooks, industry standards and conferences",
+        "id": "further-reading",
+        "href": "/en/appendix/further-reading/"
+      }
+    ],
+    "pages": [
+      {
+        "source": "en/0-before-you-start/README.md",
+        "href": "/en/course/0-before-you-start/",
+        "title": "第 0 部 开始之前",
+        "output": "en/course/0-before-you-start/index.mdx"
+      },
+      {
+        "number": 0,
+        "id": "00-overview",
+        "title": "半导体制造全景",
+        "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+        "source": "en/0-before-you-start/00-overview/README.md",
+        "href": "/en/course/0-before-you-start/00-overview/",
+        "output": "en/course/0-before-you-start/00-overview.mdx"
+      },
+      {
+        "number": 1,
+        "id": "01-how-a-fab-works",
+        "title": "晶圆厂如何运行",
+        "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+        "source": "en/0-before-you-start/01-how-a-fab-works/README.md",
+        "href": "/en/course/0-before-you-start/01-how-a-fab-works/",
+        "output": "en/course/0-before-you-start/01-how-a-fab-works.mdx"
+      },
+      {
+        "source": "en/1-fundamentals/README.md",
+        "href": "/en/course/1-fundamentals/",
+        "title": "第 1 部 基础",
+        "output": "en/course/1-fundamentals/index.mdx"
+      },
+      {
+        "number": 2,
+        "id": "02-transistor-basics",
+        "title": "从物理到晶体管",
+        "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+        "source": "en/1-fundamentals/02-transistor-basics/README.md",
+        "href": "/en/course/1-fundamentals/02-transistor-basics/",
+        "output": "en/course/1-fundamentals/02-transistor-basics.mdx"
+      },
+      {
+        "number": 3,
+        "id": "03-sand-to-wafer",
+        "title": "从沙子到晶圆",
+        "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+        "source": "en/1-fundamentals/03-sand-to-wafer/README.md",
+        "href": "/en/course/1-fundamentals/03-sand-to-wafer/",
+        "output": "en/course/1-fundamentals/03-sand-to-wafer.mdx"
+      },
+      {
+        "source": "en/2-process-modules/README.md",
+        "href": "/en/course/2-process-modules/",
+        "title": "第 2 部 工艺模块",
+        "output": "en/course/2-process-modules/index.mdx"
+      },
+      {
+        "number": 4,
+        "id": "04-fab-modules",
+        "title": "晶圆厂的七个 Module",
+        "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+        "source": "en/2-process-modules/04-fab-modules/README.md",
+        "href": "/en/course/2-process-modules/04-fab-modules/",
+        "output": "en/course/2-process-modules/04-fab-modules.mdx"
+      },
+      {
+        "number": 5,
+        "id": "05-lithography",
+        "title": "光刻",
+        "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+        "source": "en/2-process-modules/05-lithography/README.md",
+        "href": "/en/course/2-process-modules/05-lithography/",
+        "output": "en/course/2-process-modules/05-lithography.mdx"
+      },
+      {
+        "number": 6,
+        "id": "06-thin-films",
+        "title": "薄膜",
+        "description": "热氧化、CVD、PVD、ALD 与外延",
+        "source": "en/2-process-modules/06-thin-films/README.md",
+        "href": "/en/course/2-process-modules/06-thin-films/",
+        "output": "en/course/2-process-modules/06-thin-films.mdx"
+      },
+      {
+        "number": 7,
+        "id": "07-etching",
+        "title": "刻蚀",
+        "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+        "source": "en/2-process-modules/07-etching/README.md",
+        "href": "/en/course/2-process-modules/07-etching/",
+        "output": "en/course/2-process-modules/07-etching.mdx"
+      },
+      {
+        "number": 8,
+        "id": "08-ion-implantation",
+        "title": "离子注入与热处理",
+        "description": "剂量、能量、退火与热预算",
+        "source": "en/2-process-modules/08-ion-implantation/README.md",
+        "href": "/en/course/2-process-modules/08-ion-implantation/",
+        "output": "en/course/2-process-modules/08-ion-implantation.mdx"
+      },
+      {
+        "number": 9,
+        "id": "09-cmp",
+        "title": "CMP",
+        "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+        "source": "en/2-process-modules/09-cmp/README.md",
+        "href": "/en/course/2-process-modules/09-cmp/",
+        "output": "en/course/2-process-modules/09-cmp/index.mdx"
+      },
+      {
+        "number": 10,
+        "id": "10-cleaning",
+        "title": "清洗与污染控制",
+        "description": "RCA 清洗、Q-Time 与交叉污染",
+        "source": "en/2-process-modules/10-cleaning/README.md",
+        "href": "/en/course/2-process-modules/10-cleaning/",
+        "output": "en/course/2-process-modules/10-cleaning.mdx"
+      },
+      {
+        "number": 11,
+        "id": "11-metallization",
+        "title": "金属化",
+        "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+        "source": "en/2-process-modules/11-metallization/README.md",
+        "href": "/en/course/2-process-modules/11-metallization/",
+        "output": "en/course/2-process-modules/11-metallization.mdx"
+      },
+      {
+        "source": "en/3-integration/README.md",
+        "href": "/en/course/3-integration/",
+        "title": "第 3 部 工艺集成",
+        "output": "en/course/3-integration/index.mdx"
+      },
+      {
+        "number": 12,
+        "id": "12-cmos-process-flow",
+        "title": "走一遍完整的 CMOS 流程",
+        "description": "FEOL、MOL、BEOL 与掩模版层数",
+        "source": "en/3-integration/12-cmos-process-flow/README.md",
+        "href": "/en/course/3-integration/12-cmos-process-flow/",
+        "output": "en/course/3-integration/12-cmos-process-flow.mdx"
+      },
+      {
+        "number": 13,
+        "id": "13-advanced-transistors",
+        "title": "先进晶体管结构",
+        "description": "FinFET、GAA 与背面供电",
+        "source": "en/3-integration/13-advanced-transistors/README.md",
+        "href": "/en/course/3-integration/13-advanced-transistors/",
+        "output": "en/course/3-integration/13-advanced-transistors.mdx"
+      },
+      {
+        "number": 14,
+        "id": "14-memory",
+        "title": "存储器工艺",
+        "description": "DRAM、3D NAND 与 HBM",
+        "source": "en/3-integration/14-memory/README.md",
+        "href": "/en/course/3-integration/14-memory/",
+        "output": "en/course/3-integration/14-memory.mdx"
+      },
+      {
+        "number": 15,
+        "id": "15-process-nodes",
+        "title": "「几纳米」是什么意思",
+        "description": "工艺节点、间距与晶体管密度",
+        "source": "en/3-integration/15-process-nodes/README.md",
+        "href": "/en/course/3-integration/15-process-nodes/",
+        "output": "en/course/3-integration/15-process-nodes.mdx"
+      },
+      {
+        "source": "en/4-yield-and-quality/README.md",
+        "href": "/en/course/4-yield-and-quality/",
+        "title": "第 4 部 质量与良率",
+        "output": "en/course/4-yield-and-quality/index.mdx"
+      },
+      {
+        "number": 16,
+        "id": "16-metrology",
+        "title": "测量与检测",
+        "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+        "source": "en/4-yield-and-quality/16-metrology/README.md",
+        "href": "/en/course/4-yield-and-quality/16-metrology/",
+        "output": "en/course/4-yield-and-quality/16-metrology.mdx"
+      },
+      {
+        "number": 17,
+        "id": "17-yield-analysis",
+        "title": "良率与失效分析",
+        "description": "晶圆图判读、共因分析与失效分析",
+        "source": "en/4-yield-and-quality/17-yield-analysis/README.md",
+        "href": "/en/course/4-yield-and-quality/17-yield-analysis/",
+        "output": "en/course/4-yield-and-quality/17-yield-analysis.mdx"
+      },
+      {
+        "number": 18,
+        "id": "18-process-control",
+        "title": "工艺控制",
+        "description": "SPC、Cpk、R2R 与 FDC",
+        "source": "en/4-yield-and-quality/18-process-control/README.md",
+        "href": "/en/course/4-yield-and-quality/18-process-control/",
+        "output": "en/course/4-yield-and-quality/18-process-control.mdx"
+      },
+      {
+        "number": 19,
+        "id": "19-abnormality-handling",
+        "title": "异常处理与工程变更",
+        "description": "OCAP、Hold、MRB 与变更管理",
+        "source": "en/4-yield-and-quality/19-abnormality-handling/README.md",
+        "href": "/en/course/4-yield-and-quality/19-abnormality-handling/",
+        "output": "en/course/4-yield-and-quality/19-abnormality-handling.mdx"
+      },
+      {
+        "source": "en/5-backend/README.md",
+        "href": "/en/course/5-backend/",
+        "title": "第 5 部 后段：测试与封装",
+        "output": "en/course/5-backend/index.mdx"
+      },
+      {
+        "number": 20,
+        "id": "20-wafer-test",
+        "title": "晶圆测试",
+        "description": "WAT 与 CP，找出好的裸片",
+        "source": "en/5-backend/20-wafer-test/README.md",
+        "href": "/en/course/5-backend/20-wafer-test/",
+        "output": "en/course/5-backend/20-wafer-test.mdx"
+      },
+      {
+        "number": 21,
+        "id": "21-packaging",
+        "title": "封装",
+        "description": "切割、引线键合、倒装芯片与常见的封装形式",
+        "source": "en/5-backend/21-packaging/README.md",
+        "href": "/en/course/5-backend/21-packaging/",
+        "output": "en/course/5-backend/21-packaging.mdx"
+      },
+      {
+        "number": 22,
+        "id": "22-advanced-packaging",
+        "title": "先进封装",
+        "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+        "source": "en/5-backend/22-advanced-packaging/README.md",
+        "href": "/en/course/5-backend/22-advanced-packaging/",
+        "output": "en/course/5-backend/22-advanced-packaging.mdx"
+      },
+      {
+        "number": 23,
+        "id": "23-final-test-and-reliability",
+        "title": "最终测试与可靠性",
+        "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+        "source": "en/5-backend/23-final-test-and-reliability/README.md",
+        "href": "/en/course/5-backend/23-final-test-and-reliability/",
+        "output": "en/course/5-backend/23-final-test-and-reliability.mdx"
+      },
+      {
+        "source": "en/6-beyond-the-fab/README.md",
+        "href": "/en/course/6-beyond-the-fab/",
+        "title": "第 6 部 走出晶圆厂",
+        "output": "en/course/6-beyond-the-fab/index.mdx"
+      },
+      {
+        "number": 24,
+        "id": "24-fab-systems",
+        "title": "工厂如何被系统管理",
+        "description": "MES、设备自动化、防呆与晶圆履历",
+        "source": "en/6-beyond-the-fab/24-fab-systems/README.md",
+        "href": "/en/course/6-beyond-the-fab/24-fab-systems/",
+        "output": "en/course/6-beyond-the-fab/24-fab-systems.mdx"
+      },
+      {
+        "number": 25,
+        "id": "25-process-and-firmware",
+        "title": "工艺如何影响固件",
+        "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+        "source": "en/6-beyond-the-fab/25-process-and-firmware/README.md",
+        "href": "/en/course/6-beyond-the-fab/25-process-and-firmware/",
+        "output": "en/course/6-beyond-the-fab/25-process-and-firmware.mdx"
+      },
+      {
+        "source": "en/appendix/README.md",
+        "href": "/en/appendix/",
+        "title": "附录",
+        "output": "en/appendix/index.mdx"
+      },
+      {
+        "letter": "A",
+        "title": "术语总表",
+        "source": "en/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/en/appendix/glossary/",
+        "output": "en/appendix/glossary.mdx"
+      },
+      {
+        "letter": "B",
+        "title": "现场行话",
+        "source": "en/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/en/appendix/fab-jargon/",
+        "output": "en/appendix/fab-jargon.mdx"
+      },
+      {
+        "letter": "C",
+        "title": "延伸阅读",
+        "source": "en/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/en/appendix/further-reading/",
+        "output": "en/appendix/further-reading.mdx"
+      }
+    ]
+  },
+  "ja": {
+    "repository": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+    "commit": "c0a2b06f7a8112d36903ac687fa425dfa0b2fe26",
+    "language": "ja",
+    "title": "半導体製造入門",
+    "lead": "1 枚のウェーハを追いかけて、砂からチップまでの旅をたどる",
+    "parts": [
+      {
+        "number": 0,
+        "title": "はじめる前に",
+        "chapters": [
+          {
+            "number": 0,
+            "id": "00-overview",
+            "title": "半導体製造の全体像",
+            "description": "チップが設計から出荷までたどる旅と、業界の分業",
+            "source": "ja/0-before-you-start/00-overview/README.md",
+            "href": "/ja/course/0-before-you-start/00-overview/"
+          },
+          {
+            "number": 1,
+            "id": "01-how-a-fab-works",
+            "title": "ファブの仕組み",
+            "description": "クリーンルーム、自動搬送、装置、ユーティリティ、ファブで働く人々",
+            "source": "ja/0-before-you-start/01-how-a-fab-works/README.md",
+            "href": "/ja/course/0-before-you-start/01-how-a-fab-works/"
+          }
+        ],
+        "id": "0-before-you-start",
+        "href": "/ja/course/0-before-you-start/",
+        "description": "ウェーハと一緒に出発する前に、まず全体の地図を見て、それから旅の舞台であるファブを知りましょう。",
+        "fullTitle": "第 0 部　はじめる前に"
+      },
+      {
+        "number": 1,
+        "title": "基礎",
+        "chapters": [
+          {
+            "number": 2,
+            "id": "02-transistor-basics",
+            "title": "物理からトランジスタへ",
+            "description": "半導体、ドーピング、MOSFET、CMOS を製造に必要な範囲で",
+            "source": "ja/1-fundamentals/02-transistor-basics/README.md",
+            "href": "/ja/course/1-fundamentals/02-transistor-basics/"
+          },
+          {
+            "number": 3,
+            "id": "03-sand-to-wafer",
+            "title": "砂からウェーハへ",
+            "description": "精製、結晶成長、スライス、研磨で完璧なベアウェーハを作る",
+            "source": "ja/1-fundamentals/03-sand-to-wafer/README.md",
+            "href": "/ja/course/1-fundamentals/03-sand-to-wafer/"
+          }
+        ],
+        "id": "1-fundamentals",
+        "href": "/ja/course/1-fundamentals/",
+        "description": "これから作るもの、トランジスタと、すべての出発点である 1 枚のベアウェーハを知ります。製造に必要な範囲だけを扱うので、物理の予備知識はいりません。",
+        "fullTitle": "第 1 部　基礎"
+      },
+      {
+        "number": 2,
+        "title": "プロセスモジュール",
+        "chapters": [
+          {
+            "number": 4,
+            "id": "04-fab-modules",
+            "title": "ファブの 7 つのモジュール",
+            "description": "PH、DF、TF、ET、IMP、CMP、WET の分担と、炉が受け持つプロセス",
+            "source": "ja/2-process-modules/04-fab-modules/README.md",
+            "href": "/ja/course/2-process-modules/04-fab-modules/"
+          },
+          {
+            "number": 5,
+            "id": "05-lithography",
+            "title": "リソグラフィ",
+            "description": "マスク、レジスト、露光装置で回路をウェーハに「印刷」する",
+            "source": "ja/2-process-modules/05-lithography/README.md",
+            "href": "/ja/course/2-process-modules/05-lithography/"
+          },
+          {
+            "number": 6,
+            "id": "06-thin-films",
+            "title": "薄膜",
+            "description": "熱酸化、CVD、PVD、ALD、エピタキシー",
+            "source": "ja/2-process-modules/06-thin-films/README.md",
+            "href": "/ja/course/2-process-modules/06-thin-films/"
+          },
+          {
+            "number": 7,
+            "id": "07-etching",
+            "title": "エッチング",
+            "description": "ドライとウェット、プラズマ、選択比、終点検出",
+            "source": "ja/2-process-modules/07-etching/README.md",
+            "href": "/ja/course/2-process-modules/07-etching/"
+          },
+          {
+            "number": 8,
+            "id": "08-ion-implantation",
+            "title": "イオン注入と熱処理",
+            "description": "ドーズ、エネルギー、アニール、熱履歴",
+            "source": "ja/2-process-modules/08-ion-implantation/README.md",
+            "href": "/ja/course/2-process-modules/08-ion-implantation/"
+          },
+          {
+            "number": 9,
+            "id": "09-cmp",
+            "title": "CMP",
+            "description": "ウェーハを平らに磨く：スラリー、ディッシング、エロージョン、ダミーパターン",
+            "source": "ja/2-process-modules/09-cmp/README.md",
+            "href": "/ja/course/2-process-modules/09-cmp/"
+          },
+          {
+            "number": 10,
+            "id": "10-cleaning",
+            "title": "洗浄と汚染管理",
+            "description": "RCA 洗浄、Q タイム、クロスコンタミネーション",
+            "source": "ja/2-process-modules/10-cleaning/README.md",
+            "href": "/ja/course/2-process-modules/10-cleaning/"
+          },
+          {
+            "number": 11,
+            "id": "11-metallization",
+            "title": "メタライゼーション",
+            "description": "コンタクト、銅ダマシン、Low-k 材料",
+            "source": "ja/2-process-modules/11-metallization/README.md",
+            "href": "/ja/course/2-process-modules/11-metallization/"
+          }
+        ],
+        "id": "2-process-modules",
+        "href": "/ja/course/2-process-modules/",
+        "description": "ファブには数百から千を超える工程がありますが、その大部分はいくつかの基本的な「プロセスモジュール」の組み合わせです。この部では、まずファブで工程を分担する 7 つのモジュールを 1 章で紹介し、そのあと各モジュールを順に取り上げ、何をするのか、どんな装置を使うのか、どの数値が重要か、どんな問題が起きやすいかを説明します。",
+        "fullTitle": "第 2 部　プロセスモジュール"
+      },
+      {
+        "number": 3,
+        "title": "プロセスインテグレーション",
+        "chapters": [
+          {
+            "number": 12,
+            "id": "12-cmos-process-flow",
+            "title": "CMOS プロセスフローを一通り",
+            "description": "FEOL、MOL、BEOL とマスク枚数",
+            "source": "ja/3-integration/12-cmos-process-flow/README.md",
+            "href": "/ja/course/3-integration/12-cmos-process-flow/"
+          },
+          {
+            "number": 13,
+            "id": "13-advanced-transistors",
+            "title": "先端トランジスタ構造",
+            "description": "FinFET、GAA、裏面電源供給",
+            "source": "ja/3-integration/13-advanced-transistors/README.md",
+            "href": "/ja/course/3-integration/13-advanced-transistors/"
+          },
+          {
+            "number": 14,
+            "id": "14-memory",
+            "title": "メモリのプロセス",
+            "description": "DRAM、3D NAND、HBM",
+            "source": "ja/3-integration/14-memory/README.md",
+            "href": "/ja/course/3-integration/14-memory/"
+          },
+          {
+            "number": 15,
+            "id": "15-process-nodes",
+            "title": "「何ナノ」とは何か",
+            "description": "プロセスノード、ピッチ、トランジスタ密度",
+            "source": "ja/3-integration/15-process-nodes/README.md",
+            "href": "/ja/course/3-integration/15-process-nodes/"
+          }
+        ],
+        "id": "3-integration",
+        "href": "/ja/course/3-integration/",
+        "description": "第 2 部のモジュールを一つの完全な流れにつなげ、トランジスタが平面から立体へ進化した様子と、同じモジュールでメモリがどう作られるかを見ます。最後に、ニュースでよく聞く「何ナノ」の本当の意味を読み解きます。",
+        "fullTitle": "第 3 部　プロセスインテグレーション"
+      },
+      {
+        "number": 4,
+        "title": "品質と歩留まり",
+        "chapters": [
+          {
+            "number": 16,
+            "id": "16-metrology",
+            "title": "計測と検査",
+            "description": "膜厚、CD、重ね合わせ、欠陥検査、サンプリング",
+            "source": "ja/4-yield-and-quality/16-metrology/README.md",
+            "href": "/ja/course/4-yield-and-quality/16-metrology/"
+          },
+          {
+            "number": 17,
+            "id": "17-yield-analysis",
+            "title": "歩留まりと故障解析",
+            "description": "ウェーハマップの読み方、共通性解析、故障解析",
+            "source": "ja/4-yield-and-quality/17-yield-analysis/README.md",
+            "href": "/ja/course/4-yield-and-quality/17-yield-analysis/"
+          },
+          {
+            "number": 18,
+            "id": "18-process-control",
+            "title": "プロセス制御",
+            "description": "SPC、Cpk、R2R、FDC",
+            "source": "ja/4-yield-and-quality/18-process-control/README.md",
+            "href": "/ja/course/4-yield-and-quality/18-process-control/"
+          },
+          {
+            "number": 19,
+            "id": "19-abnormality-handling",
+            "title": "異常処置と変更管理",
+            "description": "OCAP、ホールド、MRB、変更管理",
+            "source": "ja/4-yield-and-quality/19-abnormality-handling/README.md",
+            "href": "/ja/course/4-yield-and-quality/19-abnormality-handling/"
+          }
+        ],
+        "id": "4-yield-and-quality",
+        "href": "/ja/course/4-yield-and-quality/",
+        "description": "作れるだけでは不十分で、どのウェーハも同じように良くなければなりません。この部では、ファブがどう計測・検査し、歩留まりを解析し、プロセスを安定させ、問題が起きたときにどう対応するかを説明します。",
+        "fullTitle": "第 4 部　品質と歩留まり"
+      },
+      {
+        "number": 5,
+        "title": "後工程：テストとパッケージング",
+        "chapters": [
+          {
+            "number": 20,
+            "id": "20-wafer-test",
+            "title": "ウェーハテスト",
+            "description": "WAT と CP で良品ダイを見つける",
+            "source": "ja/5-backend/20-wafer-test/README.md",
+            "href": "/ja/course/5-backend/20-wafer-test/"
+          },
+          {
+            "number": 21,
+            "id": "21-packaging",
+            "title": "パッケージング",
+            "description": "ダイシング、ワイヤボンディング、フリップチップ、主なパッケージ",
+            "source": "ja/5-backend/21-packaging/README.md",
+            "href": "/ja/course/5-backend/21-packaging/"
+          },
+          {
+            "number": 22,
+            "id": "22-advanced-packaging",
+            "title": "先端パッケージング",
+            "description": "2.5D、3D 積層、ハイブリッドボンディング、チップレット",
+            "source": "ja/5-backend/22-advanced-packaging/README.md",
+            "href": "/ja/course/5-backend/22-advanced-packaging/"
+          },
+          {
+            "number": 23,
+            "id": "23-final-test-and-reliability",
+            "title": "最終テストと信頼性",
+            "description": "バーンイン、バスタブ曲線、信頼性試験、故障メカニズム",
+            "source": "ja/5-backend/23-final-test-and-reliability/README.md",
+            "href": "/ja/course/5-backend/23-final-test-and-reliability/"
+          }
+        ],
+        "id": "5-backend",
+        "href": "/ja/course/5-backend/",
+        "description": "ウェーハはファブを出たあとも、テスト、ダイシング、パッケージング、最終テストを経て、ようやく製品に組み込めるチップになります。",
+        "fullTitle": "第 5 部　後工程：テストとパッケージング"
+      },
+      {
+        "number": 6,
+        "title": "ファブの外へ",
+        "chapters": [
+          {
+            "number": 24,
+            "id": "24-fab-systems",
+            "title": "システムによるファブ運営",
+            "description": "MES、装置自動化、インターロック、ウェーハの履歴",
+            "source": "ja/6-beyond-the-fab/24-fab-systems/README.md",
+            "href": "/ja/course/6-beyond-the-fab/24-fab-systems/"
+          },
+          {
+            "number": 25,
+            "id": "25-process-and-firmware",
+            "title": "プロセスとファームウェア",
+            "description": "DRAM リフレッシュ、Row Hammer、ECC、NAND、チップの改版",
+            "source": "ja/6-beyond-the-fab/25-process-and-firmware/README.md",
+            "href": "/ja/course/6-beyond-the-fab/25-process-and-firmware/"
+          }
+        ],
+        "id": "6-beyond-the-fab",
+        "href": "/ja/course/6-beyond-the-fab/",
+        "description": "最後に、二つの異なる視点から旅全体を見直します。工場のシステムが 1 枚 1 枚のウェーハをどう管理しているか、そしてプロセスの物理的な限界がファームウェアとソフトウェアにどう現れるかです。",
+        "fullTitle": "第 6 部　ファブの外へ"
+      }
+    ],
+    "appendices": [
+      {
+        "letter": "A",
+        "title": "付録 A　用語集",
+        "source": "ja/appendix/glossary.md",
+        "description": "200 を超える用語の日本語・英語・中国語対照と略語",
+        "id": "glossary",
+        "href": "/ja/appendix/glossary/"
+      },
+      {
+        "letter": "B",
+        "title": "付録 B　現場用語",
+        "source": "ja/appendix/fab-jargon.md",
+        "description": "ファブでよく聞く言い回しと例文",
+        "id": "fab-jargon",
+        "href": "/ja/appendix/fab-jargon/"
+      },
+      {
+        "letter": "C",
+        "title": "付録 C　参考文献",
+        "source": "ja/appendix/further-reading.md",
+        "description": "教科書、業界標準、学会",
+        "id": "further-reading",
+        "href": "/ja/appendix/further-reading/"
+      }
+    ],
+    "pages": [
+      {
+        "source": "ja/0-before-you-start/README.md",
+        "href": "/ja/course/0-before-you-start/",
+        "title": "第 0 部 开始之前",
+        "output": "ja/course/0-before-you-start/index.mdx"
+      },
+      {
+        "number": 0,
+        "id": "00-overview",
+        "title": "半导体制造全景",
+        "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+        "source": "ja/0-before-you-start/00-overview/README.md",
+        "href": "/ja/course/0-before-you-start/00-overview/",
+        "output": "ja/course/0-before-you-start/00-overview.mdx"
+      },
+      {
+        "number": 1,
+        "id": "01-how-a-fab-works",
+        "title": "晶圆厂如何运行",
+        "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+        "source": "ja/0-before-you-start/01-how-a-fab-works/README.md",
+        "href": "/ja/course/0-before-you-start/01-how-a-fab-works/",
+        "output": "ja/course/0-before-you-start/01-how-a-fab-works.mdx"
+      },
+      {
+        "source": "ja/1-fundamentals/README.md",
+        "href": "/ja/course/1-fundamentals/",
+        "title": "第 1 部 基础",
+        "output": "ja/course/1-fundamentals/index.mdx"
+      },
+      {
+        "number": 2,
+        "id": "02-transistor-basics",
+        "title": "从物理到晶体管",
+        "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+        "source": "ja/1-fundamentals/02-transistor-basics/README.md",
+        "href": "/ja/course/1-fundamentals/02-transistor-basics/",
+        "output": "ja/course/1-fundamentals/02-transistor-basics.mdx"
+      },
+      {
+        "number": 3,
+        "id": "03-sand-to-wafer",
+        "title": "从沙子到晶圆",
+        "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+        "source": "ja/1-fundamentals/03-sand-to-wafer/README.md",
+        "href": "/ja/course/1-fundamentals/03-sand-to-wafer/",
+        "output": "ja/course/1-fundamentals/03-sand-to-wafer.mdx"
+      },
+      {
+        "source": "ja/2-process-modules/README.md",
+        "href": "/ja/course/2-process-modules/",
+        "title": "第 2 部 工艺模块",
+        "output": "ja/course/2-process-modules/index.mdx"
+      },
+      {
+        "number": 4,
+        "id": "04-fab-modules",
+        "title": "晶圆厂的七个 Module",
+        "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+        "source": "ja/2-process-modules/04-fab-modules/README.md",
+        "href": "/ja/course/2-process-modules/04-fab-modules/",
+        "output": "ja/course/2-process-modules/04-fab-modules.mdx"
+      },
+      {
+        "number": 5,
+        "id": "05-lithography",
+        "title": "光刻",
+        "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+        "source": "ja/2-process-modules/05-lithography/README.md",
+        "href": "/ja/course/2-process-modules/05-lithography/",
+        "output": "ja/course/2-process-modules/05-lithography.mdx"
+      },
+      {
+        "number": 6,
+        "id": "06-thin-films",
+        "title": "薄膜",
+        "description": "热氧化、CVD、PVD、ALD 与外延",
+        "source": "ja/2-process-modules/06-thin-films/README.md",
+        "href": "/ja/course/2-process-modules/06-thin-films/",
+        "output": "ja/course/2-process-modules/06-thin-films.mdx"
+      },
+      {
+        "number": 7,
+        "id": "07-etching",
+        "title": "刻蚀",
+        "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+        "source": "ja/2-process-modules/07-etching/README.md",
+        "href": "/ja/course/2-process-modules/07-etching/",
+        "output": "ja/course/2-process-modules/07-etching.mdx"
+      },
+      {
+        "number": 8,
+        "id": "08-ion-implantation",
+        "title": "离子注入与热处理",
+        "description": "剂量、能量、退火与热预算",
+        "source": "ja/2-process-modules/08-ion-implantation/README.md",
+        "href": "/ja/course/2-process-modules/08-ion-implantation/",
+        "output": "ja/course/2-process-modules/08-ion-implantation.mdx"
+      },
+      {
+        "number": 9,
+        "id": "09-cmp",
+        "title": "CMP",
+        "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+        "source": "ja/2-process-modules/09-cmp/README.md",
+        "href": "/ja/course/2-process-modules/09-cmp/",
+        "output": "ja/course/2-process-modules/09-cmp/index.mdx"
+      },
+      {
+        "number": 10,
+        "id": "10-cleaning",
+        "title": "清洗与污染控制",
+        "description": "RCA 清洗、Q-Time 与交叉污染",
+        "source": "ja/2-process-modules/10-cleaning/README.md",
+        "href": "/ja/course/2-process-modules/10-cleaning/",
+        "output": "ja/course/2-process-modules/10-cleaning.mdx"
+      },
+      {
+        "number": 11,
+        "id": "11-metallization",
+        "title": "金属化",
+        "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+        "source": "ja/2-process-modules/11-metallization/README.md",
+        "href": "/ja/course/2-process-modules/11-metallization/",
+        "output": "ja/course/2-process-modules/11-metallization.mdx"
+      },
+      {
+        "source": "ja/3-integration/README.md",
+        "href": "/ja/course/3-integration/",
+        "title": "第 3 部 工艺集成",
+        "output": "ja/course/3-integration/index.mdx"
+      },
+      {
+        "number": 12,
+        "id": "12-cmos-process-flow",
+        "title": "走一遍完整的 CMOS 流程",
+        "description": "FEOL、MOL、BEOL 与掩模版层数",
+        "source": "ja/3-integration/12-cmos-process-flow/README.md",
+        "href": "/ja/course/3-integration/12-cmos-process-flow/",
+        "output": "ja/course/3-integration/12-cmos-process-flow.mdx"
+      },
+      {
+        "number": 13,
+        "id": "13-advanced-transistors",
+        "title": "先进晶体管结构",
+        "description": "FinFET、GAA 与背面供电",
+        "source": "ja/3-integration/13-advanced-transistors/README.md",
+        "href": "/ja/course/3-integration/13-advanced-transistors/",
+        "output": "ja/course/3-integration/13-advanced-transistors.mdx"
+      },
+      {
+        "number": 14,
+        "id": "14-memory",
+        "title": "存储器工艺",
+        "description": "DRAM、3D NAND 与 HBM",
+        "source": "ja/3-integration/14-memory/README.md",
+        "href": "/ja/course/3-integration/14-memory/",
+        "output": "ja/course/3-integration/14-memory.mdx"
+      },
+      {
+        "number": 15,
+        "id": "15-process-nodes",
+        "title": "「几纳米」是什么意思",
+        "description": "工艺节点、间距与晶体管密度",
+        "source": "ja/3-integration/15-process-nodes/README.md",
+        "href": "/ja/course/3-integration/15-process-nodes/",
+        "output": "ja/course/3-integration/15-process-nodes.mdx"
+      },
+      {
+        "source": "ja/4-yield-and-quality/README.md",
+        "href": "/ja/course/4-yield-and-quality/",
+        "title": "第 4 部 质量与良率",
+        "output": "ja/course/4-yield-and-quality/index.mdx"
+      },
+      {
+        "number": 16,
+        "id": "16-metrology",
+        "title": "测量与检测",
+        "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+        "source": "ja/4-yield-and-quality/16-metrology/README.md",
+        "href": "/ja/course/4-yield-and-quality/16-metrology/",
+        "output": "ja/course/4-yield-and-quality/16-metrology.mdx"
+      },
+      {
+        "number": 17,
+        "id": "17-yield-analysis",
+        "title": "良率与失效分析",
+        "description": "晶圆图判读、共因分析与失效分析",
+        "source": "ja/4-yield-and-quality/17-yield-analysis/README.md",
+        "href": "/ja/course/4-yield-and-quality/17-yield-analysis/",
+        "output": "ja/course/4-yield-and-quality/17-yield-analysis.mdx"
+      },
+      {
+        "number": 18,
+        "id": "18-process-control",
+        "title": "工艺控制",
+        "description": "SPC、Cpk、R2R 与 FDC",
+        "source": "ja/4-yield-and-quality/18-process-control/README.md",
+        "href": "/ja/course/4-yield-and-quality/18-process-control/",
+        "output": "ja/course/4-yield-and-quality/18-process-control.mdx"
+      },
+      {
+        "number": 19,
+        "id": "19-abnormality-handling",
+        "title": "异常处理与工程变更",
+        "description": "OCAP、Hold、MRB 与变更管理",
+        "source": "ja/4-yield-and-quality/19-abnormality-handling/README.md",
+        "href": "/ja/course/4-yield-and-quality/19-abnormality-handling/",
+        "output": "ja/course/4-yield-and-quality/19-abnormality-handling.mdx"
+      },
+      {
+        "source": "ja/5-backend/README.md",
+        "href": "/ja/course/5-backend/",
+        "title": "第 5 部 后段：测试与封装",
+        "output": "ja/course/5-backend/index.mdx"
+      },
+      {
+        "number": 20,
+        "id": "20-wafer-test",
+        "title": "晶圆测试",
+        "description": "WAT 与 CP，找出好的裸片",
+        "source": "ja/5-backend/20-wafer-test/README.md",
+        "href": "/ja/course/5-backend/20-wafer-test/",
+        "output": "ja/course/5-backend/20-wafer-test.mdx"
+      },
+      {
+        "number": 21,
+        "id": "21-packaging",
+        "title": "封装",
+        "description": "切割、引线键合、倒装芯片与常见的封装形式",
+        "source": "ja/5-backend/21-packaging/README.md",
+        "href": "/ja/course/5-backend/21-packaging/",
+        "output": "ja/course/5-backend/21-packaging.mdx"
+      },
+      {
+        "number": 22,
+        "id": "22-advanced-packaging",
+        "title": "先进封装",
+        "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+        "source": "ja/5-backend/22-advanced-packaging/README.md",
+        "href": "/ja/course/5-backend/22-advanced-packaging/",
+        "output": "ja/course/5-backend/22-advanced-packaging.mdx"
+      },
+      {
+        "number": 23,
+        "id": "23-final-test-and-reliability",
+        "title": "最终测试与可靠性",
+        "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+        "source": "ja/5-backend/23-final-test-and-reliability/README.md",
+        "href": "/ja/course/5-backend/23-final-test-and-reliability/",
+        "output": "ja/course/5-backend/23-final-test-and-reliability.mdx"
+      },
+      {
+        "source": "ja/6-beyond-the-fab/README.md",
+        "href": "/ja/course/6-beyond-the-fab/",
+        "title": "第 6 部 走出晶圆厂",
+        "output": "ja/course/6-beyond-the-fab/index.mdx"
+      },
+      {
+        "number": 24,
+        "id": "24-fab-systems",
+        "title": "工厂如何被系统管理",
+        "description": "MES、设备自动化、防呆与晶圆履历",
+        "source": "ja/6-beyond-the-fab/24-fab-systems/README.md",
+        "href": "/ja/course/6-beyond-the-fab/24-fab-systems/",
+        "output": "ja/course/6-beyond-the-fab/24-fab-systems.mdx"
+      },
+      {
+        "number": 25,
+        "id": "25-process-and-firmware",
+        "title": "工艺如何影响固件",
+        "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+        "source": "ja/6-beyond-the-fab/25-process-and-firmware/README.md",
+        "href": "/ja/course/6-beyond-the-fab/25-process-and-firmware/",
+        "output": "ja/course/6-beyond-the-fab/25-process-and-firmware.mdx"
+      },
+      {
+        "source": "ja/appendix/README.md",
+        "href": "/ja/appendix/",
+        "title": "附录",
+        "output": "ja/appendix/index.mdx"
+      },
+      {
+        "letter": "A",
+        "title": "术语总表",
+        "source": "ja/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/ja/appendix/glossary/",
+        "output": "ja/appendix/glossary.mdx"
+      },
+      {
+        "letter": "B",
+        "title": "现场行话",
+        "source": "ja/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/ja/appendix/fab-jargon/",
+        "output": "ja/appendix/fab-jargon.mdx"
+      },
+      {
+        "letter": "C",
+        "title": "延伸阅读",
+        "source": "ja/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/ja/appendix/further-reading/",
+        "output": "ja/appendix/further-reading.mdx"
+      }
+    ]
+  },
+  "ko": {
+    "repository": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction",
+    "commit": "c0a2b06f7a8112d36903ac687fa425dfa0b2fe26",
+    "language": "ko",
+    "title": "반도체 제조 입문",
+    "lead": "웨이퍼 한 장을 따라 모래에서 칩까지의 여정을 걸어 봅니다",
+    "parts": [
+      {
+        "number": 0,
+        "title": "시작하기 전에",
+        "chapters": [
+          {
+            "number": 0,
+            "id": "00-overview",
+            "title": "반도체 제조의 전체 그림",
+            "description": "칩이 설계에서 출하까지 거치는 여정과 산업의 분업",
+            "source": "ko/0-before-you-start/00-overview/README.md",
+            "href": "/ko/course/0-before-you-start/00-overview/"
+          },
+          {
+            "number": 1,
+            "id": "01-how-a-fab-works",
+            "title": "팹은 어떻게 돌아가는가",
+            "description": "클린룸, 자동 반송, 장비, 유틸리티, 팹에서 일하는 사람들",
+            "source": "ko/0-before-you-start/01-how-a-fab-works/README.md",
+            "href": "/ko/course/0-before-you-start/01-how-a-fab-works/"
+          }
+        ],
+        "id": "0-before-you-start",
+        "href": "/ko/course/0-before-you-start/",
+        "description": "웨이퍼와 함께 출발하기 전에, 먼저 전체 지도를 보고 이 여정의 무대인 팹을 알아봅니다.",
+        "fullTitle": "제0부 시작하기 전에"
+      },
+      {
+        "number": 1,
+        "title": "기초",
+        "chapters": [
+          {
+            "number": 2,
+            "id": "02-transistor-basics",
+            "title": "물리에서 트랜지스터까지",
+            "description": "반도체, 도핑, MOSFET, CMOS를 제조에 필요한 만큼만",
+            "source": "ko/1-fundamentals/02-transistor-basics/README.md",
+            "href": "/ko/course/1-fundamentals/02-transistor-basics/"
+          },
+          {
+            "number": 3,
+            "id": "03-sand-to-wafer",
+            "title": "모래에서 웨이퍼까지",
+            "description": "정제, 결정 성장, 절단, 연마로 완벽한 빈 웨이퍼 만들기",
+            "source": "ko/1-fundamentals/03-sand-to-wafer/README.md",
+            "href": "/ko/course/1-fundamentals/03-sand-to-wafer/"
+          }
+        ],
+        "id": "1-fundamentals",
+        "href": "/ko/course/1-fundamentals/",
+        "description": "우리가 만들 대상인 트랜지스터와, 모든 것의 출발점인 빈 실리콘 웨이퍼를 알아봅니다. 제조에 필요한 만큼만 다루므로 물리 배경 지식은 필요하지 않습니다.",
+        "fullTitle": "제1부 기초"
+      },
+      {
+        "number": 2,
+        "title": "공정 모듈",
+        "chapters": [
+          {
+            "number": 4,
+            "id": "04-fab-modules",
+            "title": "팹의 7개 모듈",
+            "description": "PH, DF, TF, ET, IMP, CMP, WET의 분담과 퍼니스가 맡는 공정",
+            "source": "ko/2-process-modules/04-fab-modules/README.md",
+            "href": "/ko/course/2-process-modules/04-fab-modules/"
+          },
+          {
+            "number": 5,
+            "id": "05-lithography",
+            "title": "리소그래피",
+            "description": "마스크, 감광액, 노광 장비로 회로를 웨이퍼에 '인쇄'하기",
+            "source": "ko/2-process-modules/05-lithography/README.md",
+            "href": "/ko/course/2-process-modules/05-lithography/"
+          },
+          {
+            "number": 6,
+            "id": "06-thin-films",
+            "title": "박막",
+            "description": "열산화, CVD, PVD, ALD, 에피택시",
+            "source": "ko/2-process-modules/06-thin-films/README.md",
+            "href": "/ko/course/2-process-modules/06-thin-films/"
+          },
+          {
+            "number": 7,
+            "id": "07-etching",
+            "title": "식각",
+            "description": "건식과 습식, 플라즈마, 선택비, 종점 검출",
+            "source": "ko/2-process-modules/07-etching/README.md",
+            "href": "/ko/course/2-process-modules/07-etching/"
+          },
+          {
+            "number": 8,
+            "id": "08-ion-implantation",
+            "title": "이온 주입과 열처리",
+            "description": "도즈, 에너지, 어닐링, 열 예산",
+            "source": "ko/2-process-modules/08-ion-implantation/README.md",
+            "href": "/ko/course/2-process-modules/08-ion-implantation/"
+          },
+          {
+            "number": 9,
+            "id": "09-cmp",
+            "title": "CMP",
+            "description": "웨이퍼를 평평하게 연마하기: 슬러리, 디싱, 이로전, 더미 패턴",
+            "source": "ko/2-process-modules/09-cmp/README.md",
+            "href": "/ko/course/2-process-modules/09-cmp/"
+          },
+          {
+            "number": 10,
+            "id": "10-cleaning",
+            "title": "세정과 오염 관리",
+            "description": "RCA 세정, Q-타임, 교차 오염",
+            "source": "ko/2-process-modules/10-cleaning/README.md",
+            "href": "/ko/course/2-process-modules/10-cleaning/"
+          },
+          {
+            "number": 11,
+            "id": "11-metallization",
+            "title": "금속 배선",
+            "description": "콘택, 구리 다마신, Low-k 소재",
+            "source": "ko/2-process-modules/11-metallization/README.md",
+            "href": "/ko/course/2-process-modules/11-metallization/"
+          }
+        ],
+        "id": "2-process-modules",
+        "href": "/ko/course/2-process-modules/",
+        "description": "팹에는 수백에서 천 개가 넘는 공정이 있지만, 대부분은 몇 가지 기본 '공정 모듈'의 조합입니다. 이 부에서는 먼저 팹에서 공정을 나눠 맡는 7개 모듈을 한 장에서 소개하고, 이어서 각 모듈이 무엇을 하는지, 어떤 장비를 쓰는지, 어떤 수치가 중요한지, 어떤 문제가 자주 생기는지를 차례로 설명합니다.",
+        "fullTitle": "제2부 공정 모듈"
+      },
+      {
+        "number": 3,
+        "title": "공정 통합",
+        "chapters": [
+          {
+            "number": 12,
+            "id": "12-cmos-process-flow",
+            "title": "CMOS 공정 흐름 한눈에 보기",
+            "description": "FEOL, MOL, BEOL과 마스크 수",
+            "source": "ko/3-integration/12-cmos-process-flow/README.md",
+            "href": "/ko/course/3-integration/12-cmos-process-flow/"
+          },
+          {
+            "number": 13,
+            "id": "13-advanced-transistors",
+            "title": "첨단 트랜지스터 구조",
+            "description": "FinFET, GAA, 후면 전력 공급",
+            "source": "ko/3-integration/13-advanced-transistors/README.md",
+            "href": "/ko/course/3-integration/13-advanced-transistors/"
+          },
+          {
+            "number": 14,
+            "id": "14-memory",
+            "title": "메모리 공정",
+            "description": "DRAM, 3D NAND, HBM",
+            "source": "ko/3-integration/14-memory/README.md",
+            "href": "/ko/course/3-integration/14-memory/"
+          },
+          {
+            "number": 15,
+            "id": "15-process-nodes",
+            "title": "'몇 나노'란 무엇인가",
+            "description": "공정 노드, 피치, 트랜지스터 밀도",
+            "source": "ko/3-integration/15-process-nodes/README.md",
+            "href": "/ko/course/3-integration/15-process-nodes/"
+          }
+        ],
+        "id": "3-integration",
+        "href": "/ko/course/3-integration/",
+        "description": "제2부의 모듈을 하나의 완전한 흐름으로 연결하고, 트랜지스터가 평면에서 입체로 바뀐 과정과 같은 모듈로 메모리를 만드는 방법을 살펴봅니다. 마지막으로 뉴스에서 자주 듣는 '몇 나노'의 진짜 의미를 알아봅니다.",
+        "fullTitle": "제3부 공정 통합"
+      },
+      {
+        "number": 4,
+        "title": "품질과 수율",
+        "chapters": [
+          {
+            "number": 16,
+            "id": "16-metrology",
+            "title": "계측과 검사",
+            "description": "막 두께, CD, 오버레이, 결함 검사, 샘플링",
+            "source": "ko/4-yield-and-quality/16-metrology/README.md",
+            "href": "/ko/course/4-yield-and-quality/16-metrology/"
+          },
+          {
+            "number": 17,
+            "id": "17-yield-analysis",
+            "title": "수율과 불량 분석",
+            "description": "웨이퍼 맵 읽기, 공통성 분석, 불량 분석",
+            "source": "ko/4-yield-and-quality/17-yield-analysis/README.md",
+            "href": "/ko/course/4-yield-and-quality/17-yield-analysis/"
+          },
+          {
+            "number": 18,
+            "id": "18-process-control",
+            "title": "공정 제어",
+            "description": "SPC, Cpk, R2R, FDC",
+            "source": "ko/4-yield-and-quality/18-process-control/README.md",
+            "href": "/ko/course/4-yield-and-quality/18-process-control/"
+          },
+          {
+            "number": 19,
+            "id": "19-abnormality-handling",
+            "title": "이상 처리와 엔지니어링 변경",
+            "description": "OCAP, 홀드, MRB, 변경 관리",
+            "source": "ko/4-yield-and-quality/19-abnormality-handling/README.md",
+            "href": "/ko/course/4-yield-and-quality/19-abnormality-handling/"
+          }
+        ],
+        "id": "4-yield-and-quality",
+        "href": "/ko/course/4-yield-and-quality/",
+        "description": "만들 수 있는 것만으로는 부족합니다. 모든 웨이퍼가 똑같이 좋아야 합니다. 이 부에서는 팹이 어떻게 계측하고 검사하는지, 수율을 어떻게 분석하는지, 공정을 어떻게 안정적으로 유지하는지, 문제가 생기면 어떻게 대응하는지를 설명합니다.",
+        "fullTitle": "제4부 품질과 수율"
+      },
+      {
+        "number": 5,
+        "title": "후공정: 테스트와 패키징",
+        "chapters": [
+          {
+            "number": 20,
+            "id": "20-wafer-test",
+            "title": "웨이퍼 테스트",
+            "description": "WAT와 CP로 양품 다이 찾기",
+            "source": "ko/5-backend/20-wafer-test/README.md",
+            "href": "/ko/course/5-backend/20-wafer-test/"
+          },
+          {
+            "number": 21,
+            "id": "21-packaging",
+            "title": "패키징",
+            "description": "다이싱, 와이어 본딩, 플립칩, 주요 패키지 형태",
+            "source": "ko/5-backend/21-packaging/README.md",
+            "href": "/ko/course/5-backend/21-packaging/"
+          },
+          {
+            "number": 22,
+            "id": "22-advanced-packaging",
+            "title": "첨단 패키징",
+            "description": "2.5D, 3D 적층, 하이브리드 본딩, 칩렛",
+            "source": "ko/5-backend/22-advanced-packaging/README.md",
+            "href": "/ko/course/5-backend/22-advanced-packaging/"
+          },
+          {
+            "number": 23,
+            "id": "23-final-test-and-reliability",
+            "title": "최종 테스트와 신뢰성",
+            "description": "번인, 욕조 곡선, 신뢰성 시험, 고장 메커니즘",
+            "source": "ko/5-backend/23-final-test-and-reliability/README.md",
+            "href": "/ko/course/5-backend/23-final-test-and-reliability/"
+          }
+        ],
+        "id": "5-backend",
+        "href": "/ko/course/5-backend/",
+        "description": "웨이퍼는 팹을 떠난 뒤에도 테스트, 다이싱, 패키징, 최종 테스트를 거쳐야 비로소 제품에 들어갈 수 있는 칩이 됩니다.",
+        "fullTitle": "제5부 후공정: 테스트와 패키징"
+      },
+      {
+        "number": 6,
+        "title": "팹 밖으로",
+        "chapters": [
+          {
+            "number": 24,
+            "id": "24-fab-systems",
+            "title": "시스템이 팹을 운영하는 방법",
+            "description": "MES, 장비 자동화, 인터록, 웨이퍼 이력",
+            "source": "ko/6-beyond-the-fab/24-fab-systems/README.md",
+            "href": "/ko/course/6-beyond-the-fab/24-fab-systems/"
+          },
+          {
+            "number": 25,
+            "id": "25-process-and-firmware",
+            "title": "공정이 펌웨어에 미치는 영향",
+            "description": "DRAM 리프레시, Row Hammer, ECC, NAND, 칩 리비전",
+            "source": "ko/6-beyond-the-fab/25-process-and-firmware/README.md",
+            "href": "/ko/course/6-beyond-the-fab/25-process-and-firmware/"
+          }
+        ],
+        "id": "6-beyond-the-fab",
+        "href": "/ko/course/6-beyond-the-fab/",
+        "description": "마지막으로 두 가지 다른 관점에서 여정 전체를 다시 봅니다. 공장의 시스템이 웨이퍼 한 장 한 장을 어떻게 관리하는지, 그리고 공정의 물리적 한계가 펌웨어와 소프트웨어에 어떻게 드러나는지입니다.",
+        "fullTitle": "제6부 팹 밖으로"
+      }
+    ],
+    "appendices": [
+      {
+        "letter": "A",
+        "title": "부록 A 용어집",
+        "source": "ko/appendix/glossary.md",
+        "description": "200개가 넘는 용어의 한국어·영어·중국어 대조와 약어",
+        "id": "glossary",
+        "href": "/ko/appendix/glossary/"
+      },
+      {
+        "letter": "B",
+        "title": "부록 B 현장 용어",
+        "source": "ko/appendix/fab-jargon.md",
+        "description": "팹에서 자주 듣는 표현과 예문",
+        "id": "fab-jargon",
+        "href": "/ko/appendix/fab-jargon/"
+      },
+      {
+        "letter": "C",
+        "title": "부록 C 참고 자료",
+        "source": "ko/appendix/further-reading.md",
+        "description": "교과서, 산업 표준, 학회",
+        "id": "further-reading",
+        "href": "/ko/appendix/further-reading/"
+      }
+    ],
+    "pages": [
+      {
+        "source": "ko/0-before-you-start/README.md",
+        "href": "/ko/course/0-before-you-start/",
+        "title": "第 0 部 开始之前",
+        "output": "ko/course/0-before-you-start/index.mdx"
+      },
+      {
+        "number": 0,
+        "id": "00-overview",
+        "title": "半导体制造全景",
+        "description": "一颗芯片从设计到出货的旅程，以及产业如何分工",
+        "source": "ko/0-before-you-start/00-overview/README.md",
+        "href": "/ko/course/0-before-you-start/00-overview/",
+        "output": "ko/course/0-before-you-start/00-overview.mdx"
+      },
+      {
+        "number": 1,
+        "id": "01-how-a-fab-works",
+        "title": "晶圆厂如何运行",
+        "description": "洁净室、自动搬运、设备、厂务，以及工厂里的各种职务",
+        "source": "ko/0-before-you-start/01-how-a-fab-works/README.md",
+        "href": "/ko/course/0-before-you-start/01-how-a-fab-works/",
+        "output": "ko/course/0-before-you-start/01-how-a-fab-works.mdx"
+      },
+      {
+        "source": "ko/1-fundamentals/README.md",
+        "href": "/ko/course/1-fundamentals/",
+        "title": "第 1 部 基础",
+        "output": "ko/course/1-fundamentals/index.mdx"
+      },
+      {
+        "number": 2,
+        "id": "02-transistor-basics",
+        "title": "从物理到晶体管",
+        "description": "半导体、掺杂、MOSFET 与 CMOS，只讲工艺需要的程度",
+        "source": "ko/1-fundamentals/02-transistor-basics/README.md",
+        "href": "/ko/course/1-fundamentals/02-transistor-basics/",
+        "output": "ko/course/1-fundamentals/02-transistor-basics.mdx"
+      },
+      {
+        "number": 3,
+        "id": "03-sand-to-wafer",
+        "title": "从沙子到晶圆",
+        "description": "纯化、长晶、切片与抛光，做出一片完美的空白晶圆",
+        "source": "ko/1-fundamentals/03-sand-to-wafer/README.md",
+        "href": "/ko/course/1-fundamentals/03-sand-to-wafer/",
+        "output": "ko/course/1-fundamentals/03-sand-to-wafer.mdx"
+      },
+      {
+        "source": "ko/2-process-modules/README.md",
+        "href": "/ko/course/2-process-modules/",
+        "title": "第 2 部 工艺模块",
+        "output": "ko/course/2-process-modules/index.mdx"
+      },
+      {
+        "number": 4,
+        "id": "04-fab-modules",
+        "title": "晶圆厂的七个 Module",
+        "description": "PH、DF、TF、ET、IMP、CMP、WET 的分工，与炉管负责的工艺",
+        "source": "ko/2-process-modules/04-fab-modules/README.md",
+        "href": "/ko/course/2-process-modules/04-fab-modules/",
+        "output": "ko/course/2-process-modules/04-fab-modules.mdx"
+      },
+      {
+        "number": 5,
+        "id": "05-lithography",
+        "title": "光刻",
+        "description": "掩模版、光刻胶与曝光机，把电路图「印」到晶圆上",
+        "source": "ko/2-process-modules/05-lithography/README.md",
+        "href": "/ko/course/2-process-modules/05-lithography/",
+        "output": "ko/course/2-process-modules/05-lithography.mdx"
+      },
+      {
+        "number": 6,
+        "id": "06-thin-films",
+        "title": "薄膜",
+        "description": "热氧化、CVD、PVD、ALD 与外延",
+        "source": "ko/2-process-modules/06-thin-films/README.md",
+        "href": "/ko/course/2-process-modules/06-thin-films/",
+        "output": "ko/course/2-process-modules/06-thin-films.mdx"
+      },
+      {
+        "number": 7,
+        "id": "07-etching",
+        "title": "刻蚀",
+        "description": "干法刻蚀与湿法刻蚀、等离子体、选择比与终点检测",
+        "source": "ko/2-process-modules/07-etching/README.md",
+        "href": "/ko/course/2-process-modules/07-etching/",
+        "output": "ko/course/2-process-modules/07-etching.mdx"
+      },
+      {
+        "number": 8,
+        "id": "08-ion-implantation",
+        "title": "离子注入与热处理",
+        "description": "剂量、能量、退火与热预算",
+        "source": "ko/2-process-modules/08-ion-implantation/README.md",
+        "href": "/ko/course/2-process-modules/08-ion-implantation/",
+        "output": "ko/course/2-process-modules/08-ion-implantation.mdx"
+      },
+      {
+        "number": 9,
+        "id": "09-cmp",
+        "title": "CMP",
+        "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
+        "source": "ko/2-process-modules/09-cmp/README.md",
+        "href": "/ko/course/2-process-modules/09-cmp/",
+        "output": "ko/course/2-process-modules/09-cmp/index.mdx"
+      },
+      {
+        "number": 10,
+        "id": "10-cleaning",
+        "title": "清洗与污染控制",
+        "description": "RCA 清洗、Q-Time 与交叉污染",
+        "source": "ko/2-process-modules/10-cleaning/README.md",
+        "href": "/ko/course/2-process-modules/10-cleaning/",
+        "output": "ko/course/2-process-modules/10-cleaning.mdx"
+      },
+      {
+        "number": 11,
+        "id": "11-metallization",
+        "title": "金属化",
+        "description": "接触孔、铜的大马士革工艺与低介电常数材料",
+        "source": "ko/2-process-modules/11-metallization/README.md",
+        "href": "/ko/course/2-process-modules/11-metallization/",
+        "output": "ko/course/2-process-modules/11-metallization.mdx"
+      },
+      {
+        "source": "ko/3-integration/README.md",
+        "href": "/ko/course/3-integration/",
+        "title": "第 3 部 工艺集成",
+        "output": "ko/course/3-integration/index.mdx"
+      },
+      {
+        "number": 12,
+        "id": "12-cmos-process-flow",
+        "title": "走一遍完整的 CMOS 流程",
+        "description": "FEOL、MOL、BEOL 与掩模版层数",
+        "source": "ko/3-integration/12-cmos-process-flow/README.md",
+        "href": "/ko/course/3-integration/12-cmos-process-flow/",
+        "output": "ko/course/3-integration/12-cmos-process-flow.mdx"
+      },
+      {
+        "number": 13,
+        "id": "13-advanced-transistors",
+        "title": "先进晶体管结构",
+        "description": "FinFET、GAA 与背面供电",
+        "source": "ko/3-integration/13-advanced-transistors/README.md",
+        "href": "/ko/course/3-integration/13-advanced-transistors/",
+        "output": "ko/course/3-integration/13-advanced-transistors.mdx"
+      },
+      {
+        "number": 14,
+        "id": "14-memory",
+        "title": "存储器工艺",
+        "description": "DRAM、3D NAND 与 HBM",
+        "source": "ko/3-integration/14-memory/README.md",
+        "href": "/ko/course/3-integration/14-memory/",
+        "output": "ko/course/3-integration/14-memory.mdx"
+      },
+      {
+        "number": 15,
+        "id": "15-process-nodes",
+        "title": "「几纳米」是什么意思",
+        "description": "工艺节点、间距与晶体管密度",
+        "source": "ko/3-integration/15-process-nodes/README.md",
+        "href": "/ko/course/3-integration/15-process-nodes/",
+        "output": "ko/course/3-integration/15-process-nodes.mdx"
+      },
+      {
+        "source": "ko/4-yield-and-quality/README.md",
+        "href": "/ko/course/4-yield-and-quality/",
+        "title": "第 4 部 质量与良率",
+        "output": "ko/course/4-yield-and-quality/index.mdx"
+      },
+      {
+        "number": 16,
+        "id": "16-metrology",
+        "title": "测量与检测",
+        "description": "膜厚、线宽、对准与缺陷检测，以及抽样",
+        "source": "ko/4-yield-and-quality/16-metrology/README.md",
+        "href": "/ko/course/4-yield-and-quality/16-metrology/",
+        "output": "ko/course/4-yield-and-quality/16-metrology.mdx"
+      },
+      {
+        "number": 17,
+        "id": "17-yield-analysis",
+        "title": "良率与失效分析",
+        "description": "晶圆图判读、共因分析与失效分析",
+        "source": "ko/4-yield-and-quality/17-yield-analysis/README.md",
+        "href": "/ko/course/4-yield-and-quality/17-yield-analysis/",
+        "output": "ko/course/4-yield-and-quality/17-yield-analysis.mdx"
+      },
+      {
+        "number": 18,
+        "id": "18-process-control",
+        "title": "工艺控制",
+        "description": "SPC、Cpk、R2R 与 FDC",
+        "source": "ko/4-yield-and-quality/18-process-control/README.md",
+        "href": "/ko/course/4-yield-and-quality/18-process-control/",
+        "output": "ko/course/4-yield-and-quality/18-process-control.mdx"
+      },
+      {
+        "number": 19,
+        "id": "19-abnormality-handling",
+        "title": "异常处理与工程变更",
+        "description": "OCAP、Hold、MRB 与变更管理",
+        "source": "ko/4-yield-and-quality/19-abnormality-handling/README.md",
+        "href": "/ko/course/4-yield-and-quality/19-abnormality-handling/",
+        "output": "ko/course/4-yield-and-quality/19-abnormality-handling.mdx"
+      },
+      {
+        "source": "ko/5-backend/README.md",
+        "href": "/ko/course/5-backend/",
+        "title": "第 5 部 后段：测试与封装",
+        "output": "ko/course/5-backend/index.mdx"
+      },
+      {
+        "number": 20,
+        "id": "20-wafer-test",
+        "title": "晶圆测试",
+        "description": "WAT 与 CP，找出好的裸片",
+        "source": "ko/5-backend/20-wafer-test/README.md",
+        "href": "/ko/course/5-backend/20-wafer-test/",
+        "output": "ko/course/5-backend/20-wafer-test.mdx"
+      },
+      {
+        "number": 21,
+        "id": "21-packaging",
+        "title": "封装",
+        "description": "切割、引线键合、倒装芯片与常见的封装形式",
+        "source": "ko/5-backend/21-packaging/README.md",
+        "href": "/ko/course/5-backend/21-packaging/",
+        "output": "ko/course/5-backend/21-packaging.mdx"
+      },
+      {
+        "number": 22,
+        "id": "22-advanced-packaging",
+        "title": "先进封装",
+        "description": "2.5D、3D 堆叠、混合键合与 Chiplet",
+        "source": "ko/5-backend/22-advanced-packaging/README.md",
+        "href": "/ko/course/5-backend/22-advanced-packaging/",
+        "output": "ko/course/5-backend/22-advanced-packaging.mdx"
+      },
+      {
+        "number": 23,
+        "id": "23-final-test-and-reliability",
+        "title": "最终测试与可靠性",
+        "description": "老化筛选、浴缸曲线、可靠性测试与失效机制",
+        "source": "ko/5-backend/23-final-test-and-reliability/README.md",
+        "href": "/ko/course/5-backend/23-final-test-and-reliability/",
+        "output": "ko/course/5-backend/23-final-test-and-reliability.mdx"
+      },
+      {
+        "source": "ko/6-beyond-the-fab/README.md",
+        "href": "/ko/course/6-beyond-the-fab/",
+        "title": "第 6 部 走出晶圆厂",
+        "output": "ko/course/6-beyond-the-fab/index.mdx"
+      },
+      {
+        "number": 24,
+        "id": "24-fab-systems",
+        "title": "工厂如何被系统管理",
+        "description": "MES、设备自动化、防呆与晶圆履历",
+        "source": "ko/6-beyond-the-fab/24-fab-systems/README.md",
+        "href": "/ko/course/6-beyond-the-fab/24-fab-systems/",
+        "output": "ko/course/6-beyond-the-fab/24-fab-systems.mdx"
+      },
+      {
+        "number": 25,
+        "id": "25-process-and-firmware",
+        "title": "工艺如何影响固件",
+        "description": "DRAM 刷新、Row Hammer、ECC、NAND 与芯片改版",
+        "source": "ko/6-beyond-the-fab/25-process-and-firmware/README.md",
+        "href": "/ko/course/6-beyond-the-fab/25-process-and-firmware/",
+        "output": "ko/course/6-beyond-the-fab/25-process-and-firmware.mdx"
+      },
+      {
+        "source": "ko/appendix/README.md",
+        "href": "/ko/appendix/",
+        "title": "附录",
+        "output": "ko/appendix/index.mdx"
+      },
+      {
+        "letter": "A",
+        "title": "术语总表",
+        "source": "ko/appendix/glossary.md",
+        "description": "两百多个术语的中英对照与缩写，也是全书用词的依据",
+        "id": "glossary",
+        "href": "/ko/appendix/glossary/",
+        "output": "ko/appendix/glossary.mdx"
+      },
+      {
+        "letter": "B",
+        "title": "现场行话",
+        "source": "ko/appendix/fab-jargon.md",
+        "description": "晶圆厂里常听到的说法与例句",
+        "id": "fab-jargon",
+        "href": "/ko/appendix/fab-jargon/",
+        "output": "ko/appendix/fab-jargon.mdx"
+      },
+      {
+        "letter": "C",
+        "title": "延伸阅读",
+        "source": "ko/appendix/further-reading.md",
+        "description": "教科书、产业标准与研讨会",
+        "id": "further-reading",
+        "href": "/ko/appendix/further-reading/",
+        "output": "ko/appendix/further-reading.mdx"
+      }
+    ]
+  }
+}

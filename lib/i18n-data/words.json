@@ -1,0 +1,742 @@
+{
+  "课程总览": {
+    "en": "Course overview",
+    "ja": "コース概要",
+    "ko": "과정 개요"
+  },
+  "全书章节": {
+    "en": "Chapters",
+    "ja": "全章",
+    "ko": "전체 장"
+  },
+  "查阅与来源": {
+    "en": "Reference & sources",
+    "ja": "資料と出典",
+    "ko": "참고와 출처"
+  },
+  "附录": {
+    "en": "Appendices",
+    "ja": "付録",
+    "ko": "부록"
+  },
+  "附录与查阅": {
+    "en": "Appendices & reference",
+    "ja": "付録と資料",
+    "ko": "부록과 참고"
+  },
+  "本部导读": {
+    "en": "Part introduction",
+    "ja": "この部の案内",
+    "ko": "이 부의 안내"
+  },
+  "顺序阅读": {
+    "en": "Read in order",
+    "ja": "順番に読む",
+    "ko": "순서대로 읽기"
+  },
+  "交互实验": {
+    "en": "Interactive lab",
+    "ja": "インタラクティブ実験",
+    "ko": "인터랙티브 실험"
+  },
+  "查阅": {
+    "en": "Reference",
+    "ja": "資料",
+    "ko": "참고"
+  },
+  "术语总表": {
+    "en": "Glossary",
+    "ja": "用語集",
+    "ko": "용어집"
+  },
+  "现场行话": {
+    "en": "Fab jargon",
+    "ja": "現場用語",
+    "ko": "현장 용어"
+  },
+  "延伸阅读": {
+    "en": "Further reading",
+    "ja": "参考文献",
+    "ko": "참고 자료"
+  },
+  "关于原书与本站": {
+    "en": "About this edition",
+    "ja": "原著とこのサイト",
+    "ko": "원문과 이 사이트"
+  },
+  "搜索教程…": {
+    "en": "Search the course…",
+    "ja": "コースを検索…",
+    "ko": "과정 검색…"
+  },
+  "没有找到相关内容": {
+    "en": "No matching content",
+    "ja": "該当する内容はありません",
+    "ko": "일치하는 내용이 없습니다"
+  },
+  "正在搜索…": {
+    "en": "Searching…",
+    "ja": "検索中…",
+    "ko": "검색 중…"
+  },
+  "暂时无法载入搜索，请刷新后重试": {
+    "en": "Search unavailable. Please refresh.",
+    "ja": "検索を読み込めません。再読み込みしてください。",
+    "ko": "검색을 불러올 수 없습니다. 새로고침해 주세요."
+  },
+  "本章目录": {
+    "en": "On this page",
+    "ja": "この章の目次",
+    "ko": "이 장의 목차"
+  },
+  "回到顶部": {
+    "en": "Back to top",
+    "ja": "先頭に戻る",
+    "ko": "맨 위로"
+  },
+  "全书目录": {
+    "en": "Explore the course",
+    "ja": "全書の目次",
+    "ko": "전체 목차"
+  },
+  "7 部 · 26 章 · 3 个附录": {
+    "en": "7 parts · 26 chapters · 3 appendices",
+    "ja": "7 部・26 章・3 付録",
+    "ko": "7부 · 26장 · 부록 3개"
+  },
+  "从第 00 章开始": {
+    "en": "Start with chapter 00",
+    "ja": "第 00 章から読む",
+    "ko": "00장부터 시작"
+  },
+  "体验 CMP 交互实验": {
+    "en": "Explore the CMP lab",
+    "ja": "CMP 実験を体験",
+    "ko": "CMP 실험 체험"
+  },
+  "含交互实验": {
+    "en": "With interactive lab",
+    "ja": "実験あり",
+    "ko": "실험 포함"
+  },
+  "也可以这样读": {
+    "en": "Choose a reading path",
+    "ja": "読み方を選ぶ",
+    "ko": "읽기 경로 선택"
+  },
+  "沿用原书的阅读路线，按自己的背景选择起点。": {
+    "en": "Reading paths from the original book, suited to your background.",
+    "ja": "原著の読書ルートから、自分に合った出発点を選べます。",
+    "ko": "원서의 읽기 경로에서 배경에 맞는 시작점을 고르세요."
+  },
+  "快速认识全貌": {
+    "en": "A quick overview",
+    "ja": "全体像をつかむ",
+    "ko": "전체 흐름 빠르게 보기"
+  },
+  "软件与固件工程师": {
+    "en": "Software & firmware engineers",
+    "ja": "ソフトウェア・ファームウェア技術者",
+    "ko": "소프트웨어·펌웨어 엔지니어"
+  },
+  "封装与测试": {
+    "en": "Packaging & test",
+    "ja": "パッケージングとテスト",
+    "ko": "패키징과 테스트"
+  },
+  "遇到陌生术语时，随时回来查阅中英对照与现场用法。": {
+    "en": "Look up unfamiliar terms, translations, and how they are used in the fab.",
+    "ja": "知らない用語の対訳や現場での使い方をいつでも確認できます。",
+    "ko": "낯선 용어의 번역과 현장 사용법을 언제든 확인하세요."
+  },
+  "准备进入半导体业？建议按顺序读完全书，特别留意第 1、4、12、16–19 章与": {
+    "en": "Joining the industry? Read the whole book in order, especially chapters 1, 4, 12, 16–19 and ",
+    "ja": "半導体業界に入る方は全書を順に読み、特に第 1・4・12・16〜19 章と ",
+    "ko": "반도체 업계에 입문한다면 전체를 순서대로 읽고, 특히 1·4·12·16–19장과 "
+  },
+  "内容来自开放教程": {
+    "en": "Content from the open book",
+    "ja": "オープン教材をもとに作成",
+    "ko": "오픈 교재 기반"
+  },
+  "阅读本章原文": {
+    "en": "Read the original chapter",
+    "ja": "この章の原文を読む",
+    "ko": "이 장의 원문 읽기"
+  },
+  "本章交互实验": {
+    "en": "Interactive lab for this chapter",
+    "ja": "この章の実験",
+    "ko": "이 장의 인터랙티브 실험"
+  },
+  "在同一台机台上，看表面如何变平": {
+    "en": "See one surface become flatter",
+    "ja": "同じ装置で表面の平坦化を見る",
+    "ko": "같은 장비에서 표면의 평탄화 관찰"
+  },
+  "改变接触与运动条件，对照三维工作面和高度曲线。": {
+    "en": "Change contact and motion; compare the 3D surface and its height profile.",
+    "ja": "接触と運動を変え、3D 表面と高さの曲線を見比べます。",
+    "ko": "접촉과 운동을 바꾸며 3D 표면과 높이 곡선을 비교하세요."
+  },
+  "原理与应用": {
+    "en": "Principles & applications",
+    "ja": "原理と応用",
+    "ko": "원리와 응용"
+  },
+  "实验模型与边界": {
+    "en": "Model & limitations",
+    "ja": "モデルと適用範囲",
+    "ko": "모델과 한계"
+  },
+  "实验依据与来源": {
+    "en": "Lab references",
+    "ja": "実験の出典",
+    "ko": "실험 근거와 출처"
+  },
+  "模型与适用边界": {
+    "en": "Model & limitations",
+    "ja": "モデルと適用範囲",
+    "ko": "모델과 한계"
+  },
+  "AI 问答": {
+    "en": "AI Q&A",
+    "ja": "AI 質問",
+    "ko": "AI 질문"
+  },
+  "教程助手": {
+    "en": "Course assistant",
+    "ja": "学習アシスタント",
+    "ko": "학습 도우미"
+  },
+  "关闭 AI 问答": {
+    "en": "Close AI Q&A",
+    "ja": "AI 質問を閉じる",
+    "ko": "AI 질문 닫기"
+  },
+  "正在学习": {
+    "en": "Reading now",
+    "ja": "学習中",
+    "ko": "학습 중"
+  },
+  "把刚才的现象，": {
+    "en": "Make what you are seeing",
+    "ja": "いま見た現象を、",
+    "ko": "방금 본 현상을,"
+  },
+  "把陌生的概念，": {
+    "en": "Make what you are learning",
+    "ja": "初めての概念を、",
+    "ko": "낯선 개념을,"
+  },
+  "再问明白一点。": {
+    "en": "a little clearer.",
+    "ja": "もう少し深く理解する。",
+    "ko": "조금 더 이해해 보세요."
+  },
+  "结合当前章节与教程内容解释，并附上可以回读的教材出处。": {
+    "en": "Explanations grounded in this chapter, with links back to the course.",
+    "ja": "現在の章に基づいて説明し、読み返せる教材の出典を示します。",
+    "ko": "현재 장에 근거해 설명하고 다시 읽을 수 있는 교재 출처를 제공합니다."
+  },
+  "尚未连接模型服务": {
+    "en": "Model service is not connected",
+    "ja": "モデルサービス未接続",
+    "ko": "모델 서비스 미연결"
+  },
+  "重新检查": {
+    "en": "Check again",
+    "ja": "再確認",
+    "ko": "다시 확인"
+  },
+  "关于这一节，你想问什么？": {
+    "en": "What would you like to ask?",
+    "ja": "この節について質問する",
+    "ko": "이 절에 대해 무엇이 궁금한가요?"
+  },
+  "基于教材解答 · 结论请对照原文": {
+    "en": "Grounded in the course · Check the source",
+    "ja": "教材に基づく回答・原文も確認してください",
+    "ko": "교재 기반 답변 · 원문도 확인하세요"
+  },
+  "正在检查连接…": {
+    "en": "Checking connection…",
+    "ja": "接続を確認中…",
+    "ko": "연결 확인 중…"
+  },
+  "发送问题": {
+    "en": "Ask",
+    "ja": "質問する",
+    "ko": "질문하기"
+  },
+  "回答中…": {
+    "en": "Answering…",
+    "ja": "回答中…",
+    "ko": "답변 중…"
+  },
+  "正在结合教程整理回答…": {
+    "en": "Preparing a course-based answer…",
+    "ja": "教材に基づいて回答を作成中…",
+    "ko": "교재를 바탕으로 답변 작성 중…"
+  },
+  "回答依据": {
+    "en": "Sources for this answer",
+    "ja": "回答の出典",
+    "ko": "답변 근거"
+  },
+  "你": {
+    "en": "You",
+    "ja": "あなた",
+    "ko": "나"
+  },
+  "暂时无法回答，请重试。": {
+    "en": "Unable to answer. Please try again.",
+    "ja": "回答できません。再試行してください。",
+    "ko": "답변할 수 없습니다. 다시 시도해 주세요."
+  },
+  "全书课程": {
+    "en": "The complete course",
+    "ja": "全コース",
+    "ko": "전체 과정"
+  },
+  "为什么同转速仍会滑动？": {
+    "en": "Why is there slip at equal RPM?",
+    "ja": "同じ回転数でも滑るのはなぜ？",
+    "ko": "같은 회전수에서도 미끄러지는 이유는?"
+  },
+  "抬起载头后，表面为什么不恢复？": {
+    "en": "Why does lifting the head not restore the surface?",
+    "ja": "ヘッドを上げても表面が戻らないのはなぜ？",
+    "ko": "헤드를 올려도 표면이 복구되지 않는 이유는?"
+  },
+  "高度曲线的读数代表什么？": {
+    "en": "What does the height profile measure?",
+    "ja": "高さの曲線の値は何を表す？",
+    "ko": "높이 곡선의 값은 무엇을 뜻하나요?"
+  },
+  "芯片从沙子到出货经历哪些阶段？": {
+    "en": "How does a chip go from sand to shipment?",
+    "ja": "砂からチップの出荷までの工程は？",
+    "ko": "모래에서 칩 출하까지 어떤 단계를 거치나요?"
+  },
+  "光刻、刻蚀和薄膜如何配合？": {
+    "en": "How do lithography, etching and deposition work together?",
+    "ja": "リソグラフィ・エッチング・成膜はどう連携する？",
+    "ko": "리소그래피·식각·박막은 어떻게 연결되나요?"
+  },
+  "前段和后段有什么区别？": {
+    "en": "What distinguishes front end from back end?",
+    "ja": "前工程と後工程の違いは？",
+    "ko": "전공정과 후공정의 차이는?"
+  },
+  "这一章最重要的概念是什么？": {
+    "en": "What are the key ideas in this chapter?",
+    "ja": "この章で最も大切な概念は？",
+    "ko": "이 장의 핵심 개념은 무엇인가요?"
+  },
+  "用简单的例子解释这一节。": {
+    "en": "Explain this section with a simple example.",
+    "ja": "この節を簡単な例で説明して。",
+    "ko": "이 절을 간단한 예로 설명해 주세요."
+  },
+  "这一章和前后章节有什么联系？": {
+    "en": "How does this chapter connect to adjacent chapters?",
+    "ja": "この章は前後の章とどうつながる？",
+    "ko": "이 장은 앞뒤 장과 어떻게 연결되나요?"
+  },
+  "例如：改变压力后，曲线会怎样？": {
+    "en": "For example: how does pressure affect the profile?",
+    "ja": "例：圧力を変えると曲線はどう変わる？",
+    "ko": "예: 압력을 바꾸면 곡선은 어떻게 변하나요?"
+  },
+  "例如：这一章和前一章有什么联系？": {
+    "en": "For example: how does this follow the previous chapter?",
+    "ja": "例：前の章とのつながりは？",
+    "ko": "예: 앞 장과 어떻게 연결되나요?"
+  },
+  "一台机台，一段连续的平整化过程。": {
+    "en": "One machine, one continuous process.",
+    "ja": "同じ装置で、連続した平坦化を観察。",
+    "ko": "하나의 장비에서 연속적인 평탄화 관찰."
+  },
+  "视角跟随讲解": {
+    "en": "Follow the lesson camera",
+    "ja": "説明に合わせて視点を移動",
+    "ko": "설명에 따라 시점 이동"
+  },
+  "旋转式 CMP · 单工位教学模型": {
+    "en": "Rotary CMP · teaching model",
+    "ja": "回転式 CMP・教育用モデル",
+    "ko": "회전식 CMP · 교육용 모델"
+  },
+  "全景": {
+    "en": "Overview",
+    "ja": "全体",
+    "ko": "전체"
+  },
+  "接触剖面": {
+    "en": "Contact section",
+    "ja": "接触断面",
+    "ko": "접촉 단면"
+  },
+  "表面": {
+    "en": "Surface",
+    "ja": "表面",
+    "ko": "표면"
+  },
+  "已暂停": {
+    "en": "Paused",
+    "ja": "一時停止中",
+    "ko": "일시 정지"
+  },
+  "载头抬起 · 去除暂停": {
+    "en": "Head lifted · removal paused",
+    "ja": "ヘッド上昇・除去停止",
+    "ko": "헤드 상승 · 제거 정지"
+  },
+  "供浆关闭 · 去除暂停": {
+    "en": "Slurry off · removal paused",
+    "ja": "スラリー停止・除去停止",
+    "ko": "슬러리 꺼짐 · 제거 정지"
+  },
+  "压力为零 · 去除暂停": {
+    "en": "Zero pressure · removal paused",
+    "ja": "圧力ゼロ・除去停止",
+    "ko": "압력 0 · 제거 정지"
+  },
+  "相对运动为零 · 去除暂停": {
+    "en": "No relative motion · removal paused",
+    "ja": "相対運動ゼロ・除去停止",
+    "ko": "상대 운동 0 · 제거 정지"
+  },
+  "接触中 · 表面持续变化": {
+    "en": "In contact · surface changing",
+    "ja": "接触中・表面が変化",
+    "ko": "접촉 중 · 표면 변화"
+  },
+  "剖开载头": {
+    "en": "Section the head",
+    "ja": "ヘッドを切断表示",
+    "ko": "헤드 단면 보기"
+  },
+  "开始演示": {
+    "en": "Start",
+    "ja": "開始",
+    "ko": "시작"
+  },
+  "暂停": {
+    "en": "Pause",
+    "ja": "一時停止",
+    "ko": "일시 정지"
+  },
+  "重置": {
+    "en": "Reset",
+    "ja": "リセット",
+    "ko": "초기화"
+  },
+  "抬起载头": {
+    "en": "Lift head",
+    "ja": "ヘッドを上げる",
+    "ko": "헤드 올리기"
+  },
+  "放下载头": {
+    "en": "Lower head",
+    "ja": "ヘッドを下げる",
+    "ko": "헤드 내리기"
+  },
+  "供浆": {
+    "en": "Slurry",
+    "ja": "スラリー",
+    "ko": "슬러리"
+  },
+  "开启": {
+    "en": "On",
+    "ja": "オン",
+    "ko": "켜짐"
+  },
+  "关闭": {
+    "en": "Off",
+    "ja": "オフ",
+    "ko": "꺼짐"
+  },
+  "同一截线的表面高度": {
+    "en": "Height along one section",
+    "ja": "同じ断面の表面高さ",
+    "ko": "같은 단면의 표면 높이"
+  },
+  "初始": {
+    "en": "Initial",
+    "ja": "初期",
+    "ko": "초기"
+  },
+  "当前": {
+    "en": "Current",
+    "ja": "現在",
+    "ko": "현재"
+  },
+  "相对高度": {
+    "en": "Relative height",
+    "ja": "相対高さ",
+    "ko": "상대 높이"
+  },
+  "左": {
+    "en": "Left",
+    "ja": "左",
+    "ko": "왼쪽"
+  },
+  "右": {
+    "en": "Right",
+    "ja": "右",
+    "ko": "오른쪽"
+  },
+  "移动探针": {
+    "en": "Move probe",
+    "ja": "プローブ移動",
+    "ko": "탐침 이동"
+  },
+  "沿截线移动探针": {
+    "en": "Move probe along the section",
+    "ja": "断面に沿ってプローブを移動",
+    "ko": "단면을 따라 탐침 이동"
+  },
+  "起伏保留": {
+    "en": "Relief remaining",
+    "ja": "凹凸の残存",
+    "ko": "요철 잔존"
+  },
+  "过程回看": {
+    "en": "History",
+    "ja": "履歴",
+    "ko": "기록"
+  },
+  "压力与转速": {
+    "en": "Pressure & RPM",
+    "ja": "圧力と回転数",
+    "ko": "압력과 회전수"
+  },
+  "相对速度": {
+    "en": "Relative speed",
+    "ja": "相対速度",
+    "ko": "상대 속도"
+  },
+  "相对压力": {
+    "en": "Relative pressure",
+    "ja": "相対圧力",
+    "ko": "상대 압력"
+  },
+  "抛光垫转速": {
+    "en": "Pad RPM",
+    "ja": "パッド回転数",
+    "ko": "패드 회전수"
+  },
+  "载头转速": {
+    "en": "Head RPM",
+    "ja": "ヘッド回転数",
+    "ko": "헤드 회전수"
+  },
+  "参数只影响之后的变化。初始条件下的平均相对速度记为 1。": {
+    "en": "Parameters affect future changes. Initial mean relative speed is 1.",
+    "ja": "パラメータは以後の変化に影響します。初期の平均相対速度を 1 とします。",
+    "ko": "매개변수는 이후 변화에 영향을 줍니다. 초기 평균 상대 속도를 1로 둡니다."
+  },
+  "本节目录": {
+    "en": "In this lesson",
+    "ja": "この実験の目次",
+    "ko": "이 실험의 목차"
+  },
+  "五段连续讲解": {
+    "en": "Five connected steps",
+    "ja": "5 つの連続した説明",
+    "ko": "다섯 단계 연속 설명"
+  },
+  "认识机台": {
+    "en": "The machine",
+    "ja": "装置を知る",
+    "ko": "장비 이해"
+  },
+  "理解接触": {
+    "en": "Contact",
+    "ja": "接触を理解する",
+    "ko": "접촉 이해"
+  },
+  "改变条件": {
+    "en": "Conditions",
+    "ja": "条件を変える",
+    "ko": "조건 변경"
+  },
+  "读表面": {
+    "en": "Read the surface",
+    "ja": "表面を読む",
+    "ko": "표면 읽기"
+  },
+  "回看过程": {
+    "en": "Review history",
+    "ja": "履歴を振り返る",
+    "ko": "기록 되돌아보기"
+  },
+  "上一段讲解": {
+    "en": "Previous step",
+    "ja": "前の説明",
+    "ko": "이전 단계"
+  },
+  "下一段讲解": {
+    "en": "Next step",
+    "ja": "次の説明",
+    "ko": "다음 단계"
+  },
+  "讲解步骤": {
+    "en": "Lesson steps",
+    "ja": "説明のステップ",
+    "ko": "설명 단계"
+  },
+  "观察视角": {
+    "en": "Camera view",
+    "ja": "観察視点",
+    "ko": "관찰 시점"
+  },
+  "三维场景暂时无法载入": {
+    "en": "The 3D scene could not load",
+    "ja": "3D シーンを読み込めません",
+    "ko": "3D 장면을 불러올 수 없습니다"
+  },
+  "重新载入": {
+    "en": "Reload",
+    "ja": "再読み込み",
+    "ko": "다시 불러오기"
+  },
+  "正在建立三维场景…": {
+    "en": "Building the 3D scene…",
+    "ja": "3D シーンを準備中…",
+    "ko": "3D 장면 준비 중…"
+  },
+  "定性教学模型 · 层厚与表面起伏经过放大，不输出真实材料去除率。": {
+    "en": "Qualitative model · layer thickness and relief are exaggerated; no real removal rate.",
+    "ja": "定性的な教育モデル。層厚と凹凸を誇張しており、実際の除去速度は示しません。",
+    "ko": "정성적 교육 모델. 층 두께와 요철은 과장되며 실제 제거율을 제공하지 않습니다."
+  },
+  "把动作、接触与结果连起来": {
+    "en": "Connect motion, contact and outcome",
+    "ja": "動き・接触・結果をつなぐ",
+    "ko": "운동·접촉·결과 연결"
+  },
+  "你可以继续操作同一个实验，或查看模型的适用边界和原始资料。": {
+    "en": "Continue this experiment, or read its limitations and sources.",
+    "ja": "同じ実験を続けるか、モデルの適用範囲と出典を確認できます。",
+    "ko": "같은 실험을 계속하거나 모델의 한계와 출처를 확인하세요."
+  },
+  "载头": {
+    "en": "Carrier head",
+    "ja": "キャリアヘッド",
+    "ko": "캐리어 헤드"
+  },
+  "抛光垫": {
+    "en": "Polishing pad",
+    "ja": "研磨パッド",
+    "ko": "연마 패드"
+  },
+  "修整器": {
+    "en": "Conditioner",
+    "ja": "コンディショナー",
+    "ko": "컨디셔너"
+  },
+  "工作面放大": {
+    "en": "Surface close-up",
+    "ja": "加工面の拡大",
+    "ko": "가공면 확대"
+  },
+  "工作面放大 · 已翻转": {
+    "en": "Surface close-up · flipped",
+    "ja": "加工面拡大・反転表示",
+    "ko": "가공면 확대 · 뒤집어 표시"
+  },
+  "柔性膜": {
+    "en": "Flexible membrane",
+    "ja": "柔軟膜",
+    "ko": "유연막"
+  },
+  "晶圆 · 加工面朝下": {
+    "en": "Wafer · face down",
+    "ja": "ウェーハ・加工面は下向き",
+    "ko": "웨이퍼 · 가공면 아래"
+  },
+  "保持环": {
+    "en": "Retaining ring",
+    "ja": "リテーナーリング",
+    "ko": "리테이닝 링"
+  },
+  "压力腔（简化）": {
+    "en": "Pressure chamber (simplified)",
+    "ja": "圧力室（簡略化）",
+    "ko": "압력 챔버(단순화)"
+  },
+  "关闭部件说明": {
+    "en": "Close part description",
+    "ja": "部品説明を閉じる",
+    "ko": "부품 설명 닫기"
+  },
+  "CMP旋转机台和联动的工作面放大视图，可拖动旋转和点选部件": {
+    "en": "Rotary CMP with a linked surface close-up; drag to rotate and select parts.",
+    "ja": "回転式 CMP と連動する加工面拡大。ドラッグで回転、部品を選択できます。",
+    "ko": "회전식 CMP와 연동된 가공면 확대. 드래그하여 회전하고 부품을 선택하세요."
+  },
+  "从晶圆背面施压，柔性膜传递压力；晶圆工作面朝下，保持环约束边缘。": {
+    "en": "Pressure reaches the wafer back through a membrane. The working face points down; the retaining ring constrains its edge.",
+    "ja": "柔軟膜を介してウェーハ裏面に圧力を伝えます。加工面は下向きで、リングが端を拘束します。",
+    "ko": "유연막을 통해 웨이퍼 뒷면에 압력을 전달합니다. 가공면은 아래를 향하고 링이 가장자리를 구속합니다."
+  },
+  "与晶圆接触并产生相对滑动。两者的旋转中心错开，同方向、同转速也不代表没有滑动。": {
+    "en": "The pad contacts the wafer with relative slip. Offset rotation centers mean equal RPM need not eliminate slip.",
+    "ja": "ウェーハと接触して相対滑りを生じます。回転中心が異なるため、同方向・同回転数でも滑ります。",
+    "ko": "웨이퍼와 접촉해 상대 미끄럼을 만듭니다. 회전 중심이 달라 같은 방향과 회전수에서도 미끄러질 수 있습니다."
+  },
+  "独立修整抛光垫，不加工晶圆。本模型没有计算修整对垫面状态的影响。": {
+    "en": "Conditions the pad independently, not the wafer. Effects on pad condition are not calculated.",
+    "ja": "ウェーハではなくパッドを独立に修整します。パッド状態への影響は計算しません。",
+    "ko": "웨이퍼가 아닌 패드를 독립적으로 컨디셔닝합니다. 패드 상태에 미치는 영향은 계산하지 않습니다."
+  },
+  "为湿式 CMP 提供化学与磨粒作用的介质。本模型关浆后暂停新增去除。": {
+    "en": "Supplies the chemical and abrasive medium for wet CMP. Turning it off pauses new removal in this model.",
+    "ja": "湿式 CMP の化学・砥粒作用の媒体です。このモデルは供給停止で新たな除去を止めます。",
+    "ko": "습식 CMP의 화학·연마 입자 작용을 위한 매체입니다. 이 모델에서는 공급을 끄면 새로운 제거가 멈춥니다."
+  },
+  "机台内朝下的同一工作面，经过翻转放大供观察；高度和层厚经过夸张。": {
+    "en": "The same face-down working surface, flipped and enlarged. Height and layer thickness are exaggerated.",
+    "ja": "装置内で下向きの同じ加工面を反転・拡大しています。高さと層厚は誇張しています。",
+    "ko": "장비 안에서 아래를 향하는 동일 가공면을 뒤집어 확대합니다. 높이와 층 두께는 과장됩니다."
+  },
+  "关闭说明": {
+    "en": "Close",
+    "ja": "説明を閉じる",
+    "ko": "설명 닫기"
+  },
+  "表面高度剖线，虚线为初始高度，金色实线为当前高度": {
+    "en": "Surface height profile: dashed is initial, gold is current.",
+    "ja": "表面高さ。破線が初期、金色の実線が現在です。",
+    "ko": "표면 높이. 점선은 초기, 금색 실선은 현재입니다."
+  },
+  "AI 问答尚未连接模型服务。连接后可继续提问。": {
+    "en": "AI Q&A is not connected to a model service yet. Try again after it is connected.",
+    "ja": "AI Q&A はまだモデルサービスに接続されていません。接続後にもう一度お試しください。",
+    "ko": "AI Q&A가 아직 모델 서비스에 연결되지 않았습니다. 연결 후 다시 시도해 주세요."
+  },
+  "模型服务暂时无法回答，请稍后重试。": {
+    "en": "The model service is temporarily unavailable. Please try again later.",
+    "ja": "モデルサービスは一時的に利用できません。しばらくしてからもう一度お試しください。",
+    "ko": "모델 서비스를 일시적으로 이용할 수 없습니다. 잠시 후 다시 시도해 주세요."
+  },
+  "模型服务响应中断或超时，请重试。": {
+    "en": "The model response was interrupted or timed out. Please try again.",
+    "ja": "モデルの応答が中断されたか、タイムアウトしました。もう一度お試しください。",
+    "ko": "모델 응답이 중단되었거나 시간이 초과되었습니다. 다시 시도해 주세요."
+  },
+  "问题为空或过长，请缩短后重试。": {
+    "en": "Your question is empty or too long. Enter a shorter question and try again.",
+    "ja": "質問が空か、長すぎます。短い質問を入力してもう一度お試しください。",
+    "ko": "질문이 비어 있거나 너무 깁니다. 짧은 질문을 입력하고 다시 시도해 주세요."
+  },
+  "请从教程页面提问。": {
+    "en": "Please ask your question from a tutorial page.",
+    "ja": "チュートリアルページから質問してください。",
+    "ko": "튜토리얼 페이지에서 질문해 주세요."
+  }
+}

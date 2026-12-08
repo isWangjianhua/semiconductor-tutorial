@@ -1,0 +1,30 @@
+{
+  "name": "semiconductor-nextra-tutorial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/patch-nextra.mjs",
+    "import:course": "node scripts/import-course.mjs",
+    "predev": "node scripts/build-knowledge.mjs",
+    "dev": "next dev --webpack --hostname 127.0.0.1 --port 5188",
+    "prebuild": "node scripts/build-knowledge.mjs",
+    "build": "next build --webpack",
+    "preview": "node scripts/preview-static.mjs",
+    "pretest": "node scripts/build-knowledge.mjs",
+    "test": "node --test scripts/check-*.mjs",
+    "postbuild": "pagefind --site out --output-path out/_pagefind && node scripts/finalize-static.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "nextra": "4.6.1",
+    "nextra-theme-docs": "4.6.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0",
+    "serve": "14.2.8"
+  }
+}

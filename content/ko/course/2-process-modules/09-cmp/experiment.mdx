@@ -1,0 +1,63 @@
+---
+title: "CMP: 표면이 평평해지는 과정 관찰"
+---
+
+import { CmpLesson, LessonStep, LessonAction } from '../../../../../components/cmp/lesson'
+
+# CMP: 표면이 평평해지는 과정 관찰
+
+<CmpLesson>
+<LessonStep id="machine" number={1} title="장비 이해">
+
+웨이퍼는 캐리어 헤드 아래에 장착되며 가공면이 패드를 향합니다. 금색 확대도는 같은 가공면을 뒤집어 보여 줍니다. 층 두께와 요철은 과장됩니다.
+
+<LessonAction action="head">헤드 찾기</LessonAction>
+
+드래그하여 회전하거나 부품을 선택하세요. 원하는 시점을 유지하려면 설명에 따른 시점 이동을 해제하세요.
+
+</LessonStep>
+<LessonStep id="contact" number={2} title="접촉 이해">
+
+헤드 단면에서 유연막, 웨이퍼, 리테이닝 링을 관찰하세요. 압력은 웨이퍼 뒷면에서 전달됩니다.
+
+<LessonAction action="contact">접촉 단면 보기</LessonAction>
+
+실행 후 헤드를 올리면 새로운 제거가 멈춥니다. 이미 만들어진 표면은 유지되며 헤드를 내리면 그 상태에서 계속됩니다.
+
+<LessonAction action="lift">헤드 올리기·내리기</LessonAction>
+
+</LessonStep>
+<LessonStep id="motion" number={3} title="조건 변경">
+
+압력과 회전수는 이후 누적되는 제거에만 영향을 주고 과거를 다시 계산하지 않습니다. 회전 중심이 어긋나 있어 회전수가 같아도 상대 미끄럼이 생깁니다.
+
+<LessonAction action="run">시작·일시 정지</LessonAction>
+
+두 회전을 모두 멈추면 상대 운동이 없어집니다. 이 습식 교육 모델에서는 슬러리 공급을 꺼도 새로운 제거가 멈추며, 건식 마찰은 계산하지 않습니다.
+
+<LessonAction action="slurry">슬러리 전환</LessonAction>
+
+</LessonStep>
+<LessonStep id="surface" number={4} title="같은 표면 읽기">
+
+금색 실선은 현재 높이이고 점선은 같은 단면의 초기 높이입니다. 모델은 높은 부분을 우선 낮춥니다.
+
+<LessonAction action="surface">가공면 관찰</LessonAction>
+
+슬라이더로 탐침을 움직이면 3D 점과 곡선이 같은 높이장을 읽습니다. 값은 상대값이며 실제 두께나 제거율로 환산할 수 없습니다.
+
+</LessonStep>
+<LessonStep id="history" number={5} title="기록에서 계속하기">
+
+일시 정지하면 현재 상태가 유지됩니다. 기록 슬라이더는 이 실험에 저장된 상태를 재생합니다. 시간은 시연 시간입니다.
+
+<LessonAction action="pause">여기서 일시 정지</LessonAction>
+
+과거 위치에서 재개하면 이후 기록이 새 과정으로 대체됩니다. 초기화하면 과정이 지워집니다. 눈에 보이는 운동이 항상 재료 제거를 뜻하지는 않습니다.
+
+<LessonAction action="rewind">시작 위치로</LessonAction>
+
+<LessonAction action="resume">여기서 계속</LessonAction>
+
+</LessonStep>
+</CmpLesson>

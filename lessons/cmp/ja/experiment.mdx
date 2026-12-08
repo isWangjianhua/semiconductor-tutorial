@@ -1,0 +1,63 @@
+---
+title: "CMP：表面が平らになる過程を観察"
+---
+
+import { CmpLesson, LessonStep, LessonAction } from '../../../../components/cmp/lesson'
+
+# CMP：表面が平らになる過程を観察
+
+<CmpLesson>
+<LessonStep id="machine" number={1} title="装置を知る">
+
+ウェーハはキャリアヘッドの下に取り付けられ、加工面がパッドに向いています。金色の拡大図は同じ加工面を反転したものです。層厚と凹凸は誇張しています。
+
+<LessonAction action="head">ヘッドを見つける</LessonAction>
+
+ドラッグで回転し、部品を選択できます。自分の視点を保つ場合は説明に合わせた視点移動を解除してください。
+
+</LessonStep>
+<LessonStep id="contact" number={2} title="接触を理解する">
+
+ヘッドの断面で柔軟膜、ウェーハ、リテーナーリングを観察します。圧力はウェーハの裏面から伝わります。
+
+<LessonAction action="contact">接触断面を見る</LessonAction>
+
+実演を開始してヘッドを上げると新たな除去が止まります。すでにできた表面は残り、ヘッドを下げるとその状態から続きます。
+
+<LessonAction action="lift">ヘッドを上下する</LessonAction>
+
+</LessonStep>
+<LessonStep id="motion" number={3} title="条件を変える">
+
+圧力と回転数は以後に蓄積する除去に影響し、過去を再計算しません。回転中心がずれているため、同じ回転数でも相対滑りが生じます。
+
+<LessonAction action="run">開始・一時停止</LessonAction>
+
+両方の回転を止めると相対運動がなくなります。この湿式教育モデルはスラリー停止でも新たな除去を止めます。乾燥摩擦は計算しません。
+
+<LessonAction action="slurry">スラリーを切り替える</LessonAction>
+
+</LessonStep>
+<LessonStep id="surface" number={4} title="同じ表面を読む">
+
+金色の実線は現在の高さ、破線は同じ断面の初期高さです。このモデルは高い部分を優先的に下げます。
+
+<LessonAction action="surface">加工面を観察する</LessonAction>
+
+スライダーでプローブを移動すると、3D の点と曲線が同じ高さ場を読みます。値は相対値であり、実際の膜厚や除去速度に換算できません。
+
+</LessonStep>
+<LessonStep id="history" number={5} title="履歴から続ける">
+
+一時停止すると現在の状態が保たれます。履歴スライダーはこの実験で記録した状態を再生します。時間は実演用です。
+
+<LessonAction action="pause">ここで一時停止</LessonAction>
+
+過去の位置から再開すると、それ以後の履歴が新しい過程に置き換わります。リセットで過程を消去します。動いて見えても材料が除去されているとは限りません。
+
+<LessonAction action="rewind">開始位置へ戻る</LessonAction>
+
+<LessonAction action="resume">ここから続ける</LessonAction>
+
+</LessonStep>
+</CmpLesson>
