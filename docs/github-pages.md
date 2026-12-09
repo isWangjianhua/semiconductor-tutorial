@@ -39,6 +39,8 @@ NEXT_PUBLIC_BASE_PATH=/semiconductor-tutorial npm run preview
 
 2026-12-09 纯文字版本的 Pagefind 索引包含195个可搜索页面、5种语言。原生链接、样式、脚本和图片的本地路径已检查前缀和文件存在性；11项自动检查通过。正式页面的浏览器验证见 [最新记录](reviews/2026-12-09/production-checks.json)；此前实验版本的历史核查保留在 [原记录](pages-browser-review.md)。
 
+同日按用户选择调整为「仅正文居中」。新增 [40 组布局检查](reviews/2026-12-09/centered-reading-checks.json)，覆盖 320–2494px、五语正文及不同页面类型；未发现页面横向溢出、居中偏差或底部侧栏位移，手机术语表仍在自身容器内横向滚动。
+
 当前教程不消费任何模型，CMP 实验与模型代码已撤下，见 `model-dependencies.json`。模型项目未改动。
 
 官方依据：[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)、[Next.js静态导出](https://nextjs.org/docs/app/guides/static-exports)、[Nextra静态导出](https://nextra.site/docs/guide/static-exports)、[Pages容量限制](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)。

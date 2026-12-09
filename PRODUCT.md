@@ -10,6 +10,6 @@
 
 使用 Nextra Docs 原生 Navbar、Sidebar、TOC、Search、LocaleSwitch、ThemeSwitch、Callout、Table 与 Pagination。顶栏只有书名与搜索。分部首页通过 asIndexPage 合并为分组入口；关闭整栏折叠与可选 Copy page，保留原生分组展开。语言与主题在桌面侧栏底部，手机在原生菜单中。
 
-按已确认的宽屏方案，只将 Nextra 共用的 --nextra-content-width 设为 100%。移除整个可选 Footer，不保留空容器或分隔线；章末不添加自制来源区。版权和许可集中在关于页。术语总表使用原生表格与局部横向滚动，保留说明列的阅读宽度。
+按用户选择的方案 3「仅正文居中」，Nextra 共用的 --nextra-content-width 保持 100%，导航和目录继续位于屏幕两侧；原生 article 最大宽度为 66rem，左右自动外边距使正文在可用区域内居中，默认桌面正文阅读宽度为 960px。移除整个可选 Footer，不保留空容器或分隔线；章末不添加自制来源区。版权和许可集中在关于页。术语总表使用原生表格与局部横向滚动，保留说明列的阅读宽度。
 
 Next.js 静态导出配合浏览器 Pagefind 搜索，GitHub Pages 无需服务端。Ask AI 不挂载、不导出 API；通用服务端适配器保留，密钥不进入浏览器或静态制品。运行和验证方法见 README.md。

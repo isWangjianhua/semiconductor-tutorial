@@ -1,6 +1,8 @@
 /* Nextra owns the shell, typography, navigation, callouts and themes. */
-/* The shared width token follows the approved full-width preview. */
+/* Keep navigation at the screen edges; center only the reading column. */
 html:root{--nextra-content-width:100%}
+/* 66rem includes Nextra's desktop padding, leaving 60rem for body text. */
+article{max-width:66rem;margin-inline:auto}
 /* Keep the native table and cells; give glossary descriptions room to wrap. */
 .book-glossary{max-width:100%;overflow-x:auto}
 .book-glossary table{display:table;width:100%;min-width:960px}

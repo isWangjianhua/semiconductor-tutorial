@@ -1,0 +1,949 @@
+{
+  "date": "2026-12-09",
+  "choice": "方案 3，仅正文居中",
+  "tests": 11,
+  "build": "195 searchable text pages",
+  "cases": [
+    {
+      "width": 320,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 320,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 320,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 320,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 320,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 320,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 288,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 390,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "top": 64
+      },
+      "sidebar": null,
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 358,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 768,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 256,
+        "right": 768,
+        "width": 512,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 416,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1024,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 256,
+        "right": 1024,
+        "width": 768,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": null,
+      "centerError": 0,
+      "bodyWidth": 672,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 1440,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 256,
+        "right": 1184,
+        "width": 928,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 1184,
+        "right": 1440,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 832,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "",
+      "title": "半导体制造概论",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "course/0-before-you-start/",
+      "title": "第 0 部　开始之前",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "course/1-fundamentals/02-transistor-basics/",
+      "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "course/2-process-modules/09-cmp/",
+      "title": "第 9 章　CMP：把晶圆磨平",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "appendix/glossary/",
+      "title": "附录 A　术语总表",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "sample": "about/",
+      "title": "关于原书与本站",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false,
+      "sidebarShiftAtBottom": 0
+    },
+    {
+      "width": 2494,
+      "lang": "zh-TW",
+      "title": "第 2 章　從物理到電晶體：認識我們要製造的東西",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false
+    },
+    {
+      "width": 2494,
+      "lang": "en",
+      "title": "Chapter 2: From Physics to Transistors — Meet What We Are Building",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false
+    },
+    {
+      "width": 2494,
+      "lang": "ja",
+      "title": "第 2 章　物理からトランジスタへ：これから作るものを知る",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false
+    },
+    {
+      "width": 2494,
+      "lang": "ko",
+      "title": "제2장 물리에서 트랜지스터까지: 우리가 만들 것을 먼저 알아보기",
+      "article": {
+        "left": 719,
+        "right": 1775,
+        "width": 1056,
+        "top": 64
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 256,
+        "width": 256,
+        "top": 64
+      },
+      "toc": {
+        "left": 2238,
+        "right": 2494,
+        "width": 256,
+        "top": 64
+      },
+      "centerError": 0,
+      "bodyWidth": 960,
+      "overflow": false,
+      "footer": false
+    }
+  ],
+  "glossary": {
+    "scrolls": true,
+    "overflow": false
+  },
+  "scope": "Chromium viewport simulation; native Nextra components, responsive breakpoints, and padding preserved"
+}
