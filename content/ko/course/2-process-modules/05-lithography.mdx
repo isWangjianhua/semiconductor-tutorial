@@ -5,13 +5,15 @@ description: "제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하
 
 # 제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 박막 증착. 웨이퍼 위에 새 재료가 한 층 덮였다
 - **이 장: 리소그래피. 그 층 위에 회로 패턴을 정의한다**
 - 다음 단계: 식각. 패턴 모양대로 재료를 깎아 낸다
 
-</BookNote>
+</Callout>
 
 
 ## 리소그래피가 왜 그렇게 중요한가
@@ -28,14 +30,16 @@ description: "제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하
 
 
 
-<BookNote kind="term" title={"용어｜리소그래피（微影）"}>
+<Callout type="info">
+
+**용어｜리소그래피（微影）**
 
 - **정의**: 빛을 이용해 마스크 위의 패턴을 웨이퍼 위의 감광액으로 옮기는 공정.
 - **현장에서는**: 리소그래피 구역은 노란 조명을 쓰기 때문에 흔히 '포토' 또는 '옐로 룸'이라고 부른다. "이 로트 포토에서 막혀 있다." 대만 팹에서는 그냥 '황광(黃光)'이라고 부른다.
 - **관련 용어**: 마스크, 감광액, 노광 장비
 - **흔한 혼동**: 리소그래피는 패턴을 정의할 뿐이다. 재료를 실제로 제거하는 것은 다음 단계인 식각이다.
 
-</BookNote>
+</Callout>
 
 
 ## 세 주인공
@@ -63,7 +67,9 @@ description: "제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하
 
 
 
-<BookNote kind="practice" title={"노하우｜리소그래피는 '다시 할 수 있는' 마지막 기회"}>
+<Callout type="default">
+
+**노하우｜리소그래피는 '다시 할 수 있는' 마지막 기회**
 
 - **상황**: 검사에서 패턴 크기나 정렬이 규격을 벗어났다.
 - **방법**: 감광액을 모두 벗겨 내고 다시 도포하고 노광한다. 이를 **리워크**라고 한다.
@@ -71,7 +77,7 @@ description: "제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하
 - **안 하면 어떻게 되나**: 식각으로 넘어가면 잘못된 패턴이 재료에 영구히 새겨져, 웨이퍼를 폐기해야 할 수도 있다. 그래서 검사에 불합격하면 공장 시스템이 자동으로 로트를 홀드한다.
 - **관련 장**: [제7장 식각](/ko/course/2-process-modules/07-etching/), [제19장 이상 처리와 엔지니어링 변경](/ko/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 더 작게 찍으려면
@@ -96,14 +102,16 @@ description: "제5장 리소그래피: 회로 패턴을 웨이퍼에 '인쇄'하
 
 EUV 빛은 파장이 13.5 nm밖에 되지 않아 아주 미세한 패턴을 찍을 수 있지만, 다루기가 매우 어렵습니다. 공기와 유리 모두 EUV를 흡수하므로, 장비 안의 광 경로 전체가 진공이어야 하고 렌즈는 쓸 수 없으며 특수한 거울만 쓸 수 있습니다. EUV는 연구에서 양산까지 20년 넘게 걸렸습니다.
 
-<BookNote kind="term" title={"용어｜EUV（Extreme Ultraviolet lithography, 極紫外光微影）"}>
+<Callout type="info">
+
+**용어｜EUV（Extreme Ultraviolet lithography, 極紫外光微影）**
 
 - **정의**: 13.5 nm 광원을 쓰는 리소그래피. 가장 앞선 공정의 핵심 층은 이것에 의존한다.
 - **현장에서는**: "이건 EUV 층이야"라고 하면 패턴이 가장 미세하고 비용이 가장 많이 드는 층이라는 뜻이다.
 - **관련 용어**: DUV(심자외선. 248 nm와 193 nm 광원), 반사형 마스크
 - **흔한 혼동**: 제품의 모든 층이 EUV를 쓰는 것은 아니다. 가장 중요한 층만 쓰고, 나머지는 비용을 줄이기 위해 여전히 DUV를 쓴다.
 
-</BookNote>
+</Callout>
 
 
 ## 정렬: 모든 층이 정확히 겹쳐야 한다
@@ -112,14 +120,16 @@ EUV 빛은 파장이 13.5 nm밖에 되지 않아 아주 미세한 패턴을 찍�
 
 첨단 공정에서 층 사이에 허용되는 정렬 오차는 몇 나노미터에 불과합니다. 원자 수십 개의 폭 정도입니다.
 
-<BookNote kind="term" title={"용어｜CD와 오버레이"}>
+<Callout type="info">
+
+**용어｜CD와 오버레이**
 
 - **정의**: CD(Critical Dimension, 임계 치수)는 선폭처럼 패턴에서 가장 엄격히 관리해야 하는 치수다. 오버레이는 현재 층과 앞 층 사이의 정렬 오차다.
 - **현장에서는**: "CD가 2 nm 크다." "오버레이가 X 방향으로 밀렸다." 리소그래피 엔지니어가 가장 자주 하는 두 마디다.
 - **관련 용어**: ADI, 정렬 마크
 - **흔한 혼동**: CD는 공정 노드 이름의 '몇 나노'와 다르다. [제15장](/ko/course/3-integration/15-process-nodes/)을 참고하자.
 
-</BookNote>
+</Callout>
 
 
 ## 흔한 문제
@@ -131,7 +141,9 @@ EUV 빛은 파장이 13.5 nm밖에 되지 않아 아주 미세한 패턴을 찍�
 | 오버레이 규격 이탈 | 장비 정렬 오차, 웨이퍼 변형 | 층 사이가 연결되지 않음 |
 | 감광액 결함 | 도포 중 기포나 입자 | 패턴 누락 또는 손상 |
 
-<BookNote kind="practice" title={"노하우｜리소그래피 구역은 왜 노란색일까?"}>
+<Callout type="default">
+
+**노하우｜리소그래피 구역은 왜 노란색일까?**
 
 - **상황**: 팹을 처음 방문한 사람은 리소그래피 구역이 노란 조명인 것을 흔히 알아챈다.
 - **방법**: 리소그래피 구역의 조명은 짧은 파장을 걸러 내고 노란빛만 남긴다.
@@ -139,7 +151,7 @@ EUV 빛은 파장이 13.5 nm밖에 되지 않아 아주 미세한 패턴을 찍�
 - **안 하면 어떻게 되나**: 노광 전의 감광액이 실내 조명에 노출되어 패턴 품질이 나빠진다.
 - **관련 장**: [제1장 팹은 어떻게 돌아가는가](/ko/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -156,5 +168,3 @@ EUV 빛은 파장이 13.5 nm밖에 되지 않아 아주 미세한 패턴을 찍�
 - Peter Van Zant, 『Microchip Fabrication』 리소그래피에 관한 장
 - James D. Plummer, Michael D. Deal, Peter B. Griffin, 『Silicon VLSI Technology』 리소그래피에 관한 장
 - Chris Mack, 『Fundamental Principles of Optical Lithography』
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/2-process-modules/05-lithography/README.md" />

@@ -5,13 +5,15 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 
 # 제18장 공정 제어: 데이터로 공정을 안정시키기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 계측과 검사가 많은 데이터를 만들어 냈다
 - **이 장: 그 데이터로 공정을 안정시킨다**
 - 다음 단계: 데이터가 이상을 보일 때 팹은 어떻게 대응하나
 
-</BookNote>
+</Callout>
 
 
 ## 매번 조금씩 다르다
@@ -30,14 +32,16 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 
 운전에 비유해 봅시다. 규격 한계는 도로의 가장자리로, 넘으면 사고입니다. 관리 한계는 차선입니다. 차선에 닿는 순간 핸들을 바로잡아야 하며, 도로를 벗어나기 직전까지 기다리면 안 됩니다.
 
-<BookNote kind="term" title={"용어｜OOC와 OOS（Out of Control / Out of Spec）"}>
+<Callout type="info">
+
+**용어｜OOC와 OOS（Out of Control / Out of Spec）**
 
 - **정의**: OOC는 데이터가 관리 한계를 벗어난 것으로, 공정이 이상하게 동작한다는 신호다. OOS는 데이터가 규격 한계를 벗어난 것으로, 제품이 요구 사항을 만족하지 못한다.
 - **현장에서는**: "이 점 OOC야. OCAP대로 먼저 장비 확인해." "OOS면 MRB 열어서 처리해야 해."
 - **관련 용어**: 관리 한계, 규격 한계, OCAP, SPC
 - **흔한 혼동**: OOC는 제품이 불량이라는 뜻은 아니지만, 공정이 잘못되어 가고 있을 수 있으므로 반드시 대응해야 한다. OOS는 제품 자체가 이미 규격을 벗어났다는 뜻이다.
 
-</BookNote>
+</Callout>
 
 
 ## SPC: 데이터를 관리도로 그리기
@@ -78,16 +82,20 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 - **R2R**(Run-to-Run): 앞 로트들의 측정 결과를 바탕으로 다음 로트의 레시피를 자동으로 미세 조정한다. 예를 들어 선폭이 크게 나오면 다음 로트의 노광량을 조정하고, 패드가 닳아 연마가 느려지면 연마 시간을 늘린다. 샤워 물이 조금 차가우면 온수를 조금 더 트는 것과 같다.
 - **FDC**(Fault Detection and Classification): 처리 중에 압력, 온도, 전력, 가스 유량 같은 장비 센서 데이터를 실시간으로 감시한다. 파형이 이상해 보이면 바로 경보를 울리며, 웨이퍼를 측정하기도 전에 문제를 막을 수 있다. 자동차 계기판의 경고등과 같다.
 
-<BookNote kind="term" title={"용어｜R2R과 FDC"}>
+<Callout type="info">
+
+**용어｜R2R과 FDC**
 
 - **정의**: R2R은 측정 결과를 바탕으로 다음 로트의 공정 파라미터를 자동으로 조정하는 제어 방법이다. FDC는 장비 센서 데이터를 실시간으로 감시해 이상을 감지하는 시스템이다. 둘 다 첨단 공정 제어(APC)의 일부다.
 - **현장에서는**: "최근 몇 로트 동안 R2R이 계속 위로 보정하고 있어." "FDC가 RF 전력 이상을 잡아서 장비가 스스로 멈췄어."
 - **관련 용어**: APC, SPC, 센서 데이터, 레시피
 - **흔한 혼동**: R2R은 측정 결과를 바탕으로 '런과 런 사이'에 조정한다. FDC는 장비 센서 데이터를 바탕으로 '런 도중'에 감시한다.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜차선에 닿으면 바로잡는다. 도로를 벗어날 때까지 기다리지 않는다"}>
+<Callout type="default">
+
+**노하우｜차선에 닿으면 바로잡는다. 도로를 벗어날 때까지 기다리지 않는다**
 
 - **상황**: 측정값이 관리 한계를 벗어났지만 아직 규격 안에 있다.
 - **방법**: '제품은 아직 규격 안'이라며 무시하지 말고, 미리 정한 대응 절차에 따라 바로 장비와 공정을 확인한다.
@@ -95,9 +103,11 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 - **안 하면 어떻게 되나**: 데이터가 실제로 규격을 벗어날 때쯤이면, 이미 많은 로트가 영향을 받았을 수 있다.
 - **관련 장**: [제19장 이상 처리와 엔지니어링 변경](/ko/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜자동 보정은 문제를 숨길 수 있다"}>
+<Callout type="default">
+
+**노하우｜자동 보정은 문제를 숨길 수 있다**
 
 - **상황**: R2R 시스템이 측정값을 목표 근처로 유지하고 있어, 모든 것이 정상으로 보인다.
 - **방법**: 측정값뿐 아니라 R2R 조정량 자체도 지켜본다. 예를 들어 노광량이 점점 더 멀리 밀려나고 있지 않은지 본다.
@@ -105,7 +115,7 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 - **안 하면 어떻게 되나**: 오랫동안 쌓여 온 문제가, 조정 범위가 바닥나 더 이상 보정할 수 없게 되는 순간 한꺼번에 터진다.
 - **관련 장**: [제16장 계측과 검사](/ko/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -121,5 +131,3 @@ description: "제18장 공정 제어: 데이터로 공정을 안정시키기"
 
 - Douglas C. Montgomery, 『Introduction to Statistical Quality Control』
 - Gary S. May, Costas J. Spanos, 『Fundamentals of Semiconductor Manufacturing and Process Control』
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/4-yield-and-quality/18-process-control/README.md" />

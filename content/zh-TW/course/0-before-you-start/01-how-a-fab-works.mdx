@@ -5,13 +5,15 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 # 第 1 章　晶圓廠如何運作：無塵室、自動搬運、機台與人
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：看完整趟旅程的地圖
 - **本章：認識晶圓廠這個「場地」，以及它如何日夜運轉**
 - 下一站：認識我們要製造的東西：電晶體
 
-</BookNote>
+</Callout>
 
 
 ## 晶圓廠長什麼樣子
@@ -35,14 +37,16 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 人是無塵室最大的污染源：皮屑、頭髮、汗水、化妝品都會帶來微粒和污染。所以進無塵室前要穿上全身包覆的無塵衣，再經過風淋室吹掉身上的灰塵。
 
-<BookNote kind="term" title={"名詞｜無塵室（Cleanroom）"}>
+<Callout type="info">
+
+**名詞｜無塵室（Cleanroom）**
 
 - **定義**：嚴格控制微粒、溫度、濕度與氣流的生產空間，正式名稱是潔淨室。
 - **現場用法**：「進無塵室前記得換無塵衣」「這區是 Class 1」。
 - **相關名詞**：無塵衣、風淋室、迷你環境
 - **常見混淆**：無塵室不是完全沒有灰塵，而是依每單位體積的微粒數量分級。現場仍常用舊標準的「Class 1」「Class 10」來稱呼等級，數字越小越乾淨。
 
-</BookNote>
+</Callout>
 
 現代晶圓廠還有一個重要觀念：**迷你環境**。晶圓大部分時間都待在密封的晶圓盒裡，只有在機台內部才會打開，而機台前端本身也是一個小型的超潔淨空間。所以不需要讓整個廠房都達到最高等級，只要晶圓「經過的地方」夠乾淨就好。
 
@@ -57,14 +61,16 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 
 
-<BookNote kind="term" title={"名詞｜FOUP（Front Opening Unified Pod，前開式晶圓傳送盒）"}>
+<Callout type="info">
+
+**名詞｜FOUP（Front Opening Unified Pod，前開式晶圓傳送盒）**
 
 - **定義**：300 mm 晶圓廠用來裝載、保護與搬運晶圓的密封盒，最多裝 25 片。
 - **現場用法**：「那個 FOUP 還在 Stocker 裡，要先叫下來。」
 - **相關名詞**：Lot、OHT、Stocker、Load Port
 - **常見混淆**：FOUP 是「盒子」，Lot 是「一批晶圓」。通常一個 Lot 裝在一個 FOUP 裡，但兩者不是同一件事，晶圓也可能換盒。
 
-</BookNote>
+</Callout>
 
 
 ## 機台：工廠的主角
@@ -78,7 +84,9 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 機台不會一直在生產。除了正常運轉和待機，它還會定期停下來做**保養**（PM，Preventive Maintenance），也可能突然**故障**（現場叫「Down 機」）。
 
-<BookNote kind="practice" title={"Know-how｜保養完的機台不能馬上跑產品"}>
+<Callout type="default">
+
+**Know-how｜保養完的機台不能馬上跑產品**
 
 - **情境**：機台完成保養，零件換新、腔體清潔過。
 - **做法**：先跑測試用的晶圓，檢查微粒、膜厚、蝕刻率等是否正常，確認合格後才開放生產。這個確認過程現場常叫「Qual」。
@@ -86,7 +94,7 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 - **沒做會怎樣**：如果機台其實有問題，第一批跑進去的產品晶圓可能整批報廢。
 - **相關章節**：[第 7 章 蝕刻](/zh-TW/course/2-process-modules/07-etching/)、[第 16 章 量測與檢測](/zh-TW/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 工廠的血液：廠務系統
@@ -128,7 +136,9 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 這麼多晶圓、步驟和機台，不可能靠人記。工廠的資訊系統會記錄每一片晶圓走過的每一站、用了哪台機台、量到什麼數據，這部分在[第 24 章](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)介紹。
 
-<BookNote kind="practice" title={"Know-how｜急件越多，工廠越慢"}>
+<Callout type="default">
+
+**Know-how｜急件越多，工廠越慢**
 
 - **情境**：有些晶圓被設定為急件（Hot Lot），在每一站都可以優先使用機台。
 - **做法**：工廠會嚴格限制急件的數量。
@@ -136,7 +146,7 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 - **沒做會怎樣**：如果每批都是急件，就等於沒有急件，整座工廠的生產週期反而變長。
 - **相關章節**：[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -152,5 +162,3 @@ description: "第 1 章　晶圓廠如何運作：無塵室、自動搬運、機
 
 - Peter Van Zant，《Microchip Fabrication》，污染控制相關章節
 - Wallace J. Hopp、Mark L. Spearman，《Factory Physics》，生產週期與在製品的觀念
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/0-before-you-start/01-how-a-fab-works/README.md" />

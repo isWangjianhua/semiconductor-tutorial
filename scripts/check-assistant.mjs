@@ -2,25 +2,26 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { answerQuestion, prepareQuestion, selectPassages } from '../lib/assistant.mjs';
 
-const question = { messages: [{ role: 'user', content: '为什么同转速仍会滑动？' }], context: { locale: 'zh-CN', path: '/zh-CN/course/2-process-modules/09-cmp/experiment/', section: '改变条件', parameters: { padRPM: 60, headRPM: 60, lift: false } } };
+const question = { messages: [{ role: 'user', content: '为什么 CMP 要把晶圆表面磨平？' }], context: { locale: 'zh-CN', path: '/zh-CN/course/2-process-modules/09-cmp/', section: '为什么要磨平' } };
 test('unconfigured service returns an honest unavailable state without calling a model', async () => {
   const result = await answerQuestion(question, {}, () => { throw new Error('must not call'); });
   assert.equal(result.status, 503);
   assert.ok(!('answer' in result.body));
 });
-test('compatible API receives course evidence and live parameters; citations resolve to actual lessons', async () => {
+test('compatible API receives course evidence and the current chapter; citations resolve to text lessons', async () => {
   let request;
   const result = await answerQuestion(question, { base: 'https://model.example/v1', model: 'test-model', key: 'test-key' }, async (url, options) => {
     request = { url, headers: options.headers, payload: JSON.parse(options.body) };
-    return Response.json({ choices: [{ message: { content: '两者旋转中心错开，仍有偏心滑动。[1] 不存在的引用 [99]。' } }] });
+    return Response.json({ choices: [{ message: { content: '晶圆表面平整有助于光刻对准焦。[1] 不存在的引用 [99]。' } }] });
   });
   assert.equal(request.url, 'https://model.example/v1/chat/completions');
   assert.equal(request.headers.authorization, 'Bearer test-key');
   assert.equal(request.payload.model, 'test-model');
-  assert.match(request.payload.messages[0].content, /旋转中心错开/);
-  assert.match(request.payload.messages[0].content, /"padRPM":60/);
+  assert.match(request.payload.messages[0].content, /为什么要磨平/);
+  assert.doesNotMatch(request.payload.messages[0].content, /当前实验参数/);
   assert.equal(result.status, 200);
-  assert.deepEqual(result.body.citations.map(c => c.href), ['/zh-CN/course/2-process-modules/09-cmp/experiment/#cmp-motion']);
+  assert.equal(result.body.citations.length, 1);
+  assert.match(result.body.citations[0].href, /^\/zh-CN\/course\/2-process-modules\/09-cmp\//);
 });
 test('provider failure does not expose its body or credentials', async () => {
   const result = await answerQuestion(question, { base: 'https://model.example/v1', model: 'test', key: 'secret-test-key' }, async () => new Response('secret-provider-error', { status: 401 }));

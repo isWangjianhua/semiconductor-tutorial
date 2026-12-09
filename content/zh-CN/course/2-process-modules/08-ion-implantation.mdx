@@ -5,13 +5,15 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 
 # 第 8 章　离子注入与热处理：改变硅的电学特性
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：光刻，光刻胶已经挡住不需要注入的区域
 - **本章：离子注入与退火，在指定区域加入杂质，改变电学特性**
 - 下一站：去除光刻胶、清洗
 
-</BookNote>
+</Callout>
 
 
 ## 为什么要注入
@@ -40,14 +42,16 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 - **剂量**（Dose）：每单位面积打进多少个原子，决定掺杂的浓度。
 - **能量**（Energy）：离子的速度有多快，决定打得多深。
 
-<BookNote kind="term" title={"名词｜剂量与能量（Dose / Energy）"}>
+<Callout type="info">
+
+**名词｜剂量与能量（Dose / Energy）**
 
 - **定义**：剂量是单位面积注入的原子数量，能量是离子被加速的程度。
 - **现场用法**：「这道的剂量是 1E15」，意思是每平方厘米注入 10 的 15 次方个原子。
 - **相关名词**：注入角度、方块电阻、Vt 调整
 - **常见混淆**：能量越高是打得越深，不是打进越多原子。原子的数量由剂量决定。
 
-</BookNote>
+</Callout>
 
 硅的晶体里有排列整齐的「隧道」。如果离子刚好沿着隧道方向射入，就会一路滑得太深，称为**沟道效应**。所以注入时通常会让晶圆稍微倾斜一个角度，避开这些隧道。
 
@@ -62,14 +66,16 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 - **快速热退火**（RTA）：用强光在几秒内把晶圆加热到高温。
 - **毫秒级退火**：用激光或闪光灯，在极短的时间内只加热晶圆表面。
 
-<BookNote kind="term" title={"名词｜退火（Anneal）"}>
+<Callout type="info">
+
+**名词｜退火（Anneal）**
 
 - **定义**：通过加热修复晶格损伤，并让杂质激活的工艺。
 - **现场用法**：「注入完还要过一道 RTA。」
 - **相关名词**：激活、扩散、热预算、RTA
 - **常见混淆**：退火不只会修复晶格，也会让杂质往外扩散。温度越高、时间越长，杂质跑得越远，所以退火永远是在「激活」和「扩散」之间取得平衡。
 
-</BookNote>
+</Callout>
 
 
 ## 热预算：加热是有额度的
@@ -80,7 +86,9 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 
 完成注入和退火后，工厂通常会用控片测量**方块电阻**（Sheet Resistance），确认掺杂的结果是否正确。
 
-<BookNote kind="practice" title={"Know-how｜注入做错，眼睛看不出来"}>
+<Callout type="default">
+
+**Know-how｜注入做错，眼睛看不出来**
 
 - **情境**：一片注入错误的晶圆，外观和正确的晶圆一模一样。
 - **做法**：注入设备的 Recipe 和参数受到特别严格的管控，系统会在开机前再次确认注入的元素、剂量和能量，设备也会实时监测剂量。
@@ -88,9 +96,11 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 - **没做会怎样**：错误一路被带到工艺后段才发现，前面所有加工都白费，还可能已经影响了很多批晶圆。
 - **相关章节**：[第 20 章 晶圆测试](/zh-CN/course/5-backend/20-wafer-test/)、[第 24 章 工厂如何被系统管理](/zh-CN/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜高温步骤要尽量排在前面"}>
+<Callout type="default">
+
+**Know-how｜高温步骤要尽量排在前面**
 
 - **情境**：规划一个产品的完整工艺流程。
 - **做法**：需要高温的步骤尽量安排在前面，越后面的步骤温度越低；退火也尽量使用时间最短的方式。
@@ -98,7 +108,7 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 - **没做会怎样**：源极和漏极的掺杂扩散得太深、太宽，晶体管的漏电变大、Vt 偏移。
 - **相关章节**：[第 12 章 走一遍完整的 CMOS 流程](/zh-CN/course/3-integration/12-cmos-process-flow/)
 
-</BookNote>
+</Callout>
 
 
 ## 常见异常
@@ -125,5 +135,3 @@ description: "第 8 章　离子注入与热处理：改变硅的电学特性"
 
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，离子注入与扩散章节
 - Peter Van Zant，《Microchip Fabrication》，掺杂相关章节
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/2-process-modules/08-ion-implantation/README.md" />

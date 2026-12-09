@@ -5,13 +5,15 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 
 # 第 22 章　先進封裝：把多顆晶片整合在一起
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：晶圓測試，挑出了好的晶粒
 - **本章：先進封裝，把多顆晶片整合成一個系統**
 - 下一站：最終測試
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼需要先進封裝
@@ -34,14 +36,16 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 
 
 
-<BookNote kind="term" title={"名詞｜中介層（Interposer）"}>
+<Callout type="info">
+
+**名詞｜中介層（Interposer）**
 
 - **定義**：放在晶片和封裝基板之間的一層轉接板，上面有細密的導線，讓多顆晶片之間能高速連接。
 - **現場用法**：「這個產品的中介層超過一個曝光範圍，要用拼接的方式做。」
 - **相關名詞**：2.5D、TSV、微凸塊、HBM
 - **常見混淆**：中介層不一定是矽，也有使用有機材料，或只在晶片之間埋入一小塊矽橋的做法，成本和效能各有取捨。
 
-</BookNote>
+</Callout>
 
 
 ## 扇出型封裝
@@ -61,14 +65,16 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 
 接點間距越小，同樣面積內的連接點越多，晶片之間能傳輸的資料就越多。
 
-<BookNote kind="term" title={"名詞｜混合鍵合（Hybrid Bonding）"}>
+<Callout type="info">
+
+**名詞｜混合鍵合（Hybrid Bonding）**
 
 - **定義**：不使用凸塊，讓兩顆晶片表面的銅接點直接接合，同時周圍的絕緣層也互相黏合的技術。
 - **現場用法**：「改用混合鍵合之後，接點密度提高很多。」
 - **相關名詞**：3D 堆疊、微凸塊、CMP、晶圓接合
 - **常見混淆**：混合鍵合的「混合」，指的是金屬和絕緣層兩種材料同時接合，而不是混合使用兩種封裝方式。
 
-</BookNote>
+</Callout>
 
 
 ## 小晶片（Chiplet）
@@ -77,7 +83,9 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 
 隨著先進封裝大量使用微影、電鍍、CMP 等原本屬於晶圓廠的製程，前段製造和後段封裝之間的界線也越來越模糊。
 
-<BookNote kind="practice" title={"Know-how｜一顆壞晶片，拖垮整個封裝"}>
+<Callout type="default">
+
+**Know-how｜一顆壞晶片，拖垮整個封裝**
 
 - **情境**：一個先進封裝裡放了八顆晶片。
 - **做法**：每一顆晶片在封裝前都要經過充分測試，確保是已知良好晶粒（KGD），封裝過程中也盡量安排可以檢查的步驟。
@@ -85,9 +93,11 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 - **沒做會怎樣**：只要一顆晶片有問題，整個昂貴的封裝連同其他好晶片都一起報廢。
 - **相關章節**：[第 20 章 晶圓測試](/zh-TW/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜混合鍵合需要前段等級的乾淨和平坦"}>
+<Callout type="default">
+
+**Know-how｜混合鍵合需要前段等級的乾淨和平坦**
 
 - **情境**：兩顆晶片要用混合鍵合直接接合。
 - **做法**：接合面要經過極精密的 CMP，接合前的清洗和環境控制也要達到晶圓廠的等級。
@@ -95,7 +105,7 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 - **沒做會怎樣**：一顆微粒可能讓周圍大量接點同時失效。
 - **相關章節**：[第 9 章 CMP](/zh-TW/course/2-process-modules/09-cmp/)、[第 10 章 清洗與污染控制](/zh-TW/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 先進封裝的挑戰
@@ -121,5 +131,3 @@ description: "第 22 章　先進封裝：把多顆晶片整合在一起"
 
 - John H. Lau，《Semiconductor Advanced Packaging》
 - IEEE ECTC（Electronic Components and Technology Conference）歷年論文
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/5-backend/22-advanced-packaging/README.md" />

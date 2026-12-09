@@ -5,13 +5,15 @@ description: "Chapter 11: Metallization — Wiring the Transistors Together"
 
 # Chapter 11: Metallization — Wiring the Transistors Together
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the transistors are finished (see Chapter 12 for the full sequence)
 - **This chapter: metallization, building the metal wires that connect the transistors**
 - Next stop: stack up layer after layer, and finally cover the chip with a passivation layer
 
-</BookNote>
+</Callout>
 
 
 ## Connecting billions of transistors
@@ -33,14 +35,16 @@ Between the transistors and the first metal layer lies an insulating layer. To c
 
 The holes that connect one metal layer to another are called **vias**.
 
-<BookNote kind="term" title={"Term | Contact and via (接觸窗與導通孔)"}>
+<Callout type="info">
+
+**Term | Contact and via (接觸窗與導通孔)**
 
 - **Definition**: A contact connects a transistor to the first metal layer; a via connects two metal layers.
 - **On the floor**: "This via is open," meaning the via did not connect and there is an open circuit.
 - **Related terms**: tungsten plug, barrier layer, via chain
 - **Common confusion**: Both are "holes filled with metal." The difference is where they connect: contacts sit on top of transistors, and vias sit between metal layers.
 
-</BookNote>
+</Callout>
 
 
 ## From aluminum to copper
@@ -68,16 +72,20 @@ When the vias and trenches are filled with copper together, the process is calle
 
 
 
-<BookNote kind="term" title={"Term | Damascene process (大馬士革製程)"}>
+<Callout type="info">
+
+**Term | Damascene process (大馬士革製程)**
 
 - **Definition**: A way of making wires by etching trenches into an insulator, filling them with metal, and polishing away the excess with CMP.
 - **On the floor**: "These layers are copper dual damascene."
 - **Related terms**: electroplating, barrier layer, seed layer, copper CMP
 - **Common confusion**: Aluminum wiring is "deposit metal, then etch it," while copper wiring is "etch trenches, then fill with metal." The order is reversed.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Copper plating must fill from the bottom up"}>
+<Callout type="default">
+
+**Know-how | Copper plating must fill from the bottom up**
 
 - **Situation**: Narrow, deep trenches have to be completely filled with copper.
 - **Practice**: Special additives in the plating bath make copper grow faster at the bottom of the hole than at the opening, so the hole fills from the bottom up.
@@ -85,7 +93,7 @@ When the vias and trenches are filled with copper together, the process is calle
 - **If you skip it**: Voids are left inside the wires, resistance goes up, and the wires are more likely to break over long-term use.
 - **Related chapters**: [Chapter 6: Thin Films](/en/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## Low-k dielectrics
@@ -102,7 +110,9 @@ As wires get thinner, problems multiply:
 - **Higher resistance**: In very thin wires, the barrier layer takes up a larger share of the space, and electrons scatter more easily. The industry is studying other metals for the thinnest wires.
 - **Electromigration**: Long-term current flow pushes metal atoms away bit by bit, eventually forming voids that break the wire. See [Chapter 23](/en/course/5-backend/23-final-test-and-reliability/).
 
-<BookNote kind="practice" title={"Know-how | Don't leave copper sitting after CMP"}>
+<Callout type="default">
+
+**Know-how | Don't leave copper sitting after CMP**
 
 - **Situation**: Copper CMP is done, and the copper on the wafer surface is directly exposed to air.
 - **Practice**: There is a Q-time limit between CMP and the cap layer deposition. If it is exceeded, an engineer decides how to handle the lot.
@@ -110,7 +120,7 @@ As wires get thinner, problems multiply:
 - **If you skip it**: The copper surface degrades, via contact resistance goes up, and reliability suffers.
 - **Related chapters**: [Chapter 10: Cleaning and Contamination Control](/en/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -137,5 +147,3 @@ As wires get thinner, problems multiply:
 
 - James D. Plummer, Michael D. Deal and Peter B. Griffin, *Silicon VLSI Technology*, chapter on back-end technology
 - Hong Xiao, *Introduction to Semiconductor Manufacturing Technology*, chapter on metallization
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/2-process-modules/11-metallization/README.md" />

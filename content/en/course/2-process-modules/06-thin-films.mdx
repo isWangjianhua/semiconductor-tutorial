@@ -5,13 +5,15 @@ description: "Chapter 6: Thin Films — Building Up Layer by Layer"
 
 # Chapter 6: Thin Films — Building Up Layer by Layer
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: cleaning, the wafer surface is now clean
 - **This chapter: thin film deposition, adding a new layer of material to the wafer surface**
 - Next stop: lithography, defining a pattern on this layer
 
-</BookNote>
+</Callout>
 
 
 ## Why thin films are needed
@@ -46,14 +48,16 @@ Depending on how the reaction energy is supplied, there are two common kinds of 
 - **LPCVD** (low-pressure CVD): Uses high temperature for energy. The films are uniform and high quality, but the temperature is high.
 - **PECVD** (plasma-enhanced CVD): Uses a plasma for energy, so deposition can happen at lower temperatures. It suits wafers that already have metal on them, because the metal cannot survive high temperatures.
 
-<BookNote kind="term" title={"Term | CVD (Chemical Vapor Deposition, 化學氣相沉積)"}>
+<Callout type="info">
+
+**Term | CVD (Chemical Vapor Deposition, 化學氣相沉積)**
 
 - **Definition**: A method in which gases react on the wafer surface to form a solid film.
 - **On the floor**: "This nitride is a CVD film." People in fabs often say a film is "grown," even when it is deposited.
 - **Related terms**: LPCVD, PECVD, ALD, epitaxy
 - **Common confusion**: CVD is the name of a whole family of methods. In principle, ALD and epitaxy are special forms of CVD, but in a fab they are usually treated as separate processes.
 
-</BookNote>
+</Callout>
 
 
 ## PVD: knocking atoms loose
@@ -93,16 +97,20 @@ It is like laying tiles: one layer at a time, stopping naturally when the layer 
 - **Stress**: The internal pull inside the film. Too much of it bows the wafer or makes the film peel.
 - **Particles**: Were particles added during deposition?
 
-<BookNote kind="term" title={"Term | Step coverage (階梯覆蓋)"}>
+<Callout type="info">
+
+**Term | Step coverage (階梯覆蓋)**
 
 - **Definition**: On a surface with trenches or holes, whether the film is equally thick at the top, on the sidewalls and at the bottom.
 - **On the floor**: "The coverage in this hole is poor. The bottom is too thin."
 - **Related terms**: conformality, aspect ratio, void
 - **Common confusion**: Even coverage is not always good. When filling a narrow trench, if the sidewalls thicken at the same rate, the opening may close first and leave a void inside. For gap fill, you actually want the film to grow from the bottom up.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | After cleaning, get into the furnace quickly"}>
+<Callout type="default">
+
+**Know-how | After cleaning, get into the furnace quickly**
 
 - **Situation**: The wafer has finished its pre-furnace clean and is waiting to go into the oxidation furnace.
 - **Practice**: The wait between the two steps has an upper limit (Q-time). If the limit is exceeded, the wafer must be cleaned again.
@@ -110,9 +118,11 @@ It is like laying tiles: one layer at a time, stopping naturally when the layer 
 - **If you skip it**: The grown oxide is lower in quality, which hurts the transistors' electrical performance and reliability.
 - **Related chapters**: [Chapter 10: Cleaning and Contamination Control](/en/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | One furnace run decides the fate of a hundred wafers"}>
+<Callout type="default">
+
+**Know-how | One furnace run decides the fate of a hundred wafers**
 
 - **Situation**: A furnace processes several lots at once, and a run takes hours.
 - **Practice**: Before loading, the system checks that all the wafers in the run are at the same step and use the same recipe. A few monitor wafers are also placed in the furnace and measured afterward to confirm the results of the run.
@@ -120,7 +130,7 @@ It is like laying tiles: one layer at a time, stopping naturally when the layer 
 - **If you skip it**: A single wrong setting affects several lots in the same run at once.
 - **Related chapters**: [Chapter 24: How Systems Run the Fab](/en/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -147,5 +157,3 @@ It is like laying tiles: one layer at a time, stopping naturally when the layer 
 
 - Peter Van Zant, *Microchip Fabrication*, chapters on oxidation and deposition
 - Hong Xiao, *Introduction to Semiconductor Manufacturing Technology*, chapters on CVD and PVD
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/2-process-modules/06-thin-films/README.md" />

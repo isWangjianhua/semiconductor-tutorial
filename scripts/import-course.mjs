@@ -26,7 +26,7 @@ function notes(text){
   if(marker)lines.shift();while(!lines[0]?.trim()&&lines.length)lines.shift();
   const journey=lines[0]?.includes('📍'),heading=lines[0]?.match(/^(?:📍\s*)?\*\*(.+)\*\*$/);if(!heading)return block;
   const title=heading[1].replace(/^[📖🔧📍]\s*/u,'');lines.shift();
-  return `<BookNote kind=${JSON.stringify(journey?'journey':marker?.[1]==='TIP'?'practice':'term')} title={${JSON.stringify(title)}}>\n\n${lines.join('\n').trim()}\n\n</BookNote>\n`;
+  return `<Callout type="${journey||marker?.[1]==='TIP'?'default':'info'}">\n\n**${title}**\n\n${lines.join('\n').trim()}\n\n</Callout>\n`;
  });
 }
 const clean=text=>text.replace(/<!--[\s\S]*?-->/g,'').replace(/^---\s*$/gm,'').trim().replace(/\n(?:---\s*\n)?\[[^\n]*README\.md[^\n]*$/,'').trim();
@@ -35,6 +35,8 @@ const titleOf=text=>text.match(/^# (.+)$/m)?.[1]?.trim()||'';
 const shortTitle=text=>text.replace(/^(?:第\s*\d+\s*[章部]\s*|(?:Chapter|Part)\s*\d+\s*[:：—-]?\s*|제\s*\d+\s*[장부]\s*)/,'').trim();
 const courses={};
 for(const lang of LOCALES){
+ // CMP is an ordinary chapter. Remove the previously generated experiment folder.
+ await rm(path.join(root,'content',lang,'course/2-process-modules/09-cmp'),{recursive:true,force:true});
  const home=await readFile(path.join(sourceRoot,lang,'README.md'),'utf8'),labels=new Map();
  for(const line of home.split('\n')){const match=line.match(/^\| \[([^\]]+)\]\(([^)]+)\) \| (.+) \|$/);if(match)labels.set(match[2],{title:shortTitle(match[1]),description:match[3]});}
  const parts=structuredClone(canonical.parts),appendices=structuredClone(canonical.appendices),pages=[];
@@ -44,28 +46,32 @@ for(const lang of LOCALES){
  }
  for(const appendix of appendices){const label=labels.get(appendix.source.replace(/^zh-CN\//,''));if(label)Object.assign(appendix,label);appendix.source=appendix.source.replace(/^zh-CN/,lang);appendix.href=`/${lang}/appendix/${appendix.id}/`;}
  for(const original of canonical.pages){
-  const page={...original,source:original.source.replace(/^zh-CN/,lang),href:`/${lang}${original.href}`,output:`${lang}/${original.output}`};
+  const output=original.number===9?original.output.replace('/index.mdx','.mdx'):original.output;
+  const page={...original,source:original.source.replace(/^zh-CN/,lang),href:`/${lang}${original.href}`,output:`${lang}/${output}`};
   const raw=await readFile(path.join(sourceRoot,page.source),'utf8');let body=notes(rewriteLinks(clean(raw),page.source,lang));
-  if(page.number===9){let count=0;body=body.replace(/^## .+$/gm,heading=>++count===2?`<ExperimentEntry lang="${lang}" />\n\n${heading}`:heading);}
-  body+=`\n\n<ChapterAttribution lang="${lang}" href="${repository}/blob/${commit}/${page.source}" />\n`;
-  await put(page.output,`---\ntitle: ${JSON.stringify(titleOf(raw))}\ndescription: ${JSON.stringify(titleOf(raw))}\n---\n\n${body}`);pages.push(page);
+  if(page.output.endsWith('/glossary.mdx'))body=body.replace(/(^\|[^\n]+\|\n\|[\s:|\-]+\|\n(?:\|[^\n]+\|(?:\n|$))+)/m,'<div className="book-glossary">\n\n$1\n</div>\n');
+  const indexPage=page.output.endsWith('/index.mdx')?'asIndexPage: true\n':'';
+  await put(page.output,`---\ntitle: ${JSON.stringify(titleOf(raw))}\ndescription: ${JSON.stringify(titleOf(raw))}\n${indexPage}---\n\n${body}`);pages.push(page);
  }
- for(const part of parts){await put(`${lang}/course/${part.id}/_meta.js`,`export default ${JSON.stringify({index:tr('本部导读',lang),...Object.fromEntries(part.chapters.map(c=>[c.id,`${String(c.number).padStart(2,'0')} ${c.title}`]))},null,2)};\n`);}
+ for(const part of parts){await put(`${lang}/course/${part.id}/_meta.js`,`export default ${JSON.stringify(Object.fromEntries(part.chapters.map(c=>[c.id,`${String(c.number).padStart(2,'0')} ${c.title}`])),null,2)};\n`);}
  await put(`${lang}/course/_meta.js`,`export default ${JSON.stringify(Object.fromEntries(parts.map(p=>[p.id,{title:p.fullTitle}])),null,2)};\n`);
- await put(`${lang}/appendix/_meta.js`,`export default ${JSON.stringify({index:tr('附录',lang),...Object.fromEntries(appendices.map(a=>[a.id,a.title]))},null,2)};\n`);
- await put(`${lang}/course/2-process-modules/09-cmp/_meta.js`,`export default ${JSON.stringify({index:tr('原理与应用',lang),experiment:{title:tr('交互实验',lang),theme:{toc:false,pagination:false}},model:tr('实验模型与边界',lang),sources:tr('实验依据与来源',lang)},null,2)};\n`);
- const rootMeta={read:{type:'page',title:tr('顺序阅读',lang),href:`/${lang}/course/0-before-you-start/00-overview/`},experiments:{type:'page',title:tr('交互实验',lang),href:`/${lang}/course/2-process-modules/09-cmp/experiment/`},lookup:{type:'menu',title:tr('查阅',lang),items:{glossary:{title:tr('术语总表',lang),href:`/${lang}/appendix/glossary/`},jargon:{title:tr('现场行话',lang),href:`/${lang}/appendix/fab-jargon/`},reading:{title:tr('延伸阅读',lang),href:`/${lang}/appendix/further-reading/`},about:{title:tr('关于原书与本站',lang),href:`/${lang}/about/`}}},index:{title:tr('课程总览',lang),theme:{pagination:false,breadcrumb:false}},chapters:{type:'separator',title:tr('全书章节',lang)},course:{title:tr('全书章节',lang),display:'children'},references:{type:'separator',title:tr('查阅与来源',lang)},appendix:{title:tr('附录',lang)},about:{title:tr('关于原书与本站',lang)}};
+ await put(`${lang}/appendix/_meta.js`,`export default ${JSON.stringify(Object.fromEntries(appendices.map(a=>[a.id,a.title])),null,2)};\n`);
+ const rootMeta={index:{title:tr('课程总览',lang),theme:{pagination:false,breadcrumb:false}},chapters:{type:'separator',title:tr('全书章节',lang)},course:{title:tr('全书章节',lang),display:'children'},references:{type:'separator',title:tr('查阅与来源',lang)},appendix:{title:tr('附录',lang)},about:{title:tr('关于原书与本站',lang)}};
  await put(`${lang}/_meta.js`,`export default ${JSON.stringify(rootMeta,null,2)};\n`);
  const title=titleOf(home),lead=home.match(/^\*\*(.+)\*\*$/m)?.[1]||'';
- const body=notes(rewriteLinks(clean(`# ${title}\n\n${lead}\n\n${home.slice(home.indexOf('\n## '))}`),`${lang}/README.md`,lang));
- await put(`${lang}/index.mdx`,`---\ntitle: ${JSON.stringify(title)}\n---\n\n${body}\n\n<ChapterAttribution lang="${lang}" href="${repository}/blob/${commit}/${lang}/README.md" />\n`);
  const sections=home.slice(home.indexOf('\n## ')).split(/(?=^## )/m).filter(s=>s.trim());
- const about=notes(rewriteLinks(clean(sections.slice(0,3).join('\n')+'\n'+sections.slice(-3).join('\n')),`${lang}/README.md`,lang));
- await put(`${lang}/about.mdx`,`---\ntitle: ${JSON.stringify(tr('关于原书与本站',lang))}\n---\n\n# ${tr('关于原书与本站',lang)}\n\n[${title}](${repository}) · © 2026 the authors and contributors · [CC BY-NC-SA 4.0](/book-license.txt)\n\n${about}\n`);
- for(const name of ['experiment','model','sources']){
-  const text=await readFile(path.join(root,`lessons/cmp/${lang}/${name}.mdx`),'utf8');
-  await put(`${lang}/course/2-process-modules/09-cmp/${name}.mdx`,text.replaceAll('../../../../components/cmp/lesson','../../../../../components/cmp/lesson').replace(/\]\(\/course\//g,`](/${lang}/course/`));
- }
+ const body=notes(rewriteLinks(clean(`# ${title}\n\n${lead}\n\n${[0,1,4,5].map(index=>sections[index]).join('\n')}`),`${lang}/README.md`,lang));
+ await put(`${lang}/index.mdx`,`---\ntitle: ${JSON.stringify(title)}\n---\n\n${body}\n`);
+ const about=notes(rewriteLinks(clean(sections.slice(-3).join('\n')),`${lang}/README.md`,lang));
+ const [referenceTitle,bookRole,frameworkRole]={
+  'zh-CN':['本站参考项目','原书与正文','站点框架'],
+  'zh-TW':['本站參考專案','原書與正文','網站框架'],
+  en:['Site references','Book and course text','Site framework'],
+  ja:['サイトの参考資料','原著と本文','サイトフレームワーク'],
+  ko:['사이트 참고 자료','원서 및 본문','사이트 프레임워크']
+ }[lang];
+ const siteReferences=`\n\n## ${referenceTitle}\n\n- ${bookRole}：[${title} · chenwei810](${repository})\n- ${frameworkRole}：[Nextra](https://github.com/shuding/nextra)\n`;
+ await put(`${lang}/about.mdx`,`---\ntitle: ${JSON.stringify(tr('关于原书与本站',lang))}\n---\n\n# ${tr('关于原书与本站',lang)}\n\n[${title}](${repository}) · © 2026 the authors and contributors · [CC BY-NC-SA 4.0](${repository}/blob/${commit}/LICENSE)\n\n${about}\n${siteReferences}`);
  courses[lang]={repository,commit,language:lang,title,lead,parts,appendices,pages};
 }
 await mkdir(path.join(root,'public/book-images'),{recursive:true});
@@ -73,4 +79,4 @@ await copyFile(path.join(sourceRoot,'images/17-wafer-map-patterns.svg'),path.joi
 await copyFile(path.join(sourceRoot,'LICENSE'),path.join(root,'public/book-license.txt'));
 await writeFile(path.join(root,'lib/courses.json'),JSON.stringify(courses,null,2)+'\n');
 await writeFile(path.join(root,'lib/course.json'),JSON.stringify(courses['zh-CN'],null,2)+'\n');
-console.log('Imported the complete book in 5 languages: 130 chapters, 35 part introductions, 20 appendix pages, and shared CMP labs.');
+console.log('Imported the complete text course in 5 languages: 130 chapters, 35 part introductions, 20 appendix pages, 5 home pages and 5 about pages.');

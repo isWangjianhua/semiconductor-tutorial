@@ -1,5 +1,4 @@
 export default {
-  "index": "この部の案内",
   "04-fab-modules": "04 ファブの 7 つのモジュール",
   "05-lithography": "05 リソグラフィ",
   "06-thin-films": "06 薄膜",

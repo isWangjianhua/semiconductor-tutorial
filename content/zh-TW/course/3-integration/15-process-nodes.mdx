@@ -5,13 +5,15 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 
 # 第 15 章　「幾奈米」是什麼意思：讀懂製程節點
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：認識了邏輯和記憶體的各種結構
 - **本章：讀懂新聞裡常聽到的「幾奈米製程」**
 - 下一站：進入品質與良率的世界
 
-</BookNote>
+</Callout>
 
 
 ## 「3 奈米」裡沒有 3 奈米
@@ -29,14 +31,16 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 
 後來電晶體的結構越來越複雜，實際尺寸的縮小速度跟不上名稱，兩者就逐漸脫鉤了。近年也有公司改用「埃」（Å，0.1 奈米）來命名新世代，同樣只是世代代號。
 
-<BookNote kind="term" title={"名詞｜製程節點（Process Node / Technology Node）"}>
+<Callout type="info">
+
+**名詞｜製程節點（Process Node / Technology Node）**
 
 - **定義**：代表某一代製程技術的名稱，通常以「幾奈米」表示。
 - **現場用法**：「這個產品要從 7 奈米移到 5 奈米。」
 - **相關名詞**：微縮、摩爾定律、電晶體密度
 - **常見混淆**：節點名稱是世代代號，不是晶片上任何結構的實際尺寸，也和微影量測的 CD 是不同的東西。
 
-</BookNote>
+</Callout>
 
 
 ## 真正該看的尺寸
@@ -50,14 +54,16 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 
 
 
-<BookNote kind="term" title={"名詞｜間距（Pitch）"}>
+<Callout type="info">
+
+**名詞｜間距（Pitch）**
 
 - **定義**：重複排列的圖形中，一條線加上一個間隔的總寬度。
 - **現場用法**：「這層的 Pitch 太小，一次曝光做不出來。」
 - **相關名詞**：CPP、MMP、半間距、CD
 - **常見混淆**：Pitch 是「線寬加間隔」，CD 通常只指線寬本身。Pitch 的一半稱為半間距。
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼不同公司的「幾奈米」不能直接比
@@ -73,7 +79,9 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 
 晶圓廠會提供設計者一套資料，包括必須遵守的**設計規則**和電晶體的電性模型，稱為 **PDK**（Process Design Kit）。設計者依照 PDK 設計，才能確保晶片做得出來，而且符合預期。
 
-<BookNote kind="practice" title={"Know-how｜比較製程時，看密度和間距，不看名字"}>
+<Callout type="default">
+
+**Know-how｜比較製程時，看密度和間距，不看名字**
 
 - **情境**：新聞說某家的「N 奈米」打敗另一家的「M 奈米」。
 - **做法**：比較電晶體密度、閘極間距、金屬間距、SRAM 面積，以及在相同條件下的效能與功耗。
@@ -81,14 +89,16 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 - **沒做會怎樣**：得出錯誤的結論，例如以為數字小的製程一定比較密、比較好。
 - **相關章節**：[第 13 章 先進電晶體結構](/zh-TW/course/3-integration/13-advanced-transistors/)
 
-</BookNote>
+</Callout>
 
 
 ## 成熟製程一樣重要
 
 最先進的製程雖然最受矚目，但世界上大量的晶片仍然使用二十多奈米以上的**成熟製程**，例如汽車電子、電源管理、微控制器、感測器和顯示器驅動晶片。
 
-<BookNote kind="practice" title={"Know-how｜不是每顆晶片都需要最先進的製程"}>
+<Callout type="default">
+
+**Know-how｜不是每顆晶片都需要最先進的製程**
 
 - **情境**：一個新產品要決定使用哪一代製程。
 - **做法**：依照效能需求、成本、產量、類比或高電壓的需求來選擇，而不是一味追求最新世代。
@@ -96,7 +106,7 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 - **沒做會怎樣**：產品成本過高而失去競爭力，或者無法滿足類比、耐壓與可靠度的需求。
 - **相關章節**：[第 23 章 最終測試與可靠度](/zh-TW/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -112,5 +122,3 @@ description: "第 15 章　「幾奈米」是什麼意思：讀懂製程節點"
 
 - IEEE IRDS（International Roadmap for Devices and Systems），More Moore 章節
 - WikiChip 網站的技術節點相關頁面
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/3-integration/15-process-nodes/README.md" />

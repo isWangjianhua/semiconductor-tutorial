@@ -5,13 +5,15 @@ description: "Chapter 14: Memory Processes — DRAM, 3D NAND and HBM"
 
 # Chapter 14: Memory Processes — DRAM, 3D NAND and HBM
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the transistor structures of logic chips
 - **This chapter: how memory is made: DRAM, 3D NAND and HBM**
 - Next stop: what the "nanometers" in a process name really mean
 
-</BookNote>
+</Callout>
 
 
 ## How memory differs from logic
@@ -41,14 +43,16 @@ To save area, DRAM transistors also have their gates buried in the silicon. Thes
 
 
 
-<BookNote kind="term" title={"Term | DRAM (Dynamic Random Access Memory, 動態隨機存取記憶體)"}>
+<Callout type="info">
+
+**Term | DRAM (Dynamic Random Access Memory, 動態隨機存取記憶體)**
 
 - **Definition**: Memory that records data as charge stored in capacitors. It is fast, but it must be refreshed regularly, and its data is lost when power is off.
 - **On the floor**: "This DRAM generation is 1β."
 - **Related terms**: 1T1C, capacitor, word line, bit line, refresh
 - **Common confusion**: DRAM generations are named with codes such as 1x, 1y, 1z, 1α, 1β and 1γ. They all belong to the 10 nm class and cannot be compared directly with the "nanometers" of logic processes. See [Chapter 15](/en/course/3-integration/15-process-nodes/).
 
-</BookNote>
+</Callout>
 
 
 ## 3D NAND: building upward
@@ -69,16 +73,20 @@ Many 3D NAND designs also place the periphery circuits **directly underneath** t
 
 
 
-<BookNote kind="term" title={"Term | 3D NAND"}>
+<Callout type="info">
+
+**Term | 3D NAND**
 
 - **Definition**: NAND flash with memory cells stacked vertically, increasing capacity by adding layers.
 - **On the floor**: "This generation added another few dozen layers."
 - **Related terms**: channel hole, staircase, word line replacement, high-aspect-ratio etching
 - **Common confusion**: Layer count is not the only metric. How many bits each cell stores, how large the cells are, and where the periphery sits all affect the real density and cost.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | The taller the stack, the more the wafer bends"}>
+<Callout type="default">
+
+**Know-how | The taller the stack, the more the wafer bends**
 
 - **Situation**: 3D NAND stacks hundreds of thin films on the wafer.
 - **Practice**: Tune the stress of each film carefully so that tension and compression cancel out, keep measuring how much the wafer bows, and deposit compensating films on the backside of the wafer when needed.
@@ -86,7 +94,7 @@ Many 3D NAND designs also place the periphery circuits **directly underneath** t
 - **If you skip it**: The wafer cannot lie flat in the scanner, causing alignment errors. In severe cases, robot arms cannot even pick up and place the wafer normally.
 - **Related chapters**: [Chapter 6: Thin Films](/en/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## HBM: stacking DRAM
@@ -95,16 +103,20 @@ AI computing needs to move huge amounts of data between processors and memory. *
 
 The stacked DRAM dies are connected by vertical wires that pass through the dies, called **TSVs**. The main steps of making HBM are: build the TSVs, thin the wafers down to only a few dozen micrometers, form tiny bumps, and then stack and bond 8, 12 or even more dies. For how HBM is integrated with the processor, see [Chapter 22](/en/course/5-backend/22-advanced-packaging/).
 
-<BookNote kind="term" title={"Term | TSV (Through-Silicon Via, 矽穿孔)"}>
+<Callout type="info">
+
+**Term | TSV (Through-Silicon Via, 矽穿孔)**
 
 - **Definition**: A metal-filled wire that passes vertically through an entire die, so that dies stacked on top of each other can connect directly.
 - **On the floor**: "The TSV is too deep. The copper didn't fill it completely."
 - **Related terms**: HBM, wafer thinning, micro bump, 3D stacking
 - **Common confusion**: A TSV is not the same as the vias inside a chip. A via only connects neighboring metal layers inside the chip, while a TSV goes through the whole silicon substrate.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Memory hides spare circuits"}>
+<Callout type="default">
+
+**Know-how | Memory hides spare circuits**
 
 - **Situation**: A memory chip has billions of cells, and it is almost impossible for every one of them to be perfect.
 - **Practice**: Spare rows and columns are built in at design time. When testing finds bad cells, fuses switch them over to the spare circuits. This is called **repair**.
@@ -112,7 +124,7 @@ The stacked DRAM dies are connected by vertical wires that pass through the dies
 - **If you skip it**: A single bad cell would mean scrapping the whole chip, and memory yield would be unacceptably low.
 - **Related chapters**: [Chapter 20: Wafer Test](/en/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -128,5 +140,3 @@ The stacked DRAM dies are connected by vertical wires that pass through the dies
 
 - Rino Micheloni, Luca Crippa and Alessia Marelli, *Inside NAND Flash Memories*
 - Bruce Jacob, Spencer W. Ng and David T. Wang, *Memory Systems: Cache, DRAM, Disk*
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/3-integration/14-memory/README.md" />

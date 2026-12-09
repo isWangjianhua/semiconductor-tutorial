@@ -5,13 +5,15 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 
 # 第 13 章　先进晶体管结构：从平面到立体
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：走完一条平面晶体管的 CMOS 流程
 - **本章：晶体管结构如何从平面走向立体**
 - 下一站：看存储器的工艺
 
-</BookNote>
+</Callout>
 
 
 ## 平面晶体管的极限
@@ -37,14 +39,16 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 
 
 
-<BookNote kind="term" title={"名词｜FinFET（鳍式场效应晶体管）"}>
+<Callout type="info">
+
+**名词｜FinFET（鳍式场效应晶体管）**
 
 - **定义**：沟道做成垂直鳍状、栅极从三面包覆沟道的晶体管结构。
 - **现场用法**：「这个器件用了三根 Fin。」
 - **相关名词**：Fin、多重曝光、GAA
 - **常见混淆**：FinFET 的名称来自形状像鱼鳍，和材料无关。
 
-</BookNote>
+</Callout>
 
 
 ## GAA：栅极完全包住沟道
@@ -59,14 +63,16 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 
 纳米片的宽度可以调整，所以设计者不再像 FinFET 一样只能选择鳍的数量。
 
-<BookNote kind="term" title={"名词｜GAA 与纳米片（Gate-All-Around / Nanosheet）"}>
+<Callout type="info">
+
+**名词｜GAA 与纳米片（Gate-All-Around / Nanosheet）**
 
 - **定义**：GAA 是栅极完全包住沟道的晶体管结构；纳米片是目前最主流的 GAA 做法，沟道是几片水平堆叠的薄片。
 - **现场用法**：「这一代改成 GAA，Sheet 叠了三层。」
 - **相关名词**：硅锗、沟道释放、内侧墙
 - **常见混淆**：GAA 是概念，纳米片是实现方式之一。还有纳米线等其他形式，名称经常被混用。
 
-</BookNote>
+</Callout>
 
 
 ## 背面供电：把电源线搬到背面
@@ -86,7 +92,9 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 
 再往下走，产业正在研究把 NMOS 和 PMOS 上下叠在一起的结构，以及用新材料作为沟道。
 
-<BookNote kind="practice" title={"Know-how｜先做一个假的，再换成真的"}>
+<Callout type="default">
+
+**Know-how｜先做一个假的，再换成真的**
 
 - **情境**：新人常常疑惑，为什么很多材料铺上去之后又被挖掉。
 - **做法**：先进工艺大量使用**牺牲层**：例如先做假栅极再换成金属栅极、先长硅锗再把它挖掉，以及多重曝光中先做出、之后再移除的辅助图形。
@@ -94,9 +102,11 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 - **没做会怎样**：很多先进结构根本做不出来。理解这个思维，就比较容易看懂复杂的工艺流程。
 - **相关章节**：[第 5 章 光刻](/zh-CN/course/2-process-modules/05-lithography/)、[第 14 章 存储器工艺](/zh-CN/course/3-integration/14-memory/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜结构越立体，测量越困难"}>
+<Callout type="default">
+
+**Know-how｜结构越立体，测量越困难**
 
 - **情境**：GAA 的沟道藏在栅极里面，从上方根本看不到。
 - **做法**：改用光学模型推算立体结构的尺寸，并定期把晶圆切开，用电子显微镜观察剖面。
@@ -104,7 +114,7 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 - **没做会怎样**：结构异常无法在工艺中被实时发现，要等到电学特性测试才知道。
 - **相关章节**：[第 16 章 测量与检测](/zh-CN/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -120,5 +130,3 @@ description: "第 13 章　先进晶体管结构：从平面到立体"
 
 - IEEE IRDS（International Roadmap for Devices and Systems），More Moore 章节
 - IEEE IEDM（International Electron Devices Meeting）历年论文
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/3-integration/13-advanced-transistors/README.md" />

@@ -6,7 +6,6 @@ title: "半导体制造概论"
 
 跟着一片晶圆，走完从沙子到芯片的旅程
 
-
 ## 这本书在讲什么
 
 一颗指甲大小的芯片上，有数十亿个晶体管。它们全部是在一片薄薄的硅晶圆上，经过数百到上千个步骤、花上好几个月「做」出来的。
@@ -19,6 +18,7 @@ title: "半导体制造概论"
 - **名词**：中英对照，以及在晶圆厂里实际怎么使用这些词。
 - **Know-how**：教科书不太写、但在现场一定会遇到的事。
 
+
 ## 适合谁读
 
 - 想知道芯片怎么做出来的理工背景读者，例如软件、固件、电机工程师与学生。
@@ -26,44 +26,6 @@ title: "半导体制造概论"
 - 已经在半导体业工作，但只熟悉自己负责的那一段，想看看全貌的人。
 
 不需要半导体物理或化学背景，高中程度的理化知识就足够了。
-
-## 每一章都有的三个小帮手
-
-| 标示 | 内容 |
-|---|---|
-| 📍 晶圆位置 | 晶圆现在走到旅程的哪一站，前一站和下一站是什么 |
-| 📖 名词框 | 定义、现场用法、相关名词，以及最容易搞混的地方 |
-| 🔧 Know-how 框 | 现场的做法，以及「为什么要这样做、没做会怎样」 |
-
-例如第 5 章光刻里的一个 Know-how 框：
-
-<BookNote kind="practice" title={"Know-how｜光刻是「可以重来」的最后机会"}>
-
-- **情境**：检查发现图形尺寸或对准不合格。
-- **做法**：把光刻胶全部去掉，重新涂布、曝光，这叫 **Rework**。
-- **为什么**：这时晶圆上只多了一层光刻胶，底下的材料还没被动过。
-- **没做会怎样**：一旦进入刻蚀，错误的图形就会永久刻进材料里，晶圆可能只能报废。
-
-</BookNote>
-
-
-## 全书地图
-
-```mermaid
-flowchart LR
-    S["沙子"] --> W["空白晶圆<br>第 3 章"]
-    subgraph FAB["晶圆厂（第 4～19 章）"]
-        M["工艺模块<br>第 4～11 章"] --> Q["测量与控制<br>第 16～19 章"]
-        Q -- "下一层" --> M
-    end
-    W --> M
-    Q --> T["晶圆测试<br>第 20 章"]
-    T --> P["封装<br>第 21～22 章"]
-    P --> F["最终测试<br>第 23 章"]
-    F --> C["芯片出货"]
-```
-
-晶圆在晶圆厂里，会反复经过「铺材料、光刻、刻蚀或注入、清洗、测量」的循环，一层一层往上盖。第 12～15 章把这些模块串成完整的流程，第 24、25 章则从系统和固件的角度，重新看一次整趟旅程。
 
 
 ## 目录
@@ -148,28 +110,3 @@ flowchart LR
 | 💻 软件与固件工程师 | 第 0、2、12、14、15、23、24、25 章 |
 | 🏭 准备进入半导体业 | 依序读完全书，特别留意第 1、4、12、16～19 章与附录 B |
 | 📦 对封装与测试有兴趣 | 第 0、12、20～23 章 |
-
-
-## 参与这个项目
-
-这本书是开放的项目，欢迎一起把它变得更好：
-
-- **发现错误**：请到本项目的 [Issues](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/issues) 页面，使用「勘误回报」模板告诉我们。
-- **补充内容或图片**：请先阅读[贡献指南](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/CONTRIBUTING.md)和[写作规范](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/STYLE_GUIDE.md)。
-- **翻译成其他语言**：请阅读[翻译指南](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/TRANSLATIONS.md)。
-
-如果这本书对你有帮助，欢迎按下右上角的 ⭐ Star，让更多人看到它。
-
-
-## 免责声明
-
-- 本书内容整理自公开数据与业界通用的知识，不包含任何公司的机密信息、特定工艺参数或内部作业流程。
-- 本书与任何半导体公司都没有隶属关系，书中使用的都是业界通用的技术名称。
-- 书中的数字多半是量级或概略值，实际数值依工艺、产品与公司而不同。
-- 内容如有错误或过时之处，欢迎通过 Issue 指正。
-
-## 授权
-
-本书的文字与图片采用 [创用 CC 姓名标示－非商业性－相同方式分享 4.0 国际](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE)（CC BY-NC-SA 4.0）授权。只要注明出处、不用于商业目的，并以相同的授权方式分享，就可以自由转载、改编与翻译。
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/README.md" />

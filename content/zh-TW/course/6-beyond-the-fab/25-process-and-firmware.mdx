@@ -5,13 +5,15 @@ description: "第 25 章　製程如何影響韌體：給軟韌體工程師的�
 
 # 第 25 章　製程如何影響韌體：給軟韌體工程師的硬體真相
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：晶片出貨，裝進了產品裡
 - **本章：晶片開始工作後，製程如何影響韌體和軟體**
 - 下一站：旅程結束，附錄有術語總表與延伸閱讀
 
-</BookNote>
+</Callout>
 
 
 ## 軟體看不見的硬體真相
@@ -27,14 +29,16 @@ description: "第 25 章　製程如何影響韌體：給軟韌體工程師的�
 
 溫度越高，漏電越快。所以在高溫環境下，刷新的頻率通常要提高。刷新期間記憶體無法正常存取，也會消耗電力，所以刷新是 DRAM 效能和功耗的固定成本。
 
-<BookNote kind="term" title={"名詞｜刷新（Refresh）"}>
+<Callout type="info">
+
+**名詞｜刷新（Refresh）**
 
 - **定義**：定期讀出 DRAM 中的資料再寫回，補充電容流失的電荷，避免資料消失。
 - **現場用法**：「高溫時刷新頻率加倍，頻寬會掉一些。」
 - **相關名詞**：DRAM、電容、資料保存時間、記憶體控制器
 - **常見混淆**：刷新是由記憶體控制器和 DRAM 在背景自動進行的，不是作業系統或應用程式在做，但韌體會設定相關的參數。
 
-</BookNote>
+</Callout>
 
 
 ## Row Hammer：記憶單元靠得太近
@@ -48,14 +52,16 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 
 即使晶片完全正常，資料也可能偶爾出錯。例如封裝材料中微量的放射性物質，或來自宇宙射線的粒子，都可能打翻一個位元，這種錯誤稱為**軟錯誤**。再加上製程變異造成的體質較弱的單元，錯誤是無法完全避免的。
 
-<BookNote kind="term" title={"名詞｜ECC（Error Correction Code，錯誤更正碼）"}>
+<Callout type="info">
+
+**名詞｜ECC（Error Correction Code，錯誤更正碼）**
 
 - **定義**：在資料中加入額外的檢查位元，讓系統能偵測並更正少量的位元錯誤。
 - **現場用法**：「這台伺服器的記憶體一定要開 ECC。」
 - **相關名詞**：軟錯誤、位元翻轉、同位檢查
 - **常見混淆**：ECC 有能力上限，只能更正一定數量的錯誤，錯誤太多時只能偵測、無法更正。新一代 DRAM 晶片內部的 ECC，和系統層級的 ECC 也是兩件不同的事。
 
-</BookNote>
+</Callout>
 
 
 ## NAND Flash 的脾氣
@@ -78,7 +84,9 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 
 有些晶片會在測試時，把每顆晶片的特性或校正值寫進晶片內的熔絲，韌體開機時讀取這些資料，為每顆晶片設定最適合的電壓和頻率。晶片的溫度和長期老化，也讓韌體需要做溫度保護，並在規格中保留安全餘裕。
 
-<BookNote kind="practice" title={"Know-how｜韌體裡的「魔術數字」常常來自製程"}>
+<Callout type="default">
+
+**Know-how｜韌體裡的「魔術數字」常常來自製程**
 
 - **情境**：韌體程式碼裡有一些看不出道理的時序參數、電壓值或等待時間。
 - **做法**：修改之前，先找出這些數字的來源，例如晶片規格書、特性量測報告或廠商的建議值。
@@ -86,7 +94,7 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 - **沒做會怎樣**：在實驗室的幾片樣品上看起來沒問題，量產後卻在某些晶片、某些溫度下出現難以重現的錯誤。
 - **相關章節**：[第 23 章 最終測試與可靠度](/zh-TW/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
 
 ## Errata 與晶片改版
@@ -95,7 +103,9 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 
 真正修正問題，則需要推出新版本的晶片，版本通常稱為 **Stepping**。常見的命名慣例是：字母改變（例如 A 改成 B）代表底層的電晶體也有修改，需要重做大部分光罩；數字改變（例如 A0 改成 A1）代表只修改上層的金屬導線。實際規則依各公司而定。
 
-<BookNote kind="practice" title={"Know-how｜只改金屬層，修正又快又省"}>
+<Callout type="default">
+
+**Know-how｜只改金屬層，修正又快又省**
 
 - **情境**：晶片發現一個設計錯誤，需要盡快推出修正版。
 - **做法**：設計時預先在晶片各處埋入一些備用的邏輯閘。發現錯誤後，只要修改上層幾道金屬層的光罩，就能把這些備用閘接進電路。工廠甚至可以先把一些晶圓停在金屬層之前等待，修正版光罩一到就繼續生產。
@@ -103,7 +113,7 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 - **沒做會怎樣**：每一次修正都要從頭重做，等待好幾個月，成本也高出許多。
 - **相關章節**：[第 12 章 走一遍完整的 CMOS 流程](/zh-TW/course/3-integration/12-cmos-process-flow/)、[第 19 章 異常處理與工程變更](/zh-TW/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -120,5 +130,3 @@ DRAM 的記憶單元越做越密，相鄰的單元之間也越容易互相干擾
 - Bruce Jacob、Spencer W. Ng、David T. Wang，《Memory Systems: Cache, DRAM, Disk》
 - Rino Micheloni、Luca Crippa、Alessia Marelli，《Inside NAND Flash Memories》
 - Yoongu Kim 等，〈Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors〉，ISCA 2014
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/6-beyond-the-fab/25-process-and-firmware/README.md" />

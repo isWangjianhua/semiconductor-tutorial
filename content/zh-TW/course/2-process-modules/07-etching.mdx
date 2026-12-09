@@ -5,13 +5,15 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 
 # 第 7 章　蝕刻：照著圖形把材料挖掉
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：微影，光阻上已經有電路圖形
 - **本章：蝕刻，照著光阻的圖形把底下的材料挖掉**
 - 下一站：去除光阻、清洗，然後量測
 
-</BookNote>
+</Callout>
 
 
 ## 蝕刻在做什麼
@@ -29,14 +31,16 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 
 
 
-<BookNote kind="term" title={"名詞｜等向與非等向（Isotropic / Anisotropic）"}>
+<Callout type="info">
+
+**名詞｜等向與非等向（Isotropic / Anisotropic）**
 
 - **定義**：等向蝕刻往各方向的速度相同；非等向蝕刻主要往單一方向（通常是往下）進行。
 - **現場用法**：「這道要非等向，側壁要直。」
 - **相關名詞**：乾蝕刻、濕蝕刻、側蝕、輪廓
 - **常見混淆**：乾蝕刻不一定都是非等向。有些乾蝕刻會刻意調成等向，用來從側面去除材料，結果取決於製程條件。
 
-</BookNote>
+</Callout>
 
 
 ## 電漿：蝕刻的工具
@@ -54,14 +58,16 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 - **輪廓**：側壁是不是筆直，有沒有往內縮或往外凸。
 - **CD 變化**：蝕刻後的線寬和微影後相比，變了多少。
 
-<BookNote kind="term" title={"名詞｜選擇比（Selectivity）"}>
+<Callout type="info">
+
+**名詞｜選擇比（Selectivity）**
 
 - **定義**：目標材料的蝕刻速度，和其他材料蝕刻速度的比值。選擇比越高，越能只挖想挖的材料。
 - **現場用法**：「這道對氮化矽的選擇比不夠，停止層被吃穿了。」
 - **相關名詞**：蝕刻停止層、過度蝕刻、光阻消耗
 - **常見混淆**：講選擇比時一定要說清楚是「對什麼材料」。對光阻的選擇比和對下層材料的選擇比，是兩個不同的數字。
 
-</BookNote>
+</Callout>
 
 
 ## 怎麼知道什麼時候該停
@@ -82,7 +88,9 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 
 記憶體等產品需要挖出非常深又非常窄的孔，深度可以是寬度的數十倍。孔越深，離子越難抵達底部，蝕刻速度會變慢，孔也可能變彎、扭曲，或是中段被挖得比較寬。這是目前最困難的製程之一，見[第 14 章](/zh-TW/course/3-integration/14-memory/)。
 
-<BookNote kind="practice" title={"Know-how｜清潔完的腔體要先「養」一下"}>
+<Callout type="default">
+
+**Know-how｜清潔完的腔體要先「養」一下**
 
 - **情境**：蝕刻腔體剛做完保養，內壁被清潔得乾乾淨淨。
 - **做法**：先跑一些擋片，讓腔體內壁蓋上一層穩定的沉積物，再開始跑產品。這個步驟現場叫 **Seasoning**。
@@ -90,9 +98,11 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 - **沒做會怎樣**：保養後的前幾批晶圓蝕刻結果偏移，可能造成線寬或深度異常。
 - **相關章節**：[第 1 章 晶圓廠如何運作](/zh-TW/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜同一台機台，不同腔體也要比對"}>
+<Callout type="default">
+
+**Know-how｜同一台機台，不同腔體也要比對**
 
 - **情境**：一台蝕刻機通常有好幾個腔體，同一批晶圓會分散到不同腔體處理。
 - **做法**：工程師會定期比對各腔體的結果，讓它們盡量一致，系統也會記錄每片晶圓是在哪個腔體做的。
@@ -100,7 +110,7 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 - **沒做會怎樣**：同一批晶圓中有幾片表現特別差，卻查不出原因。有腔體紀錄，才能找出「問題都出在同一個腔體」。
 - **相關章節**：[第 17 章 良率與故障分析](/zh-TW/course/4-yield-and-quality/17-yield-analysis/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -127,5 +137,3 @@ description: "第 7 章　蝕刻：照著圖形把材料挖掉"
 
 - Peter Van Zant，《Microchip Fabrication》，蝕刻相關章節
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，蝕刻章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/07-etching/README.md" />

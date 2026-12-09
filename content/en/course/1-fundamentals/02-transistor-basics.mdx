@@ -5,13 +5,15 @@ description: "Chapter 2: From Physics to Transistors — Meet What We Are Buildi
 
 # Chapter 2: From Physics to Transistors — Meet What We Are Building
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: getting to know the fab, the place where everything happens
 - **This chapter: the thing the fab builds, the transistor**
 - Next stop: prepare the raw material and make a blank wafer
 
-</BookNote>
+</Callout>
 
 
 ## First, meet what we are building
@@ -40,14 +42,16 @@ Pure silicon conducts poorly. A silicon atom has four electrons in its outer she
 
 Even one impurity atom for every few million silicon atoms changes the conductivity dramatically.
 
-<BookNote kind="term" title={"Term | Doping (摻雜)"}>
+<Callout type="info">
+
+**Term | Doping (摻雜)**
 
 - **Definition**: Deliberately adding small amounts of specific elements to a semiconductor to change how it conducts.
 - **On the floor**: "The doping concentration in this region is on the high side." "This layer is N-type doped."
 - **Related terms**: N-type, P-type, ion implantation, anneal
 - **Common confusion**: Doping is deliberate and precisely controlled. Unwanted impurities, such as metals, getting into the wafer are contamination. See [Chapter 10](/en/course/2-process-modules/10-cleaning/).
 
-</BookNote>
+</Callout>
 
 Where a P-type region meets an N-type region, a **PN junction** forms. A PN junction lets current flow easily in one direction but hardly at all in the other. This is how a diode works, and it is also an essential part of a transistor.
 
@@ -68,14 +72,16 @@ On and off correspond to the 1s and 0s of the digital world. Billions of these s
 
 
 
-<BookNote kind="term" title={"Term | MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor, 金屬氧化物半導體場效電晶體)"}>
+<Callout type="info">
+
+**Term | MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor, 金屬氧化物半導體場效電晶體)**
 
 - **Definition**: A transistor whose channel is turned on or off by the gate voltage. It is the most basic device in modern chips.
 - **On the floor**: Usually shortened to MOS, as in "The Vt of this NMOS is on the high side."
 - **Related terms**: NMOS, PMOS, CMOS, threshold voltage
 - **Common confusion**: "Metal" and "oxide" in the name come from the early structure. Gates later moved to polysilicon and have now moved back to metal, and the insulator is no longer just silicon oxide, but the name has stuck.
 
-</BookNote>
+</Callout>
 
 
 ## NMOS, PMOS and CMOS
@@ -103,7 +109,9 @@ For decades, the number of transistors on a chip roughly doubled every two years
 
 But once transistors shrink past a certain point, problems appear. The gate finds it harder and harder to fully control the channel, and current keeps leaking through even when the transistor is off, like a faucet that will not shut tight. To solve this, the transistor structure moved from planar to three-dimensional. See [Chapter 13](/en/course/3-integration/13-advanced-transistors/).
 
-<BookNote kind="practice" title={"Know-how | One process can make both fast and power-saving transistors"}>
+<Callout type="default">
+
+**Know-how | One process can make both fast and power-saving transistors**
 
 - **Situation**: A phone chip needs fast computing but also has to save as much power as possible on standby.
 - **Practice**: A process usually offers several transistor types with different Vt. Low-Vt transistors switch fast but leak more; high-Vt transistors switch slower but save a lot of power. Designers mix them on the same chip.
@@ -111,9 +119,11 @@ But once transistors shrink past a certain point, problems appear. The gate find
 - **If you skip it**: You would have to choose between "fast but power-hungry everywhere" and "low-power but slow everywhere." The trade-off is that each extra Vt type adds a few lithography and implant steps, which adds cost.
 - **Related chapters**: [Chapter 8: Ion Implantation and Thermal Processing](/en/course/2-process-modules/08-ion-implantation/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | A small process shift means a small electrical shift"}>
+<Callout type="default">
+
+**Know-how | A small process shift means a small electrical shift**
 
 - **Situation**: The gate line width comes out slightly smaller than the target.
 - **Practice**: After every wafer finishes the front end, its transistors' electrical parameters are measured, such as Vt, drive current and leakage current.
@@ -121,7 +131,7 @@ But once transistors shrink past a certain point, problems appear. The gate find
 - **If you skip it**: The process slowly drifts without anyone noticing, and in the end the chips fail to meet their speed or power specs, or problems show up only at the customer.
 - **Related chapters**: [Chapter 20: Wafer Test](/en/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -137,5 +147,3 @@ But once transistors shrink past a certain point, problems appear. The gate find
 
 - S. M. Sze and M. K. Lee, *Semiconductor Devices: Physics and Technology*
 - Michael Quirk and Julian Serda, *Semiconductor Manufacturing Technology*, chapters on semiconductor materials and devices
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/1-fundamentals/02-transistor-basics/README.md" />

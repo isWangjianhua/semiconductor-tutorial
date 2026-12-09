@@ -1,5 +1,4 @@
 export default {
-  "index": "本部导读",
   "16-metrology": "16 测量与检测",
   "17-yield-analysis": "17 良率与失效分析",
   "18-process-control": "18 工艺控制",

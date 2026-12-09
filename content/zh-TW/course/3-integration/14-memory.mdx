@@ -5,13 +5,15 @@ description: "第 14 章　記憶體製程：DRAM、3D NAND 與 HBM"
 
 # 第 14 章　記憶體製程：DRAM、3D NAND 與 HBM
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：認識邏輯晶片的電晶體結構
 - **本章：記憶體的製程：DRAM、3D NAND 與 HBM**
 - 下一站：讀懂製程的「幾奈米」
 
-</BookNote>
+</Callout>
 
 
 ## 記憶體和邏輯晶片有什麼不同
@@ -41,14 +43,16 @@ DRAM 製程最大的挑戰在電容。單元的面積越來越小，但電容仍
 
 
 
-<BookNote kind="term" title={"名詞｜DRAM（Dynamic Random Access Memory，動態隨機存取記憶體）"}>
+<Callout type="info">
+
+**名詞｜DRAM（Dynamic Random Access Memory，動態隨機存取記憶體）**
 
 - **定義**：以電容儲存電荷來記錄資料的記憶體，速度快，但需要定期刷新，斷電後資料會消失。
 - **現場用法**：「這一代 DRAM 是 1β。」
 - **相關名詞**：1T1C、電容、字元線、位元線、刷新
 - **常見混淆**：DRAM 的世代用 1x、1y、1z、1α、1β、1γ 等代號命名，代表都屬於 10 奈米級，和邏輯製程的「幾奈米」不能直接比較，見[第 15 章](/zh-TW/course/3-integration/15-process-nodes/)。
 
-</BookNote>
+</Callout>
 
 
 ## 3D NAND：往上蓋大樓
@@ -69,16 +73,20 @@ NAND Flash 把電荷存放在一層特殊的儲存層中，斷電後電荷仍然
 
 
 
-<BookNote kind="term" title={"名詞｜3D NAND"}>
+<Callout type="info">
+
+**名詞｜3D NAND**
 
 - **定義**：把記憶單元沿著垂直方向堆疊的 NAND Flash，靠增加層數提高容量。
 - **現場用法**：「這一代又多疊了好幾十層。」
 - **相關名詞**：通道孔、階梯、字元線置換、高深寬比蝕刻
 - **常見混淆**：層數不是唯一的指標。每個單元存幾個位元、單元的大小、周邊電路的位置，都會影響實際的容量密度和成本。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜疊得越高，晶圓越容易彎"}>
+<Callout type="default">
+
+**Know-how｜疊得越高，晶圓越容易彎**
 
 - **情境**：3D NAND 要在晶圓上堆疊數百層薄膜。
 - **做法**：仔細調整每一層薄膜的應力，讓拉力和壓力互相抵銷，並持續量測晶圓的彎曲程度，必要時在晶圓背面鋪上補償用的薄膜。
@@ -86,7 +94,7 @@ NAND Flash 把電荷存放在一層特殊的儲存層中，斷電後電荷仍然
 - **沒做會怎樣**：晶圓無法平貼在曝光機上，造成對準誤差；嚴重時機械手臂甚至無法正常取放晶圓。
 - **相關章節**：[第 6 章 薄膜](/zh-TW/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## HBM：把 DRAM 疊起來
@@ -95,16 +103,20 @@ NAND Flash 把電荷存放在一層特殊的儲存層中，斷電後電荷仍然
 
 疊起來的 DRAM 晶片之間，靠穿過晶片的垂直導線連接，稱為 **TSV**。製作 HBM 的主要步驟包括：做出 TSV、把晶圓磨薄到只剩幾十微米、做出微小的凸塊，再把 8 顆、12 顆甚至更多晶片疊起來接合。HBM 和處理器的整合方式，見[第 22 章](/zh-TW/course/5-backend/22-advanced-packaging/)。
 
-<BookNote kind="term" title={"名詞｜TSV（Through-Silicon Via，矽穿孔）"}>
+<Callout type="info">
+
+**名詞｜TSV（Through-Silicon Via，矽穿孔）**
 
 - **定義**：垂直貫穿整顆晶片、填滿金屬的導線，讓上下疊在一起的晶片可以直接連通。
 - **現場用法**：「TSV 的孔太深，銅沒有填滿。」
 - **相關名詞**：HBM、晶圓薄化、微凸塊、3D 堆疊
 - **常見混淆**：TSV 和晶片內部的導通孔（Via）不同。Via 只連接晶片內相鄰的金屬層，TSV 則貫穿整個矽基板。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜記憶體裡藏著備用電路"}>
+<Callout type="default">
+
+**Know-how｜記憶體裡藏著備用電路**
 
 - **情境**：一顆記憶體有數十億個記憶單元，幾乎不可能每個都完美。
 - **做法**：設計時預留備用的行與列。測試時找到壞掉的單元，就用熔絲把它切換到備用電路上，稱為**修補**（Repair）。
@@ -112,7 +124,7 @@ NAND Flash 把電荷存放在一層特殊的儲存層中，斷電後電荷仍然
 - **沒做會怎樣**：只要有一個單元壞掉，整顆晶片就得報廢，記憶體的良率會低到無法接受。
 - **相關章節**：[第 20 章 晶圓測試](/zh-TW/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -128,5 +140,3 @@ NAND Flash 把電荷存放在一層特殊的儲存層中，斷電後電荷仍然
 
 - Rino Micheloni、Luca Crippa、Alessia Marelli，《Inside NAND Flash Memories》
 - Bruce Jacob、Spencer W. Ng、David T. Wang，《Memory Systems: Cache, DRAM, Disk》
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/3-integration/14-memory/README.md" />

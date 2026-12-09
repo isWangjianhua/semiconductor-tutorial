@@ -5,13 +5,15 @@ description: "Chapter 20: Wafer Test — WAT and CP"
 
 # Chapter 20: Wafer Test — WAT and CP
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the front end is finished and the wafer leaves the fab
 - **This chapter: wafer test, checking that the process was normal and whether each die is good or bad**
 - Next stop: packaging
 
-</BookNote>
+</Callout>
 
 
 ## Two kinds of wafer test
@@ -32,14 +34,16 @@ In the scribe lines between the dies sit many small structures designed only for
 
 WAT touches these test keys with probes and measures parameters such as transistor Vt, drive current and leakage current, as well as resistance, contact resistance and capacitance. These parameters directly reflect the results of the process, such as whether line widths, film thicknesses and doping concentrations have shifted. Wafers that fail WAT are usually not shipped.
 
-<BookNote kind="term" title={"Term | WAT (Wafer Acceptance Test, 晶圓允收測試)"}>
+<Callout type="info">
+
+**Term | WAT (Wafer Acceptance Test, 晶圓允收測試)**
 
 - **Definition**: Measuring the electrical parameters of the test keys in the scribe lines to confirm that the wafer's process results meet specifications.
 - **On the floor**: "Vt on this lot's WAT is high. Ask the integration engineer to take a look."
 - **Related terms**: test key, scribe line, Vt, sheet resistance
 - **Common confusion**: WAT tests the test keys, not the product circuits themselves. It shows that the process was normal, but it does not guarantee that every die is good.
 
-</BookNote>
+</Callout>
 
 
 ## CP: testing die by die
@@ -54,14 +58,16 @@ After a die is tested, it is assigned to a category based on the result, called 
 
 
 
-<BookNote kind="term" title={"Term | Bin (分類)"}>
+<Callout type="info">
+
+**Term | Bin (分類)**
 
 - **Definition**: The category a die is assigned to after testing. Usually one bin means pass, and the other bins represent different failure reasons.
 - **On the floor**: "There are a lot of bin 5s on this wafer. Check which test item failed."
 - **Related terms**: wafer map, test program, yield
 - **Common confusion**: The numbers and meanings of bins are defined by each product's test program, so the same bin number can mean different failures on different products.
 
-</BookNote>
+</Callout>
 
 Memory also goes through **repair** at CP: bad memory cells are found, fuses switch them to spare circuits, and the die is tested again. See [Chapter 14](/en/course/3-integration/14-memory/).
 
@@ -70,7 +76,9 @@ Memory also goes through **repair** at CP: bad memory cells are found, fuses swi
 
 Testers are very expensive, and every second of test time per die turns directly into cost. Test engineers have to balance "testing thoroughly enough" against "testing fast enough," and they often test several dies at once to improve efficiency.
 
-<BookNote kind="practice" title={"Know-how | Passing WAT does not mean every die is good"}>
+<Callout type="default">
+
+**Know-how | Passing WAT does not mean every die is good**
 
 - **Situation**: A wafer passes every WAT item, but its CP yield is poor.
 - **Practice**: Treat WAT as a health check of the process and CP as the real physical exam of the product, and look at both together.
@@ -78,14 +86,16 @@ Testers are very expensive, and every second of test time per die turns directly
 - **If you skip it**: Looking only at WAT, you would think the wafer is fine and miss the clues to a yield problem.
 - **Related chapters**: [Chapter 17: Yield and Failure Analysis](/en/course/4-yield-and-quality/17-yield-analysis/)
 
-</BookNote>
+</Callout>
 
 
 ## Handing the wafer map to packaging
 
 After CP, the wafer map travels with the wafer to the packaging house as electronic data. During packaging, the tools pick only the dies marked as good. These dies are called **KGD** (known good dies).
 
-<BookNote kind="practice" title={"Know-how | The wafer map must match the wafer exactly"}>
+<Callout type="default">
+
+**Know-how | The wafer map must match the wafer exactly**
 
 - **Situation**: The wafer arrives at the packaging house, and the tools must pick the good dies according to the wafer map.
 - **Practice**: Use the wafer ID to confirm that the data and the physical wafer are the same wafer, and use the marks on the wafer to confirm its orientation, so that every position on the map corresponds to the right die.
@@ -93,7 +103,7 @@ After CP, the wafer map travels with the wafer to the packaging house as electro
 - **If you skip it**: Bad dies get packaged and shipped, good dies get thrown away, and the problem is often found only at the customer.
 - **Related chapters**: [Chapter 24: How Systems Run the Fab](/en/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -119,5 +129,3 @@ After CP, the wafer map travels with the wafer to the packaging house as electro
 
 - Michael L. Bushnell and Vishwani D. Agrawal, *Essentials of Electronic Testing for Digital, Memory and Mixed-Signal VLSI Circuits*
 - Peter Van Zant, *Microchip Fabrication*, chapters on wafer test
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/5-backend/20-wafer-test/README.md" />

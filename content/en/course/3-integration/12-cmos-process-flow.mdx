@@ -5,13 +5,15 @@ description: "Chapter 12: A Complete CMOS Process Flow — Putting the Modules T
 
 # Chapter 12: A Complete CMOS Process Flow — Putting the Modules Together
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: getting to know each process module
 - **This chapter: connecting the modules into one complete CMOS flow**
 - Next stop: see how transistors went from planar to three-dimensional
 
-</BookNote>
+</Callout>
 
 
 ## From parts to a working machine
@@ -29,14 +31,16 @@ The whole flow is long, but most of it is the same loop:
 
 Each lithography step uses one mask and is called a **mask layer**. The whole flow can be divided by purpose into three big stages: FEOL, MOL and BEOL.
 
-<BookNote kind="term" title={"Term | FEOL, MOL and BEOL (前段、中段、後段製程)"}>
+<Callout type="info">
+
+**Term | FEOL, MOL and BEOL (前段、中段、後段製程)**
 
 - **Definition**: FEOL (front end of line) builds the transistors; MOL (middle of line) connects the transistors to the wiring above; BEOL (back end of line) builds the multilevel metal wiring.
 - **On the floor**: "This is a BEOL issue. It has nothing to do with FEOL."
 - **Related terms**: front end, back end, contact, metal layer
 - **Common confusion**: Where the three stages divide varies slightly from fab to fab, and MOL is sometimes counted as part of FEOL or BEOL. Also note that these "front end" and "back end" stages all happen inside the fab, which is different from the "back end" of packaging and test. See [Chapter 0](/en/course/0-before-you-start/00-overview/).
 
-</BookNote>
+</Callout>
 
 
 ## Stage 1: FEOL, building the transistors
@@ -51,14 +55,16 @@ Each lithography step uses one mask and is called a **mask layer**. The whole fl
 
 
 
-<BookNote kind="term" title={"Term | STI (Shallow Trench Isolation, 淺溝槽隔離)"}>
+<Callout type="info">
+
+**Term | STI (Shallow Trench Isolation, 淺溝槽隔離)**
 
 - **Definition**: A structure that separates devices by etching shallow trenches between transistors and filling them with insulating material.
 - **On the floor**: "STI depth is on the shallow side." "After STI CMP, check the remaining nitride thickness."
 - **Related terms**: active area, CMP, isolation
 - **Common confusion**: STI is usually one of the first structures built in the flow. It does not conduct, but its shape affects the behavior and leakage of the transistors.
 
-</BookNote>
+</Callout>
 
 ### How modern gates are made
 
@@ -87,7 +93,9 @@ When this is done, the wafer leaves the fab and moves on to test. See [Chapter 2
 
 A simple CMOS process needs about twenty masks. The most advanced processes, with multiple patterning, can need several dozen or more. Each extra layer means another round of "deposit, lithography, etch, clean, measure," adding cost and cycle time.
 
-<BookNote kind="practice" title={"Know-how | Compare efficiency in \"days per mask layer\""}>
+<Callout type="default">
+
+**Know-how | Compare efficiency in "days per mask layer"**
 
 - **Situation**: You want to compare which of two products with different mask counts is being produced more efficiently.
 - **Practice**: Divide the cycle time by the number of mask layers to get the average number of days per mask layer. The industry often uses this metric to compare fab efficiency. Typical values are roughly one to two days per layer, and lower is better.
@@ -95,9 +103,11 @@ A simple CMOS process needs about twenty masks. The most advanced processes, wit
 - **If you skip it**: Looking only at total days, you would wrongly conclude that the product with more layers is being made less efficiently.
 - **Related chapters**: [Chapter 1: How a Fab Works](/en/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | A wafer comes back to the same tools many times"}>
+<Callout type="default">
+
+**Know-how | A wafer comes back to the same tools many times**
 
 - **Situation**: Over the whole flow, a wafer returns to the lithography area dozens of times.
 - **Practice**: Dispatching has to take into account where each lot is in its flow, and keep the busiest tools, usually lithography, from sitting idle.
@@ -105,7 +115,7 @@ A simple CMOS process needs about twenty masks. The most advanced processes, wit
 - **If you skip it**: Wafers pile up in front of the bottleneck tools, and the cycle time of the whole fab grows.
 - **Related chapters**: [Chapter 24: How Systems Run the Fab](/en/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -121,5 +131,3 @@ A simple CMOS process needs about twenty masks. The most advanced processes, wit
 
 - James D. Plummer, Michael D. Deal and Peter B. Griffin, *Silicon VLSI Technology*, Chapter 2 (a complete CMOS flow)
 - Michael Quirk and Julian Serda, *Semiconductor Manufacturing Technology*, chapters on process integration
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/3-integration/12-cmos-process-flow/README.md" />

@@ -5,13 +5,15 @@ description: "Chapter 17: Yield and Failure Analysis — Finding Out Why Chips F
 
 # Chapter 17: Yield and Failure Analysis — Finding Out Why Chips Fail
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the wafer has finished processing and gone through electrical test
 - **This chapter: analyzing yield and finding out why chips fail**
 - Next stop: feeding the causes back to the process for continuous improvement
 
-</BookNote>
+</Callout>
 
 
 ## Yield is money
@@ -31,14 +33,16 @@ Yield is usually looked at in several stages:
 
 The overall yield is the product of these stages. For example, 98% × 90% × 99% leaves an overall yield of only about 87%.
 
-<BookNote kind="term" title={"Term | Yield (良率)"}>
+<Callout type="info">
+
+**Term | Yield (良率)**
 
 - **Definition**: The fraction of good products among all products made.
 - **On the floor**: "CP yield on this lot dropped to 80%."
 - **Related terms**: line yield, die yield, final test yield, yield learning curve
 - **Common confusion**: Whenever you hear "yield," first ask which one. A line yield of 98% and a die yield of 98% mean completely different things.
 
-</BookNote>
+</Callout>
 
 
 ## Defects and die size
@@ -70,16 +74,20 @@ After wafer test, the pass or fail result of every die is drawn as a **wafer map
 
 *Figure: Common wafer map patterns. Blue dies are good and orange dies are bad. ① Concentrated at the center ② A ring at the edge ③ An arc-shaped scratch ④ The same position in every exposure field (white lines mark the field boundaries) ⑤ A cluster ⑥ Randomly scattered.*
 
-<BookNote kind="term" title={"Term | Wafer map (晶圓圖)"}>
+<Callout type="info">
+
+**Term | Wafer map (晶圓圖)**
 
 - **Definition**: A map that shows the test result of every die on a wafer at its position.
 - **On the floor**: "There's a scratch on this wafer's map."
 - **Related terms**: bin, wafer test, defect map
 - **Common confusion**: A wafer map shows electrical test results, while a defect map shows defect inspection results. Overlaying the two shows which defects actually caused chips to fail.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | If every exposure field fails in the same spot, check the mask first"}>
+<Callout type="default">
+
+**Know-how | If every exposure field fails in the same spot, check the mask first**
 
 - **Situation**: On the wafer map, the failing dies appear at the same position in every exposure field.
 - **Practice**: Check the mask used for that layer first, along with the related exposure conditions.
@@ -87,7 +95,7 @@ After wafer test, the pass or fail result of every die is drawn as a **wafer map
 - **If you skip it**: If you treat it as an ordinary random defect, you spend a lot of time looking in the wrong direction, and the bad mask keeps affecting the wafers that follow.
 - **Related chapters**: [Chapter 5: Lithography](/en/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## Commonality analysis
@@ -96,7 +104,9 @@ When several lots have unusually poor yield, the most effective first step is to
 
 This is called **commonality analysis**, and it relies on the complete history of every wafer recorded by the factory systems. See [Chapter 24](/en/course/6-beyond-the-fab/24-fab-systems/).
 
-<BookNote kind="practice" title={"Know-how | Find what they have in common before looking for the cause"}>
+<Callout type="default">
+
+**Know-how | Find what they have in common before looking for the cause**
 
 - **Situation**: Several lots have abnormal yield, but nobody knows why.
 - **Practice**: Compare the low-yield wafers with normal-yield wafers step by step, looking at the tools, chambers, times and materials they went through, and find what only the bad wafers share.
@@ -104,7 +114,7 @@ This is called **commonality analysis**, and it relies on the complete history o
 - **If you skip it**: The investigation wanders without direction, and the problem keeps affecting more wafers.
 - **Related chapters**: [Chapter 7: Etching](/en/course/2-process-modules/07-etching/)
 
-</BookNote>
+</Callout>
 
 
 ## Failure analysis: finding the culprit
@@ -130,5 +140,3 @@ Statistical analysis can only tell you "where it might be." In the end, **failur
 
 - Gary S. May and Costas J. Spanos, *Fundamentals of Semiconductor Manufacturing and Process Control*, chapters on yield
 - EDFAS / ASM International, *Microelectronics Failure Analysis Desk Reference*
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/4-yield-and-quality/17-yield-analysis/README.md" />

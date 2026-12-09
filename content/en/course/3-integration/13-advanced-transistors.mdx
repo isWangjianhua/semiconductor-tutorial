@@ -5,13 +5,15 @@ description: "Chapter 13: Advanced Transistor Structures — From Planar to 3D"
 
 # Chapter 13: Advanced Transistor Structures — From Planar to 3D
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: walking through a planar-transistor CMOS flow
 - **This chapter: how the transistor structure went from planar to three-dimensional**
 - Next stop: memory processes
 
-</BookNote>
+</Callout>
 
 
 ## The limits of the planar transistor
@@ -37,14 +39,16 @@ The fins are packed so closely that they usually need the multiple patterning tr
 
 
 
-<BookNote kind="term" title={"Term | FinFET (鰭式場效電晶體)"}>
+<Callout type="info">
+
+**Term | FinFET (鰭式場效電晶體)**
 
 - **Definition**: A transistor structure in which the channel is a vertical fin and the gate wraps it on three sides.
 - **On the floor**: "This device uses three fins."
 - **Related terms**: fin, multiple patterning, GAA
 - **Common confusion**: The name FinFET comes from its shape, which looks like a fish fin. It has nothing to do with the material.
 
-</BookNote>
+</Callout>
 
 
 ## GAA: the gate wraps all the way around
@@ -59,14 +63,16 @@ The most critical step is removing the silicon germanium. An etch with extremely
 
 The width of the nanosheets can be adjusted, so designers are no longer limited to choosing a number of fins as with FinFETs.
 
-<BookNote kind="term" title={"Term | GAA and nanosheet (環繞式閘極與奈米片)"}>
+<Callout type="info">
+
+**Term | GAA and nanosheet (環繞式閘極與奈米片)**
 
 - **Definition**: GAA is a transistor structure in which the gate completely surrounds the channel. A nanosheet is today's mainstream way to build GAA, with a channel made of a few horizontally stacked thin sheets.
 - **On the floor**: "This generation moves to GAA with three stacked sheets."
 - **Related terms**: silicon germanium, channel release, inner spacer
 - **Common confusion**: GAA is the concept, and the nanosheet is one way to realize it. There are other forms, such as nanowires, and the names are often used interchangeably.
 
-</BookNote>
+</Callout>
 
 
 ## Backside power delivery: moving the power lines to the back
@@ -86,7 +92,9 @@ Traditionally, signal lines and power lines all crowd into the metal layers on t
 
 Looking further ahead, the industry is researching structures that stack NMOS and PMOS on top of each other, as well as new materials for the channel.
 
-<BookNote kind="practice" title={"Know-how | Build a fake one first, then swap in the real one"}>
+<Callout type="default">
+
+**Know-how | Build a fake one first, then swap in the real one**
 
 - **Situation**: Newcomers often wonder why so many materials are deposited only to be removed later.
 - **Practice**: Advanced processes make heavy use of **sacrificial layers**: building a dummy gate and replacing it with a metal gate, growing SiGe and then removing it, and creating helper patterns in multiple patterning that are removed afterward.
@@ -94,9 +102,11 @@ Looking further ahead, the industry is researching structures that stack NMOS an
 - **If you skip it**: Many advanced structures could not be built at all. Once you understand this way of thinking, complex process flows become much easier to follow.
 - **Related chapters**: [Chapter 5: Lithography](/en/course/2-process-modules/05-lithography/), [Chapter 14: Memory Processes](/en/course/3-integration/14-memory/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | The more 3D the structure, the harder it is to measure"}>
+<Callout type="default">
+
+**Know-how | The more 3D the structure, the harder it is to measure**
 
 - **Situation**: In a GAA transistor, the channels are hidden inside the gate and cannot be seen from above at all.
 - **Practice**: Use optical models to infer the dimensions of the 3D structure, and regularly cut wafers open and look at the cross-sections with an electron microscope.
@@ -104,7 +114,7 @@ Looking further ahead, the industry is researching structures that stack NMOS an
 - **If you skip it**: Structural problems cannot be caught during processing and only show up at electrical test.
 - **Related chapters**: [Chapter 16: Metrology and Inspection](/en/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -120,5 +130,3 @@ Looking further ahead, the industry is researching structures that stack NMOS an
 
 - IEEE IRDS (International Roadmap for Devices and Systems), More Moore chapter
 - Papers from IEEE IEDM (International Electron Devices Meeting)
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/3-integration/13-advanced-transistors/README.md" />

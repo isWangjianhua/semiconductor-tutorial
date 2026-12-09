@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "observedScreenshot": "用户截图仍包含旧版权页脚和旧阅读原文链接",
+  "server": "当前 5188 HTTP 响应不含上述两项",
+  "change": "本地静态预览所有响应设置 Cache-Control: no-store，并重启预览服务",
+  "browserCheck": {
+    "url": "http://127.0.0.1:5188/semiconductor-tutorial/zh-CN/appendix/further-reading/?v=20261209-native-text",
+    "viewport": [
+      1061,
+      750
+    ],
+    "before": {
+      "footer": false,
+      "sourceLink": false,
+      "sidebarTop": 64
+    },
+    "after": {
+      "footer": false,
+      "sourceLink": false,
+      "sidebarTop": 64
+    }
+  },
+  "currentInAppTab": "控制连接超时，未直接读取或验证旧标签页；已通过 Codex 面板工具排队打开带版本查询的新入口",
+  "regression": "重载同一附录页面后无版权页脚，继续滚动时侧栏位置不变"
+}

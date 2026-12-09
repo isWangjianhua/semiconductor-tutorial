@@ -5,13 +5,15 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 
 # 第 12 章　CMOS プロセスフローを一通り：モジュールをつなげる
 
-<BookNote kind="journey" title={"ウェーハの現在地"}>
+<Callout type="default">
+
+**ウェーハの現在地**
 
 - 前の工程：各プロセスモジュールを知った
 - **この章：モジュールをつなげて、一つの完全な CMOS フローにする**
 - 次の工程：トランジスタが平面から立体へ進化した様子を見る
 
-</BookNote>
+</Callout>
 
 
 ## 部品を組み立てて機械にする
@@ -29,14 +31,16 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 
 リソグラフィを 1 回行うごとにマスクを 1 枚使い、これを **マスク層** と呼びます。フロー全体は目的によって、FEOL、MOL、BEOL の三つの段階に分けられます。
 
-<BookNote kind="term" title={"用語｜FEOL、MOL、BEOL（前段、中段、後段製程）"}>
+<Callout type="info">
+
+**用語｜FEOL、MOL、BEOL（前段、中段、後段製程）**
 
 - **定義**：FEOL（Front End of Line）はトランジスタを作る。MOL（Middle of Line）はトランジスタを上の配線へつなぐ。BEOL（Back End of Line）は多層の金属配線を作る。
 - **現場での使い方**：「これは BEOL の問題で、FEOL は関係ない」。
 - **関連用語**：前工程、後工程、コンタクト、金属層
 - **よくある混同**：三つの段階の境目は工場によって少し違い、MOL は FEOL や BEOL に含められることもある。また、ここでの「前・後」はすべてファブの中の話で、パッケージングやテストの「後工程」とは別物である。[第 0 章](/ja/course/0-before-you-start/00-overview/)を参照。
 
-</BookNote>
+</Callout>
 
 
 ## 第 1 段階：FEOL、トランジスタを作る
@@ -51,14 +55,16 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 
 
 
-<BookNote kind="term" title={"用語｜STI（Shallow Trench Isolation、シャロートレンチ分離、淺溝槽隔離）"}>
+<Callout type="info">
+
+**用語｜STI（Shallow Trench Isolation、シャロートレンチ分離、淺溝槽隔離）**
 
 - **定義**：トランジスタの間に浅い溝を掘って絶縁材料を埋め、素子同士を分離する構造。
 - **現場での使い方**：「STI の深さが浅め」「STI CMP のあとで窒化膜の残膜を確認して」。
 - **関連用語**：アクティブ領域、CMP、素子分離
 - **よくある混同**：STI はふつうフローの中で最初に作る構造の一つである。電気は流さないが、その形はトランジスタの特性やリークに影響する。
 
-</BookNote>
+</Callout>
 
 ### 現代のゲートの作り方
 
@@ -87,7 +93,9 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 
 簡単な CMOS プロセスに必要なマスクは 20 枚程度です。最先端のプロセスでは、マルチパターニングを含めて数十枚以上になります。1 枚増えるごとに「成膜、リソグラフィ、エッチング、洗浄、計測」がもう一巡し、コストとサイクルタイムが増えます。
 
-<BookNote kind="practice" title={"ノウハウ｜「マスク 1 枚あたり何日」で効率を比べる"}>
+<Callout type="default">
+
+**ノウハウ｜「マスク 1 枚あたり何日」で効率を比べる**
 
 - **状況**：マスク枚数の違う二つの製品のうち、どちらが効率よく生産されているかを比べたい。
 - **やり方**：サイクルタイムをマスク枚数で割り、「マスク 1 枚あたりの平均日数」を出す。業界ではこの指標で工場の効率をよく比べる。一般的な水準はおよそ 1 枚あたり 1～2 日で、小さいほど効率が良い。
@@ -95,9 +103,11 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 - **やらないとどうなる**：総日数だけを見ると、マスクの多い製品の生産効率が悪いと誤解してしまう。
 - **関連する章**：[第 1 章 ファブの仕組み](/ja/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜ウェーハは同じ装置に何度も戻ってくる"}>
+<Callout type="default">
+
+**ノウハウ｜ウェーハは同じ装置に何度も戻ってくる**
 
 - **状況**：フロー全体で、1 枚のウェーハはリソグラフィのエリアに何十回も戻ってくる。
 - **やり方**：ディスパッチでは、各ロットがフローのどこにいるかを考慮し、最も忙しい装置（ふつうはリソグラフィ）をできるだけ遊ばせないようにする。
@@ -105,7 +115,7 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 - **やらないとどうなる**：ボトルネック装置の前にウェーハが大量に滞留し、工場全体のサイクルタイムが長くなる。
 - **関連する章**：[第 24 章 システムによるファブ運営](/ja/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## この章のポイント
@@ -121,5 +131,3 @@ description: "第 12 章　CMOS プロセスフローを一通り：モジュー
 
 - James D. Plummer、Michael D. Deal、Peter B. Griffin『Silicon VLSI Technology』第 2 章（CMOS フロー全体の紹介）
 - Michael Quirk、Julian Serda『Semiconductor Manufacturing Technology』プロセスインテグレーションに関する章
-
-<ChapterAttribution lang="ja" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ja/3-integration/12-cmos-process-flow/README.md" />

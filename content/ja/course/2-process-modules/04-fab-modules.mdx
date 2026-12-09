@@ -5,13 +5,15 @@ description: "第 4 章　ファブの 7 つのモジュール：どの部門が
 
 # 第 4 章　ファブの 7 つのモジュール：どの部門がどの工程を受け持つか
 
-<BookNote kind="journey" title={"ウェーハの現在地"}>
+<Callout type="default">
+
+**ウェーハの現在地**
 
 - 前の工程：砂からウェーハへ。まっさらなウェーハがファブに入る準備ができた
 - **この章：工程を分担する 7 つのモジュールを知る**
 - 次の工程：リソグラフィ。ウェーハが最初のモジュールに入る
 
-</BookNote>
+</Callout>
 
 
 ## なぜ先にモジュールを知るのか
@@ -22,14 +24,16 @@ description: "第 4 章　ファブの 7 つのモジュール：どの部門が
 
 ウェーハも同じです。ファブの中で数百の工程を通り、どの工程もいずれかのモジュールに属しています。モジュールの分担がわかれば、ウェーハの生産の流れが読めるようになり、問題が起きたときに誰に聞けばよいかもわかります。
 
-<BookNote kind="term" title={"用語｜モジュール（製程模組）"}>
+<Callout type="info">
+
+**用語｜モジュール（製程模組）**
 
 - **定義**：ファブの中で、ある種類のプロセスを受け持つ部門。装置、プロセスエンジニア、装置エンジニアを含む。
 - **現場での使い方**：略称で呼ぶことが多い。「この工程は DF の担当だ」「この問題は ET に聞いて」。
 - **関連用語**：ルート、工程（ステップ）、レシピ、装置群
 - **よくある混同**：モジュールは「部門」であって「技術」ではない。同じ技術が別のモジュールに属することもある。たとえば酸化膜は DF で成長させることも、TF で成膜することもある。
 
-</BookNote>
+</Callout>
 
 
 ## 7 つのモジュールの一覧
@@ -68,14 +72,16 @@ description: "第 4 章　ファブの 7 つのモジュール：どの部門が
 
 **WET（ウェット）**：薬液で洗浄やエッチングを行います。たとえば炉に入る前の RCA 洗浄、HF による酸化膜の除去、熱リン酸による窒化シリコンの除去です。
 
-<BookNote kind="term" title={"用語｜炉（Furnace、現場では Diffusion、DF とも呼ぶ）"}>
+<Callout type="info">
+
+**用語｜炉（Furnace、現場では Diffusion、DF とも呼ぶ）**
 
 - **定義**：100 枚を超えるウェーハを一度に処理する縦型の高温バッチ式装置。酸化、減圧 CVD、アニールを受け持つ。
 - **現場での使い方**：「このロットは DF のバッチがそろうのを待っている」「この炉は処理が終わったら降温待ちだ」。
 - **関連用語**：減圧 CVD、アニール、ダミーウェーハ、バッチ組み
 - **よくある混同**：「拡散（Diffusion）」は歴史的な名前である。昔は高温で不純物をシリコンに拡散させていた。今はドーピングの大部分を IMP が受け持ち、炉で拡散によるドーピングをすることはほとんどない。
 
-</BookNote>
+</Callout>
 
 
 ## 同じ技術が別のモジュールに属することもある
@@ -119,7 +125,9 @@ flowchart LR
 
 ファブ全体の流れは、ほとんどがこのループを何十回も繰り返したものです。[第 12 章](/ja/course/3-integration/12-cmos-process-flow/)では CMOS のフローを最後まで通して見ます。
 
-<BookNote kind="practice" title={"ノウハウ｜問題を見つけたモジュールが、原因を作ったモジュールとは限らない"}>
+<Callout type="default">
+
+**ノウハウ｜問題を見つけたモジュールが、原因を作ったモジュールとは限らない**
 
 - **状況**：PH の ADI で線幅のずれが見つかった。または CMP のあとで膜厚のばらつきが見つかった。
 - **やり方**：問題を見つけた工程だけでなく、その数工程前の履歴までさかのぼって調べる。たとえば前の膜の厚さ、炉の中の位置、洗浄後にどれだけ待ったか。
@@ -127,9 +135,11 @@ flowchart LR
 - **やらないとどうなる**：問題を見つけた工程だけを調整すると、上流の問題を覆い隠すだけになる。本当の原因は残っており、次のロットでも同じ問題が起きる。
 - **関連する章**：[第 17 章 歩留まりと故障解析](/ja/course/4-yield-and-quality/17-yield-analysis/)、[第 19 章 異常処置と変更管理](/ja/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜モジュール間の受け渡しが、いちばん事故が起きやすい"}>
+<Callout type="default">
+
+**ノウハウ｜モジュール間の受け渡しが、いちばん事故が起きやすい**
 
 - **状況**：WET で洗浄を終えたウェーハが、DF で炉 1 回分がそろうのを待ってから炉に入る。
 - **やり方**：2 つのモジュールで一緒に Q-Time を決め、ディスパッチを調整して、洗浄のタイミングを炉のバッチ組みに合わせる。
@@ -137,7 +147,7 @@ flowchart LR
 - **やらないとどうなる**：Q-Time を超え、表面に酸化膜がまた成長したり汚染が付いたりして、ウェーハは洗浄をやり直すしかなくなる。電気特性に影響が出ることもある。
 - **関連する章**：[第 10 章 洗浄と汚染管理](/ja/course/2-process-modules/10-cleaning/)、[第 24 章 システムによるファブ運営](/ja/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## この章のポイント
@@ -154,5 +164,3 @@ flowchart LR
 - Hong Xiao『Introduction to Semiconductor Manufacturing Technology』、プロセスモジュールごとの章
 - Michael Quirk、Julian Serda『Semiconductor Manufacturing Technology』
 - Peter Van Zant『Microchip Fabrication』
-
-<ChapterAttribution lang="ja" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ja/2-process-modules/04-fab-modules/README.md" />

@@ -5,13 +5,15 @@ description: "제13장 첨단 트랜지스터 구조: 평면에서 입체로"
 
 # 제13장 첨단 트랜지스터 구조: 평면에서 입체로
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 평면 트랜지스터의 CMOS 흐름을 따라가 보았다
 - **이 장: 트랜지스터 구조가 평면에서 입체로 바뀐 과정**
 - 다음 단계: 메모리 공정
 
-</BookNote>
+</Callout>
 
 
 ## 평면 트랜지스터의 한계
@@ -37,14 +39,16 @@ description: "제13장 첨단 트랜지스터 구조: 평면에서 입체로"
 
 
 
-<BookNote kind="term" title={"용어｜FinFET（鰭式場效電晶體）"}>
+<Callout type="info">
+
+**용어｜FinFET（鰭式場效電晶體）**
 
 - **정의**: 채널이 수직으로 선 핀 모양이고, 게이트가 그것을 세 면에서 감싸는 트랜지스터 구조.
 - **현장에서는**: "이 소자는 핀 3개를 쓴다."
 - **관련 용어**: 핀, 멀티 패터닝, GAA
 - **흔한 혼동**: FinFET이라는 이름은 물고기 지느러미처럼 생긴 모양에서 왔다. 재료와는 관계가 없다.
 
-</BookNote>
+</Callout>
 
 
 ## GAA: 게이트가 빙 둘러 감싸다
@@ -59,14 +63,16 @@ FinFET도 한계에 이르자, 다음 단계는 게이트가 채널을 **네 면
 
 나노시트는 폭을 조정할 수 있으므로, 설계자는 더 이상 FinFET처럼 핀 개수를 고르는 데 묶이지 않습니다.
 
-<BookNote kind="term" title={"용어｜GAA와 나노시트（環繞式閘極與奈米片）"}>
+<Callout type="info">
+
+**용어｜GAA와 나노시트（環繞式閘極與奈米片）**
 
 - **정의**: GAA는 게이트가 채널을 완전히 둘러싸는 트랜지스터 구조다. 나노시트는 오늘날 GAA를 만드는 주류 방식으로, 수평으로 쌓은 얇은 판 몇 장으로 채널을 만든다.
 - **현장에서는**: "이번 세대부터 GAA로 가고, 시트는 3장 쌓는다."
 - **관련 용어**: 실리콘저마늄, 채널 분리, 내부 스페이서
 - **흔한 혼동**: GAA는 개념이고, 나노시트는 그것을 실현하는 한 방법이다. 나노와이어 같은 다른 형태도 있으며, 이름이 섞여 쓰이는 경우가 많다.
 
-</BookNote>
+</Callout>
 
 
 ## 후면 전력 공급: 전원선을 뒤로 옮기기
@@ -86,7 +92,9 @@ FinFET도 한계에 이르자, 다음 단계는 게이트가 채널을 **네 면
 
 더 앞을 내다보면, 업계는 NMOS와 PMOS를 위아래로 쌓는 구조와 채널용 새 재료도 연구하고 있습니다.
 
-<BookNote kind="practice" title={"노하우｜먼저 가짜를 만들고, 나중에 진짜로 바꾼다"}>
+<Callout type="default">
+
+**노하우｜먼저 가짜를 만들고, 나중에 진짜로 바꾼다**
 
 - **상황**: 신입은 왜 그렇게 많은 재료를 증착했다가 나중에 없애는지 의아해하는 경우가 많다.
 - **방법**: 첨단 공정은 **희생층**을 많이 쓴다. 더미 게이트를 만든 뒤 금속 게이트로 바꾸고, SiGe를 길렀다가 없애고, 멀티 패터닝에서 보조 패턴을 만들었다가 나중에 없앤다.
@@ -94,9 +102,11 @@ FinFET도 한계에 이르자, 다음 단계는 게이트가 채널을 **네 면
 - **안 하면 어떻게 되나**: 많은 첨단 구조를 아예 만들 수 없다. 이 사고방식을 이해하면 복잡한 공정 흐름도 훨씬 쉽게 따라갈 수 있다.
 - **관련 장**: [제5장 리소그래피](/ko/course/2-process-modules/05-lithography/), [제14장 메모리 공정](/ko/course/3-integration/14-memory/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜구조가 입체적일수록 측정하기 어렵다"}>
+<Callout type="default">
+
+**노하우｜구조가 입체적일수록 측정하기 어렵다**
 
 - **상황**: GAA 트랜지스터에서는 채널이 게이트 안에 숨어 있어 위에서는 전혀 보이지 않는다.
 - **방법**: 광학 모델로 입체 구조의 치수를 추정하고, 정기적으로 웨이퍼를 잘라 전자 현미경으로 단면을 본다.
@@ -104,7 +114,7 @@ FinFET도 한계에 이르자, 다음 단계는 게이트가 채널을 **네 면
 - **안 하면 어떻게 되나**: 구조 문제를 공정 중에 잡아내지 못하고, 전기적 테스트에서야 드러난다.
 - **관련 장**: [제16장 계측과 검사](/ko/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -120,5 +130,3 @@ FinFET도 한계에 이르자, 다음 단계는 게이트가 채널을 **네 면
 
 - IEEE IRDS(International Roadmap for Devices and Systems) More Moore 장
 - IEEE IEDM(International Electron Devices Meeting) 논문
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/3-integration/13-advanced-transistors/README.md" />

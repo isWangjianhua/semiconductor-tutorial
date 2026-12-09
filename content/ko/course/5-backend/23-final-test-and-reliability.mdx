@@ -5,13 +5,15 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 
 # 제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 확인하기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 패키징이 끝났다
 - **이 장: 최종 테스트와 신뢰성. 칩이 지금 동작하고, 앞으로 몇 년 동안 동작할 것임을 확인한다**
 - 다음 단계: 출하되어 제품에 들어간다
 
-</BookNote>
+</Callout>
 
 
 ## 패키징 후에 왜 다시 테스트하나
@@ -28,14 +30,16 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 
 제품에 따라서는 **시스템 레벨 테스트**(SLT)도 합니다. 실제 제품과 비슷한 환경에 칩을 넣고 진짜 소프트웨어를 돌려 테스트하는 것입니다.
 
-<BookNote kind="term" title={"용어｜FT（Final Test, 最終測試）"}>
+<Callout type="info">
+
+**용어｜FT（Final Test, 最終測試）**
 
 - **정의**: 칩의 패키징이 끝난 뒤 출하 전까지 하는 기능과 전기적 특성 테스트.
 - **현장에서는**: "이 로트 FT 고온 테스트에서 꽤 떨어졌어."
 - **관련 용어**: CP, 핸들러, 빈닝, SLT
 - **흔한 혼동**: CP는 웨이퍼 위에서 다이를 테스트하고, FT는 패키징된 칩을 테스트한다. 테스트 항목도 목적도 완전히 같지는 않다.
 
-</BookNote>
+</Callout>
 
 
 ## 번인: 약한 칩을 미리 걸러 내기
@@ -50,14 +54,16 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 
 
 
-<BookNote kind="term" title={"용어｜욕조 곡선（浴缸曲線）"}>
+<Callout type="info">
+
+**용어｜욕조 곡선（浴缸曲線）**
 
 - **정의**: 제품의 고장률이 시간에 따라 어떻게 바뀌는지 나타내는 곡선. 양 끝이 높고 가운데가 낮은 욕조 같은 모양이다.
 - **현장에서는**: "번인은 욕조 곡선의 왼쪽을 미리 태워 없애려고 하는 거야."
 - **관련 용어**: 번인, 초기 고장, 마모, 신뢰성
 - **흔한 혼동**: 번인이 걸러 낼 수 있는 것은 초기 고장뿐이며, 칩을 더 오래 쓰게 만들지는 못한다. 설계나 공정에서 비롯된 마모 문제도 해결하지 못한다.
 
-</BookNote>
+</Callout>
 
 
 ## 신뢰성: 얼마나 오래 쓸 수 있나
@@ -89,7 +95,9 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 
 이 메커니즘들은 앞 장들과 깊이 관련되어 있습니다. 배선 품질은 [제11장](/ko/course/2-process-modules/11-metallization/), 게이트 절연막은 [제13장](/ko/course/3-integration/13-advanced-transistors/)을 참고하세요.
 
-<BookNote kind="practice" title={"노하우｜신뢰성은 통계의 문제다"}>
+<Callout type="default">
+
+**노하우｜신뢰성은 통계의 문제다**
 
 - **상황**: 고객이 "이 칩 고장 나나요?"라고 묻는다.
 - **방법**: 신뢰성을 고장률로 나타낸다. 흔히 쓰는 단위는 **FIT**로, 10억 소자·시간당 고장이 몇 번 일어나는지를 나타낸다.
@@ -97,9 +105,11 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 - **안 하면 어떻게 되나**: 고객과 같은 언어로 품질을 논의할 수 없고, 제품이 시장에 나간 뒤 고장이 얼마나 일어날지도 가늠할 수 없다.
 - **관련 장**: [제18장 공정 제어](/ko/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜차량용 칩의 요구는 더 엄격하다"}>
+<Callout type="default">
+
+**노하우｜차량용 칩의 요구는 더 엄격하다**
 
 - **상황**: 같은 공정으로 소비자용 칩과 차량용 칩을 모두 만든다.
 - **방법**: 차량용 칩에는 더 엄격한 인증 기준과 더 많은 스크리닝 시험을 적용하고, 더 넓은 동작 온도 범위와 더 긴 수명도 요구한다. 목표는 '무결점'이다.
@@ -107,7 +117,7 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 - **안 하면 어떻게 되나**: 칩이 차 안에서 고장 나면 그 대가는 소비자 제품보다 훨씬 크며, 대규모 리콜로 이어질 수도 있다.
 - **관련 장**: [제15장 '몇 나노'란 무엇인가](/ko/course/3-integration/15-process-nodes/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -124,5 +134,3 @@ description: "제23장 최종 테스트와 신뢰성: 오래 쓸 수 있는지 �
 - J. W. McPherson, 『Reliability Physics and Engineering: Time-To-Failure Modeling』
 - JEDEC, JESD47, 『Stress-Test-Driven Qualification of Integrated Circuits』
 - Automotive Electronics Council, AEC-Q100
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/5-backend/23-final-test-and-reliability/README.md" />

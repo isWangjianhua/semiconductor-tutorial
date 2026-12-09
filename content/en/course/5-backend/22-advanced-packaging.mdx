@@ -5,13 +5,15 @@ description: "Chapter 22: Advanced Packaging — Integrating Multiple Chips into
 
 # Chapter 22: Advanced Packaging — Integrating Multiple Chips into One
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: wafer test, the good dies have been identified
 - **This chapter: advanced packaging, integrating several chips into one system**
 - Next stop: final test
 
-</BookNote>
+</Callout>
 
 
 ## Why advanced packaging is needed
@@ -34,14 +36,16 @@ The classic example places a processor and several stacks of HBM memory side by 
 
 
 
-<BookNote kind="term" title={"Term | Interposer (中介層)"}>
+<Callout type="info">
+
+**Term | Interposer (中介層)**
 
 - **Definition**: An adapter layer placed between the chips and the package substrate, with fine, dense wiring that lets several chips connect at high speed.
 - **On the floor**: "The interposer for this product is bigger than one exposure field, so it has to be stitched."
 - **Related terms**: 2.5D, TSV, micro bump, HBM
 - **Common confusion**: An interposer is not always silicon. Some use organic materials, and some only embed small silicon bridges between the chips. Each option trades off cost and performance.
 
-</BookNote>
+</Callout>
 
 
 ## Fan-out packaging
@@ -61,14 +65,16 @@ The classic example places a processor and several stacks of HBM memory side by 
 
 The smaller the contact pitch, the more connections fit in the same area, and the more data can move between the chips.
 
-<BookNote kind="term" title={"Term | Hybrid bonding (混合鍵合)"}>
+<Callout type="info">
+
+**Term | Hybrid bonding (混合鍵合)**
 
 - **Definition**: A technique that bonds the copper contacts on two chip surfaces directly, without bumps, while the surrounding insulating layers also bond to each other.
 - **On the floor**: "Since we moved to hybrid bonding, the connection density has gone way up."
 - **Related terms**: 3D stacking, micro bump, CMP, wafer bonding
 - **Common confusion**: The "hybrid" in hybrid bonding means that two kinds of material, metal and insulator, bond at the same time. It does not mean mixing two packaging methods.
 
-</BookNote>
+</Callout>
 
 
 ## Chiplets
@@ -77,7 +83,9 @@ Splitting a large chip into several smaller chips with independent functions and
 
 As advanced packaging makes heavy use of lithography, electroplating, CMP and other processes that used to belong in the fab, the boundary between front-end manufacturing and back-end packaging is becoming more and more blurred.
 
-<BookNote kind="practice" title={"Know-how | One bad chip can sink the whole package"}>
+<Callout type="default">
+
+**Know-how | One bad chip can sink the whole package**
 
 - **Situation**: An advanced package contains eight chips.
 - **Practice**: Every chip is fully tested before packaging to make sure it is a known good die (KGD), and the packaging process includes as many inspection points as possible.
@@ -85,9 +93,11 @@ As advanced packaging makes heavy use of lithography, electroplating, CMP and ot
 - **If you skip it**: If even one chip is bad, the whole expensive package, along with all the other good chips in it, is scrapped.
 - **Related chapters**: [Chapter 20: Wafer Test](/en/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Hybrid bonding needs front-end levels of cleanliness and flatness"}>
+<Callout type="default">
+
+**Know-how | Hybrid bonding needs front-end levels of cleanliness and flatness**
 
 - **Situation**: Two chips are to be bonded directly with hybrid bonding.
 - **Practice**: The bonding surfaces go through extremely precise CMP, and the cleaning and environment before bonding must meet fab standards.
@@ -95,7 +105,7 @@ As advanced packaging makes heavy use of lithography, electroplating, CMP and ot
 - **If you skip it**: One particle can cause a large number of surrounding contacts to fail at the same time.
 - **Related chapters**: [Chapter 9: CMP](/en/course/2-process-modules/09-cmp/), [Chapter 10: Cleaning and Contamination Control](/en/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## Challenges of advanced packaging
@@ -121,5 +131,3 @@ As advanced packaging makes heavy use of lithography, electroplating, CMP and ot
 
 - John H. Lau, *Semiconductor Advanced Packaging*
 - Papers from IEEE ECTC (Electronic Components and Technology Conference)
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/5-backend/22-advanced-packaging/README.md" />

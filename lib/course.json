@@ -417,7 +417,7 @@
       "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
       "source": "zh-CN/2-process-modules/09-cmp/README.md",
       "href": "/zh-CN/course/2-process-modules/09-cmp/",
-      "output": "zh-CN/course/2-process-modules/09-cmp/index.mdx"
+      "output": "zh-CN/course/2-process-modules/09-cmp.mdx"
     },
     {
       "number": 10,

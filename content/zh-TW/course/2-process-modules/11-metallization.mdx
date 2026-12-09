@@ -5,13 +5,15 @@ description: "第 11 章　金屬化：把電晶體連起來"
 
 # 第 11 章　金屬化：把電晶體連起來
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：電晶體已經做好，完整順序見第 12 章
 - **本章：金屬化，做出連接電晶體的金屬導線**
 - 下一站：一層一層往上疊，最後鋪上保護層
 
-</BookNote>
+</Callout>
 
 
 ## 把數十億個電晶體連起來
@@ -33,14 +35,16 @@ description: "第 11 章　金屬化：把電晶體連起來"
 
 金屬層與金屬層之間的連接孔，則叫做**導通孔**（Via）。
 
-<BookNote kind="term" title={"名詞｜接觸窗與導通孔（Contact / Via）"}>
+<Callout type="info">
+
+**名詞｜接觸窗與導通孔（Contact / Via）**
 
 - **定義**：接觸窗連接電晶體和第一層金屬；導通孔連接上下兩層金屬。
 - **現場用法**：「這顆 Via 開不通」，意思是導通孔沒有接好，形成斷路。
 - **相關名詞**：鎢栓塞、阻障層、Via Chain
 - **常見混淆**：兩者都是「填滿金屬的孔」，差別在連接的位置：接觸窗在電晶體上方，導通孔在金屬層之間。
 
-</BookNote>
+</Callout>
 
 
 ## 從鋁到銅
@@ -68,16 +72,20 @@ description: "第 11 章　金屬化：把電晶體連起來"
 
 
 
-<BookNote kind="term" title={"名詞｜大馬士革製程（Damascene）"}>
+<Callout type="info">
+
+**名詞｜大馬士革製程（Damascene）**
 
 - **定義**：先在絕緣層挖出溝槽，填入金屬，再用 CMP 磨掉多餘部分的導線製作方法。
 - **現場用法**：「這幾層是銅的雙大馬士革。」
 - **相關名詞**：電鍍、阻障層、晶種層、銅 CMP
 - **常見混淆**：鋁導線是「先鋪金屬再蝕刻」，銅導線是「先挖溝再填金屬」，兩者順序剛好相反。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜電鍍銅要從底部往上填"}>
+<Callout type="default">
+
+**Know-how｜電鍍銅要從底部往上填**
 
 - **情境**：要把又窄又深的溝槽完全填滿銅。
 - **做法**：電鍍液中會加入特殊的添加劑，讓孔洞底部的銅長得比開口處快，由下往上填滿。
@@ -85,7 +93,7 @@ description: "第 11 章　金屬化：把電晶體連起來"
 - **沒做會怎樣**：導線內部留下空洞，電阻變高，長期使用時也更容易斷線。
 - **相關章節**：[第 6 章 薄膜](/zh-TW/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## 低介電常數材料
@@ -102,7 +110,9 @@ description: "第 11 章　金屬化：把電晶體連起來"
 - **電阻變高**：導線太細時，阻障層占的比例變大，電子也更容易被散射，產業正在研究以其他金屬製作最細的導線。
 - **電遷移**：電流長時間流過時，會把金屬原子一點一點推走，最後形成空洞而斷線，見[第 23 章](/zh-TW/course/5-backend/23-final-test-and-reliability/)。
 
-<BookNote kind="practice" title={"Know-how｜銅磨完之後不能放太久"}>
+<Callout type="default">
+
+**Know-how｜銅磨完之後不能放太久**
 
 - **情境**：銅 CMP 完成，晶圓表面的銅直接暴露在空氣中。
 - **做法**：CMP 到鋪上覆蓋層之間設有 Q-Time 限制，超過時間要由工程師判斷處理方式。
@@ -110,7 +120,7 @@ description: "第 11 章　金屬化：把電晶體連起來"
 - **沒做會怎樣**：銅表面劣化，導通孔的接觸電阻變高，可靠度也會下降。
 - **相關章節**：[第 10 章 清洗與污染控制](/zh-TW/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -137,5 +147,3 @@ description: "第 11 章　金屬化：把電晶體連起來"
 
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，後段製程章節
 - Hong Xiao，《Introduction to Semiconductor Manufacturing Technology》，金屬化章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/11-metallization/README.md" />

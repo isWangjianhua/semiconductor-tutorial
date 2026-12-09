@@ -5,13 +5,15 @@ description: "第 20 章　晶圓測試：WAT 與 CP"
 
 # 第 20 章　晶圓測試：WAT 與 CP
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：前段製程完成，晶圓離開晶圓廠
 - **本章：晶圓測試，確認製程是否正常、每顆晶粒是好是壞**
 - 下一站：封裝
 
-</BookNote>
+</Callout>
 
 
 ## 兩種晶圓測試
@@ -32,14 +34,16 @@ description: "第 20 章　晶圓測試：WAT 與 CP"
 
 WAT 用探針接觸這些測試鍵，量測電晶體的 Vt、導通電流、漏電流，以及電阻、接觸電阻、電容等參數。這些參數直接反映了製程的結果，例如線寬、膜厚和摻雜濃度有沒有偏移。WAT 不合格的晶圓，通常不會出貨。
 
-<BookNote kind="term" title={"名詞｜WAT（Wafer Acceptance Test，晶圓允收測試）"}>
+<Callout type="info">
+
+**名詞｜WAT（Wafer Acceptance Test，晶圓允收測試）**
 
 - **定義**：量測切割道上測試鍵的電性參數，確認晶圓的製程結果符合規格。
 - **現場用法**：「這批 WAT 的 Vt 偏高，要請整合工程師看一下。」
 - **相關名詞**：測試鍵、切割道、Vt、片電阻
 - **常見混淆**：WAT 測的是測試鍵，不是產品電路本身。它代表製程正常，但不保證每顆晶粒都是好的。
 
-</BookNote>
+</Callout>
 
 
 ## CP：一顆一顆測
@@ -54,14 +58,16 @@ WAT 用探針接觸這些測試鍵，量測電晶體的 Vt、導通電流、漏�
 
 
 
-<BookNote kind="term" title={"名詞｜Bin（分類）"}>
+<Callout type="info">
+
+**名詞｜Bin（分類）**
 
 - **定義**：測試後依照結果把晶粒分成的類別，通常一個 Bin 代表合格，其他 Bin 代表不同的失效原因。
 - **現場用法**：「這片的 Bin 5 特別多，查一下是哪個測試項目沒過。」
 - **相關名詞**：晶圓圖、測試程式、良率
 - **常見混淆**：Bin 的編號和意義由各產品的測試程式自己定義，同一個編號在不同產品上可能代表不同的失效原因。
 
-</BookNote>
+</Callout>
 
 記憶體在 CP 階段還會進行**修補**：找出壞掉的記憶單元，用熔絲切換到備用電路，再重新測試一次，見[第 14 章](/zh-TW/course/3-integration/14-memory/)。
 
@@ -70,7 +76,9 @@ WAT 用探針接觸這些測試鍵，量測電晶體的 Vt、導通電流、漏�
 
 測試機台非常昂貴，每顆晶粒的測試時間都直接轉換成成本。所以測試工程師要在「測得夠完整」和「測得夠快」之間取捨，也常同時測試好幾顆晶粒，提高效率。
 
-<BookNote kind="practice" title={"Know-how｜WAT 過了，不代表每顆晶粒都是好的"}>
+<Callout type="default">
+
+**Know-how｜WAT 過了，不代表每顆晶粒都是好的**
 
 - **情境**：一片晶圓的 WAT 全部合格，但 CP 良率卻很差。
 - **做法**：把 WAT 當成製程的健康檢查，把 CP 當成產品的實際體檢，兩者一起看。
@@ -78,14 +86,16 @@ WAT 用探針接觸這些測試鍵，量測電晶體的 Vt、導通電流、漏�
 - **沒做會怎樣**：只看 WAT 會誤以為晶圓沒問題，錯過良率異常的線索。
 - **相關章節**：[第 17 章 良率與故障分析](/zh-TW/course/4-yield-and-quality/17-yield-analysis/)
 
-</BookNote>
+</Callout>
 
 
 ## 晶圓圖交給封裝
 
 CP 完成後，晶圓圖會以電子資料的形式，跟著晶圓一起送到封裝廠。封裝時，機台只會挑出被標為合格的晶粒，這些晶粒稱為 **KGD**（Known Good Die，已知良好晶粒）。
 
-<BookNote kind="practice" title={"Know-how｜晶圓圖必須和晶圓一一對應"}>
+<Callout type="default">
+
+**Know-how｜晶圓圖必須和晶圓一一對應**
 
 - **情境**：晶圓送到封裝廠，機台要依照晶圓圖挑出好的晶粒。
 - **做法**：用晶圓編號確認資料和實體晶圓是同一片，並用晶圓上的記號確認方向，確保圖上的每個位置都對應到正確的晶粒。
@@ -93,7 +103,7 @@ CP 完成後，晶圓圖會以電子資料的形式，跟著晶圓一起送到�
 - **沒做會怎樣**：壞的晶粒被封裝、出貨，好的晶粒反而被丟掉，問題往往要到客戶端才發現。
 - **相關章節**：[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -119,5 +129,3 @@ CP 完成後，晶圓圖會以電子資料的形式，跟著晶圓一起送到�
 
 - Michael L. Bushnell、Vishwani D. Agrawal，《Essentials of Electronic Testing for Digital, Memory and Mixed-Signal VLSI Circuits》
 - Peter Van Zant，《Microchip Fabrication》，晶圓測試相關章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/5-backend/20-wafer-test/README.md" />

@@ -5,13 +5,15 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 
 # 第 10 章　清洗與污染控制：看不見的敵人
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：幾乎任何一個製程步驟
 - **本章：清洗，去除晶圓表面的污染**
 - 下一站：下一個製程步驟
 
-</BookNote>
+</Callout>
 
 
 ## 看不見的敵人
@@ -44,14 +46,16 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 | DHF | 稀釋的氫氟酸 | 去除薄薄的氧化層 |
 | SPM | 硫酸、雙氧水 | 去除有機物和光阻 |
 
-<BookNote kind="term" title={"名詞｜RCA 清洗（RCA Clean）"}>
+<Callout type="info">
+
+**名詞｜RCA 清洗（RCA Clean）**
 
 - **定義**：以 SC1、SC2 為核心的標準晶圓清洗流程。
 - **現場用法**：「爐管前要先過一道 RCA。」
 - **相關名詞**：SC1、SC2、DHF、爐前清洗
 - **常見混淆**：RCA 是最早發表這套方法的實驗室名稱，不是某種化學品。
 
-</BookNote>
+</Callout>
 
 清洗的機台主要有兩種：
 
@@ -67,14 +71,16 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 
 清洗完的晶圓表面非常乾淨，但這個狀態不會維持太久：表面會慢慢長出原生氧化層，也會吸附空氣中的污染物。所以清洗後，必須在規定時間內進入下一個步驟。
 
-<BookNote kind="term" title={"名詞｜Q-Time（Queue Time，等待時間限制）"}>
+<Callout type="info">
+
+**名詞｜Q-Time（Queue Time，等待時間限制）**
 
 - **定義**：兩個製程步驟之間允許等待的最長時間。
 - **現場用法**：「這批 Q-Time 快到了，先跑它」「Q-Time 超過了，要重洗」。
 - **相關名詞**：Hold、重工、派工
 - **常見混淆**：Q-Time 不是製程本身花的時間，而是「兩站之間可以等多久」。它也不只用在清洗，例如銅 CMP 之後到鋪上覆蓋層之間，同樣有 Q-Time 限制。
 
-</BookNote>
+</Callout>
 
 工廠的系統會自動計算每一批晶圓的 Q-Time。快到期的晶圓會被優先派工；超過時間的則會被自動擋下，由工程師決定要重洗還是另作處理。
 
@@ -83,7 +89,9 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 
 銅在矽中擴散得非常快，只要一點點跑進電晶體所在的區域，就會造成漏電甚至失效。因此，銅製程使用的機台、晶圓盒，甚至鑷子和手套，都要和前段製程嚴格分開。
 
-<BookNote kind="practice" title={"Know-how｜接觸過銅的東西，不能回到前段"}>
+<Callout type="default">
+
+**Know-how｜接觸過銅的東西，不能回到前段**
 
 - **情境**：晶圓進入金屬導線製程後，開始接觸銅。
 - **做法**：工廠會把機台和晶圓盒分成不同的污染等級，常用顏色或標籤區分。系統也會檢查晶圓盒和機台的等級是否相符，不符就禁止進機台。
@@ -91,9 +99,11 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 - **沒做會怎樣**：大範圍的晶圓受到銅污染，電晶體漏電，良率大幅下降，而且很難追查源頭。
 - **相關章節**：[第 11 章 金屬化](/zh-TW/course/2-process-modules/11-metallization/)、[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜晶圓背面也要乾淨"}>
+<Callout type="default">
+
+**Know-how｜晶圓背面也要乾淨**
 
 - **情境**：晶圓背面沾了一顆微粒。
 - **做法**：清洗和檢查不能只顧正面，背面的微粒和污染同樣要控制。
@@ -101,7 +111,7 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 - **沒做會怎樣**：同一個位置反覆出現失焦的缺陷，而且一台機台可能污染許多批晶圓。
 - **相關章節**：[第 5 章 微影](/zh-TW/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -128,5 +138,3 @@ description: "第 10 章　清洗與污染控制：看不見的敵人"
 
 - Karen A. Reinhardt、Werner Kern 編，《Handbook of Silicon Wafer Cleaning Technology》
 - Peter Van Zant，《Microchip Fabrication》，污染控制相關章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/10-cleaning/README.md" />

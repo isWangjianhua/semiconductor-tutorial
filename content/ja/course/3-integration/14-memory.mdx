@@ -5,13 +5,15 @@ description: "第 14 章　メモリのプロセス：DRAM、3D NAND、HBM"
 
 # 第 14 章　メモリのプロセス：DRAM、3D NAND、HBM
 
-<BookNote kind="journey" title={"ウェーハの現在地"}>
+<Callout type="default">
+
+**ウェーハの現在地**
 
 - 前の工程：ロジックチップのトランジスタ構造を知った
 - **この章：メモリの作り方。DRAM、3D NAND、HBM**
 - 次の工程：プロセス名の「何ナノ」を読み解く
 
-</BookNote>
+</Callout>
 
 
 ## メモリとロジックの違い
@@ -41,14 +43,16 @@ DRAM 製造の最大の課題はキャパシタです。セルの面積はどん
 
 
 
-<BookNote kind="term" title={"用語｜DRAM（Dynamic Random Access Memory、動態隨機存取記憶體）"}>
+<Callout type="info">
+
+**用語｜DRAM（Dynamic Random Access Memory、動態隨機存取記憶體）**
 
 - **定義**：キャパシタにためた電荷でデータを記録するメモリ。速いが定期的なリフレッシュが必要で、電源を切るとデータは消える。
 - **現場での使い方**：「この世代の DRAM は 1β」。
 - **関連用語**：1T1C、キャパシタ、ワード線、ビット線、リフレッシュ
 - **よくある混同**：DRAM の世代は 1x、1y、1z、1α、1β、1γ などの記号で呼ばれ、いずれも 10 nm 級を表す。ロジックプロセスの「何ナノ」とは直接比べられない。[第 15 章](/ja/course/3-integration/15-process-nodes/)を参照。
 
-</BookNote>
+</Callout>
 
 
 ## 3D NAND：上へビルを建てる
@@ -69,16 +73,20 @@ NAND フラッシュは、電荷を特殊な記憶層に蓄えます。電源を
 
 
 
-<BookNote kind="term" title={"用語｜3D NAND"}>
+<Callout type="info">
+
+**用語｜3D NAND**
 
 - **定義**：メモリセルを垂直方向に積み重ねた NAND フラッシュ。層数を増やして容量を上げる。
 - **現場での使い方**：「今回の世代でまた数十層増えた」。
 - **関連用語**：チャネルホール、階段構造、ワード線置き換え、高アスペクト比エッチング
 - **よくある混同**：層数だけが指標ではない。1 セルに何ビット記憶するか、セルの大きさ、周辺回路の位置なども、実際の密度とコストに影響する。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜高く積むほど、ウェーハは反りやすい"}>
+<Callout type="default">
+
+**ノウハウ｜高く積むほど、ウェーハは反りやすい**
 
 - **状況**：3D NAND では、ウェーハ上に数百層の薄膜を積み重ねる。
 - **やり方**：各層の応力を細かく調整して引っ張りと圧縮を打ち消し合わせ、ウェーハの反りを測り続ける。必要ならウェーハの裏面に補償用の膜を付ける。
@@ -86,7 +94,7 @@ NAND フラッシュは、電荷を特殊な記憶層に蓄えます。電源を
 - **やらないとどうなる**：ウェーハが露光装置にぴったり吸着されず、重ね合わせ誤差が出る。ひどい場合は、ロボットがウェーハを正常に取り扱えなくなる。
 - **関連する章**：[第 6 章 薄膜](/ja/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## HBM：DRAM を積み重ねる
@@ -95,16 +103,20 @@ AI の計算では、プロセッサとメモリの間で大量のデータを�
 
 積み重ねた DRAM チップの間は、チップを貫く垂直な配線でつながっています。これを **TSV** と呼びます。HBM を作る主な工程は、TSV を作る、ウェーハを数十マイクロメートルまで薄くする、微小なバンプを作る、そして 8 個、12 個、あるいはそれ以上のチップを積み重ねて接合する、というものです。HBM とプロセッサの統合方法は[第 22 章](/ja/course/5-backend/22-advanced-packaging/)を参照してください。
 
-<BookNote kind="term" title={"用語｜TSV（Through-Silicon Via、シリコン貫通電極、矽穿孔）"}>
+<Callout type="info">
+
+**用語｜TSV（Through-Silicon Via、シリコン貫通電極、矽穿孔）**
 
 - **定義**：チップ全体を垂直に貫き、金属で満たされた配線。積み重ねたチップ同士を直接つなぐ。
 - **現場での使い方**：「TSV の穴が深すぎて、銅が埋まりきっていない」。
 - **関連用語**：HBM、ウェーハ薄化、マイクロバンプ、3D 積層
 - **よくある混同**：TSV はチップ内部のビアとは違う。ビアはチップ内の隣り合う金属層をつなぐだけだが、TSV はシリコン基板全体を貫く。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜メモリには予備の回路が隠れている"}>
+<Callout type="default">
+
+**ノウハウ｜メモリには予備の回路が隠れている**
 
 - **状況**：メモリには数十億個のセルがあり、すべてが完璧であることはほぼあり得ない。
 - **やり方**：設計の段階で予備の行と列を用意しておく。テストで不良セルが見つかったら、ヒューズで予備の回路に切り替える。これを **リダンダンシー救済（リペア）** と呼ぶ。
@@ -112,7 +124,7 @@ AI の計算では、プロセッサとメモリの間で大量のデータを�
 - **やらないとどうなる**：セルが 1 個壊れただけでチップ全体が廃棄になり、メモリの歩留まりは受け入れられないほど低くなる。
 - **関連する章**：[第 20 章 ウェーハテスト](/ja/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## この章のポイント
@@ -128,5 +140,3 @@ AI の計算では、プロセッサとメモリの間で大量のデータを�
 
 - Rino Micheloni、Luca Crippa、Alessia Marelli『Inside NAND Flash Memories』
 - Bruce Jacob、Spencer W. Ng、David T. Wang『Memory Systems: Cache, DRAM, Disk』
-
-<ChapterAttribution lang="ja" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ja/3-integration/14-memory/README.md" />

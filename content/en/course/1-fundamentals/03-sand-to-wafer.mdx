@@ -5,13 +5,15 @@ description: "Chapter 3: From Sand to Wafer — Where It All Begins"
 
 # Chapter 3: From Sand to Wafer — Where It All Begins
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: we know the thing to build is the transistor
 - **This chapter: make a blank silicon wafer**
 - Next stop: the wafer is started in the fab and begins its run through the process modules
 
-</BookNote>
+</Callout>
 
 
 ## It all starts with sand
@@ -29,14 +31,16 @@ Fabs usually do not make their own wafers. They buy them from specialized **wafe
 
 At this point the silicon is very pure, but its atoms are arranged in many small regions pointing in different directions. This is called **polysilicon**. Chips need **single-crystal silicon**, in which the atoms are lined up perfectly, so the material still has to go through crystal growth.
 
-<BookNote kind="term" title={"Term | Single crystal and polycrystalline (單晶與多晶)"}>
+<Callout type="info">
+
+**Term | Single crystal and polycrystalline (單晶與多晶)**
 
 - **Definition**: In a single crystal, all the atoms in the whole piece are arranged neatly in the same orientation. A polycrystalline material is made of many small grains with different orientations.
 - **On the floor**: "The wafer itself is single-crystal silicon." "This layer is poly." Poly is short for polysilicon.
 - **Related terms**: crystal growth, ingot, epitaxy
 - **Common confusion**: Polysilicon plays two roles in the semiconductor industry: it is the raw material for crystal growth, and it is also a thin film inside the chip, for example the gate material in older processes. Same material, different places.
 
-</BookNote>
+</Callout>
 
 
 ## Crystal growth: pulling a perfect single crystal
@@ -66,7 +70,9 @@ A 300 mm ingot can be about two meters long and weigh several hundred kilograms.
 
 A laser also writes an ID number on each wafer (the wafer ID). This number lets the fab track every stop each wafer goes through. See [Chapter 24](/en/course/6-beyond-the-fab/24-fab-systems/).
 
-<BookNote kind="practice" title={"Know-how | The small notch on the wafer's edge"}>
+<Callout type="default">
+
+**Know-how | The small notch on the wafer's edge**
 
 - **Situation**: Look closely at a 300 mm wafer and you will see a tiny V-shaped notch on its edge, called the notch.
 - **Practice**: Before processing a wafer, a tool first finds the notch and rotates the wafer to a fixed orientation.
@@ -74,7 +80,7 @@ A laser also writes an ID number on each wafer (the wafer ID). This number lets 
 - **If you skip it**: If the wafer is oriented incorrectly, the patterns end up in the wrong direction and position, and later alignment fails.
 - **Related chapters**: [Chapter 5: Lithography](/en/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## Wafer sizes
@@ -95,7 +101,9 @@ Besides ordinary polished wafers, there are two common special types:
 - **Epitaxial wafers**: A layer of higher-quality single-crystal silicon is grown on top of a polished wafer. See [Chapter 6](/en/course/2-process-modules/06-thin-films/).
 - **SOI wafers** (silicon on insulator): An insulating layer is buried under a thin layer of silicon to reduce leakage. They are often used in special products such as RF chips.
 
-<BookNote kind="practice" title={"Know-how | Many wafers in a fab are not product"}>
+<Callout type="default">
+
+**Know-how | Many wafers in a fab are not product**
 
 - **Situation**: Newcomers often notice tools running blank wafers with no circuits on them.
 - **Practice**: Fabs use large numbers of **monitor wafers** to check the condition of tools, for example by measuring film thickness or particles. They also use **dummy wafers** to fill the empty slots of batch tools. Used monitor and dummy wafers can be polished and reused; these are called reclaimed wafers.
@@ -103,7 +111,7 @@ Besides ordinary polished wafers, there are two common special types:
 - **If you skip it**: Tool problems are found only after product goes wrong, and the price is a whole lot of scrapped product.
 - **Related chapters**: [Chapter 6: Thin Films](/en/course/2-process-modules/06-thin-films/), [Chapter 16: Metrology and Inspection](/en/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -119,5 +127,3 @@ Besides ordinary polished wafers, there are two common special types:
 
 - Peter Van Zant, *Microchip Fabrication*, chapters on crystal growth and wafer preparation
 - James D. Plummer, Michael D. Deal and Peter B. Griffin, *Silicon VLSI Technology*, chapter on crystal growth
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/1-fundamentals/03-sand-to-wafer/README.md" />

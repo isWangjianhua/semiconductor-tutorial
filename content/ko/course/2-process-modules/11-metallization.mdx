@@ -5,13 +5,15 @@ description: "제11장 금속 배선: 트랜지스터를 서로 잇기"
 
 # 제11장 금속 배선: 트랜지스터를 서로 잇기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 트랜지스터가 완성되었다(전체 순서는 제12장 참고)
 - **이 장: 금속 배선. 트랜지스터를 잇는 금속선을 만든다**
 - 다음 단계: 한 층씩 쌓아 올리고, 마지막으로 칩을 보호막(패시베이션)으로 덮는다
 
-</BookNote>
+</Callout>
 
 
 ## 수십억 개의 트랜지스터를 잇기
@@ -33,14 +35,16 @@ description: "제11장 금속 배선: 트랜지스터를 서로 잇기"
 
 금속층과 금속층을 잇는 구멍은 **비아**라고 합니다.
 
-<BookNote kind="term" title={"용어｜콘택과 비아（接觸窗與導通孔）"}>
+<Callout type="info">
+
+**용어｜콘택과 비아（接觸窗與導通孔）**
 
 - **정의**: 콘택은 트랜지스터와 첫 번째 금속층을 잇고, 비아는 두 금속층을 잇는다.
 - **현장에서는**: "이 비아 오픈이야." 비아가 연결되지 않아 단선되었다는 뜻이다.
 - **관련 용어**: 텅스텐 플러그, 배리어층, 비아 체인
 - **흔한 혼동**: 둘 다 '금속으로 채운 구멍'이다. 차이는 무엇을 잇느냐다. 콘택은 트랜지스터 위에, 비아는 금속층 사이에 있다.
 
-</BookNote>
+</Callout>
 
 
 ## 알루미늄에서 구리로
@@ -68,16 +72,20 @@ description: "제11장 금속 배선: 트랜지스터를 서로 잇기"
 
 
 
-<BookNote kind="term" title={"용어｜다마신 공정（大馬士革製程）"}>
+<Callout type="info">
+
+**용어｜다마신 공정（大馬士革製程）**
 
 - **정의**: 절연막에 트렌치를 식각하고, 금속으로 채운 뒤, 남는 부분을 CMP로 연마해 없애는 배선 형성 방법.
 - **현장에서는**: "이 층들은 구리 듀얼 다마신이야."
 - **관련 용어**: 전기 도금, 배리어층, 시드층, 구리 CMP
 - **흔한 혼동**: 알루미늄 배선은 '금속을 증착한 뒤 식각'하고, 구리 배선은 '트렌치를 식각한 뒤 금속을 채운다'. 순서가 반대다.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜구리 도금은 바닥부터 채워야 한다"}>
+<Callout type="default">
+
+**노하우｜구리 도금은 바닥부터 채워야 한다**
 
 - **상황**: 좁고 깊은 트렌치를 구리로 완전히 채워야 한다.
 - **방법**: 도금액에 특수한 첨가제를 넣어, 구리가 구멍 입구보다 바닥에서 더 빨리 자라게 해서 바닥부터 채운다.
@@ -85,7 +93,7 @@ description: "제11장 금속 배선: 트랜지스터를 서로 잇기"
 - **안 하면 어떻게 되나**: 배선 안에 보이드가 남아 저항이 올라가고, 오래 쓰면 배선이 끊어지기 쉽다.
 - **관련 장**: [제6장 박막](/ko/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## 저유전율(Low-k) 절연막
@@ -102,7 +110,9 @@ Low-k 재료에는 아주 작은 구멍이 있는 경우가 많아 기계적으�
 - **저항 증가**: 아주 가는 배선에서는 배리어층이 차지하는 비율이 커지고 전자가 더 쉽게 산란된다. 업계는 가장 가는 배선에 쓸 다른 금속을 연구하고 있다.
 - **일렉트로마이그레이션**: 오랜 시간 흐르는 전류가 금속 원자를 조금씩 밀어내, 결국 보이드가 생겨 배선이 끊어진다. [제23장](/ko/course/5-backend/23-final-test-and-reliability/)을 참고하자.
 
-<BookNote kind="practice" title={"노하우｜CMP 후 구리를 방치하지 않는다"}>
+<Callout type="default">
+
+**노하우｜CMP 후 구리를 방치하지 않는다**
 
 - **상황**: 구리 CMP가 끝나 웨이퍼 표면의 구리가 공기에 그대로 드러나 있다.
 - **방법**: CMP와 캡층 증착 사이에는 Q-타임 제한이 있다. 넘으면 엔지니어가 로트 처리 방법을 결정한다.
@@ -110,7 +120,7 @@ Low-k 재료에는 아주 작은 구멍이 있는 경우가 많아 기계적으�
 - **안 하면 어떻게 되나**: 구리 표면이 열화되어 비아의 접촉 저항이 올라가고 신뢰성이 나빠진다.
 - **관련 장**: [제10장 세정과 오염 관리](/ko/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 흔한 문제
@@ -137,5 +147,3 @@ Low-k 재료에는 아주 작은 구멍이 있는 경우가 많아 기계적으�
 
 - James D. Plummer, Michael D. Deal, Peter B. Griffin, 『Silicon VLSI Technology』 후공정(배선) 기술에 관한 장
 - Hong Xiao, 『Introduction to Semiconductor Manufacturing Technology』 금속 배선에 관한 장
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/2-process-modules/11-metallization/README.md" />

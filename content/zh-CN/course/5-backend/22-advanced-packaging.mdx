@@ -5,13 +5,15 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 
 # 第 22 章　先进封装：把多颗芯片集成在一起
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：晶圆测试，挑出了好的裸片
 - **本章：先进封装，把多颗芯片集成成一个系统**
 - 下一站：最终测试
 
-</BookNote>
+</Callout>
 
 
 ## 为什么需要先进封装
@@ -34,14 +36,16 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 
 
 
-<BookNote kind="term" title={"名词｜中介层（Interposer）"}>
+<Callout type="info">
+
+**名词｜中介层（Interposer）**
 
 - **定义**：放在芯片和封装基板之间的一层转接板，上面有细密的导线，让多颗芯片之间能高速连接。
 - **现场用法**：「这个产品的中介层超过一个曝光范围，要用拼接的方式做。」
 - **相关名词**：2.5D、TSV、微凸块、HBM
 - **常见混淆**：中介层不一定是硅，也有使用有机材料，或只在芯片之间埋入一小块硅桥的做法，成本和性能各有取舍。
 
-</BookNote>
+</Callout>
 
 
 ## 扇出型封装
@@ -61,14 +65,16 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 
 连接点间距越小，同样面积内的连接点越多，芯片之间能传输的数据就越多。
 
-<BookNote kind="term" title={"名词｜混合键合（Hybrid Bonding）"}>
+<Callout type="info">
+
+**名词｜混合键合（Hybrid Bonding）**
 
 - **定义**：不使用凸块，让两颗芯片表面的铜连接点直接键合，同时周围的绝缘层也互相粘合的技术。
 - **现场用法**：「改用混合键合之后，连接点密度提高很多。」
 - **相关名词**：3D 堆叠、微凸块、CMP、晶圆键合
 - **常见混淆**：混合键合的「混合」，指的是金属和绝缘层两种材料同时键合，而不是混合使用两种封装方式。
 
-</BookNote>
+</Callout>
 
 
 ## 芯粒（Chiplet，也称小芯片）
@@ -77,7 +83,9 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 
 随着先进封装大量使用光刻、电镀、CMP 等原本属于晶圆厂的工艺，前段制造和后段封装之间的界线也越来越模糊。
 
-<BookNote kind="practice" title={"Know-how｜一颗坏芯片，拖垮整个封装"}>
+<Callout type="default">
+
+**Know-how｜一颗坏芯片，拖垮整个封装**
 
 - **情境**：一个先进封装里放了八颗芯片。
 - **做法**：每一颗芯片在封装前都要经过充分测试，确保是已知良好裸片（KGD），封装过程中也尽量安排可以检查的步骤。
@@ -85,9 +93,11 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 - **没做会怎样**：只要一颗芯片有问题，整个昂贵的封装连同其他好芯片都一起报废。
 - **相关章节**：[第 20 章 晶圆测试](/zh-CN/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜混合键合需要前段等级的干净和平坦"}>
+<Callout type="default">
+
+**Know-how｜混合键合需要前段等级的干净和平坦**
 
 - **情境**：两颗芯片要用混合键合直接键合。
 - **做法**：键合面要经过极精密的 CMP，键合前的清洗和环境控制也要达到晶圆厂的等级。
@@ -95,7 +105,7 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 - **没做会怎样**：一颗微粒可能让周围大量连接点同时失效。
 - **相关章节**：[第 9 章 CMP](/zh-CN/course/2-process-modules/09-cmp/)、[第 10 章 清洗与污染控制](/zh-CN/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 先进封装的挑战
@@ -121,5 +131,3 @@ description: "第 22 章　先进封装：把多颗芯片集成在一起"
 
 - John H. Lau，《Semiconductor Advanced Packaging》
 - IEEE ECTC（Electronic Components and Technology Conference）历年论文
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/5-backend/22-advanced-packaging/README.md" />

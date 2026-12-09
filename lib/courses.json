@@ -418,7 +418,7 @@
         "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
         "source": "zh-CN/2-process-modules/09-cmp/README.md",
         "href": "/zh-CN/course/2-process-modules/09-cmp/",
-        "output": "zh-CN/course/2-process-modules/09-cmp/index.mdx"
+        "output": "zh-CN/course/2-process-modules/09-cmp.mdx"
       },
       {
         "number": 10,
@@ -1042,7 +1042,7 @@
         "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
         "source": "zh-TW/2-process-modules/09-cmp/README.md",
         "href": "/zh-TW/course/2-process-modules/09-cmp/",
-        "output": "zh-TW/course/2-process-modules/09-cmp/index.mdx"
+        "output": "zh-TW/course/2-process-modules/09-cmp.mdx"
       },
       {
         "number": 10,
@@ -1666,7 +1666,7 @@
         "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
         "source": "en/2-process-modules/09-cmp/README.md",
         "href": "/en/course/2-process-modules/09-cmp/",
-        "output": "en/course/2-process-modules/09-cmp/index.mdx"
+        "output": "en/course/2-process-modules/09-cmp.mdx"
       },
       {
         "number": 10,
@@ -2290,7 +2290,7 @@
         "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
         "source": "ja/2-process-modules/09-cmp/README.md",
         "href": "/ja/course/2-process-modules/09-cmp/",
-        "output": "ja/course/2-process-modules/09-cmp/index.mdx"
+        "output": "ja/course/2-process-modules/09-cmp.mdx"
       },
       {
         "number": 10,
@@ -2914,7 +2914,7 @@
         "description": "把晶圆磨平：抛光液、碟形凹陷、侵蚀与填充图形",
         "source": "ko/2-process-modules/09-cmp/README.md",
         "href": "/ko/course/2-process-modules/09-cmp/",
-        "output": "ko/course/2-process-modules/09-cmp/index.mdx"
+        "output": "ko/course/2-process-modules/09-cmp.mdx"
       },
       {
         "number": 10,

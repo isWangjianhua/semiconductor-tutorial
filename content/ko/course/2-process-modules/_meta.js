@@ -1,5 +1,4 @@
 export default {
-  "index": "이 부의 안내",
   "04-fab-modules": "04 팹의 7개 모듈",
   "05-lithography": "05 리소그래피",
   "06-thin-films": "06 박막",

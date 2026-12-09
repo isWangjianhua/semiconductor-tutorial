@@ -5,13 +5,15 @@ description: "Chapter 18: Process Control — Keeping the Process Stable with Da
 
 # Chapter 18: Process Control — Keeping the Process Stable with Data
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: metrology and inspection produced a large amount of data
 - **This chapter: using that data to keep the process stable**
 - Next stop: how the fab responds when the data shows something abnormal
 
-</BookNote>
+</Callout>
 
 
 ## Every run is a little different
@@ -30,14 +32,16 @@ Process control has two very important sets of limits:
 
 Think of driving: the specification limits are the edges of the road, and going over them means an accident. The control limits are the lane markings. As soon as you touch them, you should correct your steering, without waiting until you are about to leave the road.
 
-<BookNote kind="term" title={"Term | OOC and OOS (Out of Control / Out of Spec)"}>
+<Callout type="info">
+
+**Term | OOC and OOS (Out of Control / Out of Spec)**
 
 - **Definition**: OOC means the data is outside the control limits, a sign that the process is behaving abnormally. OOS means the data is outside the specification limits, so the product does not meet requirements.
 - **On the floor**: "This point is OOC. Follow the OCAP and check the tool first." "If it's OOS, we need an MRB to disposition it."
 - **Related terms**: control limits, specification limits, OCAP, SPC
 - **Common confusion**: OOC does not mean the product is bad, but it does mean the process may be going wrong and must be dealt with. OOS means the product itself is already out of spec.
 
-</BookNote>
+</Callout>
 
 
 ## SPC: drawing the data as control charts
@@ -78,16 +82,20 @@ Advanced fabs let systems control the process automatically. The two most common
 - **R2R** (run-to-run): Automatically fine-tunes the recipe of the next lot based on the measurements of the previous lots. For example, if the line width is running large, the exposure dose of the next lot is adjusted; if a worn pad makes polishing slower, the polishing time is extended. It is like turning up the hot water when the shower feels a little cold.
 - **FDC** (fault detection and classification): Watches the tool's sensor data in real time during processing, such as pressure, temperature, power and gas flow. As soon as a trace looks abnormal, it raises an alarm and can stop a problem even before the wafer is measured. It is like the warning lights on a car's dashboard.
 
-<BookNote kind="term" title={"Term | R2R and FDC"}>
+<Callout type="info">
+
+**Term | R2R and FDC**
 
 - **Definition**: R2R is a control method that automatically adjusts the process parameters of the next lot based on measurement results. FDC is a system that monitors tool sensor data in real time to detect abnormalities. Both are part of advanced process control (APC).
 - **On the floor**: "R2R has been compensating upward for the last few lots." "FDC caught an RF power excursion and the tool stopped itself."
 - **Related terms**: APC, SPC, sensor data, recipe
 - **Common confusion**: R2R adjusts "between runs," based on measurement results. FDC monitors "during the run," based on the tool's sensor data.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Correct when you touch the line; don't wait to leave the road"}>
+<Callout type="default">
+
+**Know-how | Correct when you touch the line; don't wait to leave the road**
 
 - **Situation**: A measurement falls outside the control limits but is still within spec.
 - **Practice**: Follow the predefined response steps and check the tool and the process right away, instead of ignoring it because "the product is still in spec."
@@ -95,9 +103,11 @@ Advanced fabs let systems control the process automatically. The two most common
 - **If you skip it**: By the time the data actually goes out of spec, many lots may already be affected.
 - **Related chapters**: [Chapter 19: Handling Abnormalities and Engineering Changes](/en/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Automatic compensation can hide problems"}>
+<Callout type="default">
+
+**Know-how | Automatic compensation can hide problems**
 
 - **Situation**: The R2R system keeps the measurements near the target, and everything looks normal.
 - **Practice**: Besides the measurements, also watch the size of the R2R adjustments themselves, for example whether the exposure dose keeps being pushed further and further.
@@ -105,7 +115,7 @@ Advanced fabs let systems control the process automatically. The two most common
 - **If you skip it**: The problem surfaces all at once when the adjustment range runs out and can no longer compensate, after it has been building for a long time.
 - **Related chapters**: [Chapter 16: Metrology and Inspection](/en/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -121,5 +131,3 @@ Advanced fabs let systems control the process automatically. The two most common
 
 - Douglas C. Montgomery, *Introduction to Statistical Quality Control*
 - Gary S. May and Costas J. Spanos, *Fundamentals of Semiconductor Manufacturing and Process Control*
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/4-yield-and-quality/18-process-control/README.md" />

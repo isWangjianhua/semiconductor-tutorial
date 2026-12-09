@@ -5,13 +5,15 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 
 # 제19장 이상 처리와 엔지니어링 변경: 문제가 생기면 팹은 어떻게 대응하나
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 공정 제어가 경보를 울렸다
 - **이 장: 이상을 처리하고 공정 변경을 관리한다**
 - 다음 단계: 웨이퍼가 전공정을 마치고 테스트를 준비한다
 
-</BookNote>
+</Callout>
 
 
 ## 이상은 반드시 일어난다
@@ -27,14 +29,16 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 
 이상은 한밤중에 일어날 수도 있고, 그때 근무하는 사람이 그 공정을 가장 잘 아는 엔지니어라는 보장도 없습니다. 그래서 팹은 흔한 이상마다 대응 절차를 미리 적어 둡니다.
 
-<BookNote kind="term" title={"용어｜OCAP（Out of Control Action Plan, 異常處理計畫）"}>
+<Callout type="info">
+
+**용어｜OCAP（Out of Control Action Plan, 異常處理計畫）**
 
 - **정의**: 특정 이상에 대해 미리 정해 둔 대응 절차. 무엇을 확인하고, 무엇을 하고, 누구에게 알릴지를 담는다.
 - **현장에서는**: "이 OOC는 OCAP대로 해. 먼저 장비 세우고 모니터 웨이퍼 한 장 돌려."
 - **관련 용어**: OOC, 홀드, SPC
 - **흔한 혼동**: OCAP는 나중에 쓰는 보고서가 아니다. 이상이 일어난 그 순간의 행동 지침으로, 모든 근무조와 모든 사람이 같은 방식으로 대응하게 해 준다.
 
-</BookNote>
+</Callout>
 
 
 ## 홀드: 일단 멈춘다
@@ -47,7 +51,9 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 - 권한이 있는 사람만 홀드를 해제할 수 있다.
 - **퓨처 홀드**도 걸 수 있다. 웨이퍼는 계속 진행하다가 지정한 단계에 이르면 자동으로 멈춘다. 예를 들어 다음 단계의 측정 결과를 보고 결정하기 위해 쓴다.
 
-<BookNote kind="practice" title={"노하우｜첫 번째 일은 고치는 것이 아니라 막는 것이다"}>
+<Callout type="default">
+
+**노하우｜첫 번째 일은 고치는 것이 아니라 막는 것이다**
 
 - **상황**: 장비가 이상한 결과를 내고 있는 것을 발견했다.
 - **방법**: 먼저 장비를 세우고 의심되는 웨이퍼를 홀드한 다음, 원인 조사를 시작한다.
@@ -55,14 +61,16 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 - **안 하면 어떻게 되나**: 한두 로트에만 영향을 줄 문제가 열 로트 넘게 번지고, 손실이 몇 배로 커진다.
 - **관련 장**: [제18장 공정 제어](/ko/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
 
 ## 영향 범위 파악하기
 
 문제를 막았으면, **어떤 웨이퍼가 영향을 받았을 수 있는지** 알아내야 합니다. 여기서 공장 시스템이 기록한 이력이 쓰입니다. 이상이 있던 기간에 이 장비나 이 챔버를 거친 웨이퍼를 찾아냅니다.
 
-<BookNote kind="practice" title={"노하우｜영향 범위는 '마지막으로 정상이 확인된' 시점부터 잡는다"}>
+<Callout type="default">
+
+**노하우｜영향 범위는 '마지막으로 정상이 확인된' 시점부터 잡는다**
 
 - **상황**: 오늘 오후에 장비 이상을 발견했지만, 문제가 언제 시작되었는지는 아무도 모른다.
 - **방법**: 장비가 정상으로 확인된 마지막 시점, 예를 들어 모니터 웨이퍼가 마지막으로 합격한 때까지 거슬러 올라간다. 그 뒤로 장비를 거친 웨이퍼는 모두 의심 대상으로 본다.
@@ -70,7 +78,7 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 - **안 하면 어떻게 되나**: 불량 웨이퍼가 풀려나 테스트에서, 심하면 고객에게 가서야 발견된다. 장비를 정기적으로 점검해야 하는 이유도 이것이다. 자주 점검할수록 의심 범위가 작아진다.
 - **관련 장**: [제24장 시스템이 팹을 운영하는 방법](/ko/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 처분: 해제, 리워크, 폐기
@@ -95,14 +103,16 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 
 그래서 모든 변경은 정식 절차를 거칩니다. 위험을 평가하고, 실험 로트로 검증하고, 필요하면 신뢰성 시험을 하고, 승인을 받은 뒤에야 생산에 적용합니다. 큰 변경은 고객에게도 미리 알려야 합니다.
 
-<BookNote kind="term" title={"용어｜ECN과 PCN（Engineering Change Notice / Process Change Notification）"}>
+<Callout type="info">
+
+**용어｜ECN과 PCN（Engineering Change Notice / Process Change Notification）**
 
 - **정의**: ECN은 팹 내부의 엔지니어링 변경 통지와 승인 절차다. PCN은 공정이나 제품 변경을 고객에게 알리는 통지다.
 - **현장에서는**: "이 레시피 변경은 ECN을 거쳐야 해." "재료를 바꾸면 고객에게 PCN을 보내야 해."
 - **관련 용어**: 변경 관리, 인증, 신뢰성 시험, 스플릿 로트
 - **흔한 혼동**: 큰 변경만 절차를 거쳐야 하는 것이 아니다. 온도 설정 하나를 바꾸는 것처럼 아주 작아 보이는 변경도 신뢰성에 영향을 줄 수 있으므로, 똑같이 평가해야 한다.
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -118,5 +128,3 @@ description: "제19장 이상 처리와 엔지니어링 변경: 문제가 생기
 
 - JEDEC, J-STD-046, 『Customer Notification Standard for Product/Process Changes by Electronic Product Suppliers』
 - Gary S. May, Costas J. Spanos, 『Fundamentals of Semiconductor Manufacturing and Process Control』
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/4-yield-and-quality/19-abnormality-handling/README.md" />

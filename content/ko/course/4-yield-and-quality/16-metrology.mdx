@@ -5,13 +5,15 @@ description: "제16장 계측과 검사: 팹의 눈"
 
 # 제16장 계측과 검사: 팹의 눈
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 중요한 공정 단계를 막 마쳤다
 - **이 장: 계측과 검사. 그 단계가 제대로 되었는지 확인한다**
 - 다음 단계: 합격하면 다음 단계로, 불합격하면 홀드되어 처리를 기다린다
 
-</BookNote>
+</Callout>
 
 
 ## 팹의 눈
@@ -23,14 +25,16 @@ description: "제16장 계측과 검사: 팹의 눈"
 
 ## 계측과 검사는 같지 않다
 
-<BookNote kind="term" title={"용어｜계측과 검사（量測與檢測）"}>
+<Callout type="info">
+
+**용어｜계측과 검사（量測與檢測）**
 
 - **정의**: 계측은 막 두께나 선폭 같은 구체적인 값을 잰다. 검사는 입자, 스크래치, 패턴 이상 같은 결함을 웨이퍼에서 찾는다.
 - **현장에서는**: "이 단계는 막 두께만 재. 결함 스캔은 없어."
 - **관련 용어**: CD-SEM, 막 두께 측정, 결함 스캔, 결함 리뷰
 - **흔한 혼동**: 현장에서는 둘을 뭉뚱그려 '계측'이나 '측정'이라고 부르는 경우가 많다. 하지만 계측은 숫자 묶음을, 검사는 결함 위치 지도를 만들어 내며, 쓰임새가 다르다.
 
-</BookNote>
+</Callout>
 
 
 ## 흔한 측정 항목
@@ -57,14 +61,16 @@ description: "제16장 계측과 검사: 팹의 눈"
 
 
 
-<BookNote kind="term" title={"용어｜결함（缺陷）"}>
+<Callout type="info">
+
+**용어｜결함（缺陷）**
 
 - **정의**: 입자, 스크래치, 잔여물, 변형되거나 끊어진 패턴처럼 웨이퍼 위에 있어서는 안 되는 모든 이상.
 - **현장에서는**: "이 웨이퍼 결함 수가 갑자기 뛰었어. 일단 홀드해."
 - **관련 용어**: 결함 스캔, 리뷰, 킬러 결함, 결함 맵
 - **흔한 혼동**: 모든 결함이 칩을 망가뜨리는 것은 아니다. 불량을 일으키는 결함을 킬러 결함이라고 하며, 나머지는 해가 없을 수도 있다. [제17장](/ko/course/4-yield-and-quality/17-yield-analysis/)을 참고하자.
 
-</BookNote>
+</Callout>
 
 
 ## 샘플링: 모든 웨이퍼를 재지는 않는다
@@ -73,7 +79,9 @@ description: "제16장 계측과 검사: 팹의 눈"
 
 안정된 공정은 샘플링 비율을 낮출 수 있습니다. 새 제품, 정비를 막 마친 장비, 최근 문제가 있었던 공정은 샘플링 비율을 높입니다.
 
-<BookNote kind="practice" title={"노하우｜샘플링은 위험과 비용 사이의 저울질이다"}>
+<Callout type="default">
+
+**노하우｜샘플링은 위험과 비용 사이의 저울질이다**
 
 - **상황**: 어떤 단계를 얼마나 자주, 한 번에 몇 장씩 잴지 정해야 한다.
 - **방법**: 공정이 얼마나 안정적이고 중요한지에 따라 샘플링 규칙을 정하고, 시스템이 자동으로 적용하게 한다. 예를 들어 몇 로트마다 한 로트, 로트 안에서는 어느 웨이퍼를 잴지 정한다.
@@ -81,14 +89,16 @@ description: "제16장 계측과 검사: 팹의 눈"
 - **안 하면 어떻게 되나**: 너무 많이 재면 팹 전체가 느려진다. 너무 적게 재면 이상 웨이퍼가 라인 아래까지 흘러간 뒤에야 알아채고, 영향받는 로트도 늘어난다.
 - **관련 장**: [제19장 이상 처리와 엔지니어링 변경](/ko/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 파괴 분석
 
 입체 구조의 단면이나 각 층의 두께와 모양처럼, 웨이퍼를 잘라야만 볼 수 있는 정보도 있습니다. 이럴 때는 단면을 전자 현미경으로 봅니다. 이런 분석은 웨이퍼를 망가뜨리므로, 주로 공정 개발과 불량 분석에 씁니다. [제17장](/ko/course/4-yield-and-quality/17-yield-analysis/)을 참고하세요.
 
-<BookNote kind="practice" title={"노하우｜계측 장비도 관리해야 한다"}>
+<Callout type="default">
+
+**노하우｜계측 장비도 관리해야 한다**
 
 - **상황**: 계측 장비 두 대가 같은 웨이퍼를 재서 다른 결과를 냈다.
 - **방법**: 계측 장비는 정기적으로 교정하고, 같은 장비에서의 반복성을 확인하며, 장비끼리 서로 맞춘다.
@@ -96,7 +106,7 @@ description: "제16장 계측과 검사: 팹의 눈"
 - **안 하면 어떻게 되나**: 좋은 웨이퍼를 나쁘다고 판정하거나 나쁜 웨이퍼를 내보낸다. 자동 공정 제어 시스템도 잘못된 데이터를 바탕으로 공정을 엉뚱한 방향으로 '보정'한다.
 - **관련 장**: [제18장 공정 제어](/ko/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
 
 ## 계측의 흔한 함정
@@ -122,5 +132,3 @@ description: "제16장 계측과 검사: 팹의 눈"
 
 - Alain C. Diebold 편, 『Handbook of Silicon Semiconductor Metrology』
 - Michael Quirk, Julian Serda, 『Semiconductor Manufacturing Technology』 계측과 검사에 관한 장
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/4-yield-and-quality/16-metrology/README.md" />

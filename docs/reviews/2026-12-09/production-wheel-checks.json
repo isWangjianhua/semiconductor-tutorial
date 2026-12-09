@@ -1,0 +1,114 @@
+[
+  {
+    "width": 1440,
+    "route": "course/2-process-modules/09-cmp/",
+    "before": {
+      "scrollY": 2981,
+      "remaining": 90,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    },
+    "bottom": {
+      "scrollY": 3071,
+      "remaining": 0,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    },
+    "after": {
+      "scrollY": 3071,
+      "remaining": 0,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    }
+  },
+  {
+    "width": 1440,
+    "route": "course/0-before-you-start/",
+    "before": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    },
+    "bottom": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    },
+    "after": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 64,
+      "toolsTop": 800,
+      "footer": false,
+      "overflow": false
+    }
+  },
+  {
+    "width": 390,
+    "route": "course/2-process-modules/09-cmp/",
+    "before": {
+      "scrollY": 4649,
+      "remaining": 90,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    },
+    "bottom": {
+      "scrollY": 4739,
+      "remaining": 0,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    },
+    "after": {
+      "scrollY": 4739,
+      "remaining": 0,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    }
+  },
+  {
+    "width": 390,
+    "route": "course/0-before-you-start/",
+    "before": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    },
+    "bottom": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    },
+    "after": {
+      "scrollY": 0,
+      "remaining": 0,
+      "sidebarTop": 0,
+      "toolsTop": 0,
+      "footer": false,
+      "overflow": false
+    }
+  }
+]

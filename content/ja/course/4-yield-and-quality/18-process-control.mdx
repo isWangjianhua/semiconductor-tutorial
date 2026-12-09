@@ -5,13 +5,15 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 
 # 第 18 章　プロセス制御：データでプロセスを安定させる
 
-<BookNote kind="journey" title={"ウェーハの現在地"}>
+<Callout type="default">
+
+**ウェーハの現在地**
 
 - 前の工程：計測と検査で大量のデータが得られた
 - **この章：そのデータを使ってプロセスを安定させる**
 - 次の工程：データに異常が出たとき、工場はどう対応するか
 
-</BookNote>
+</Callout>
 
 
 ## 毎回少しずつ違う
@@ -30,14 +32,16 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 
 車の運転にたとえると、規格限界は道路の端で、はみ出せば事故になります。管理限界は車線の白線で、白線を踏んだらすぐにハンドルを修正すべきで、道路から落ちそうになるまで待つ必要はありません。
 
-<BookNote kind="term" title={"用語｜OOC と OOS（Out of Control / Out of Spec）"}>
+<Callout type="info">
+
+**用語｜OOC と OOS（Out of Control / Out of Spec）**
 
 - **定義**：OOC はデータが管理限界を外れたこと、つまりプロセスの異常のサイン。OOS はデータが規格限界を外れたこと、つまり製品が要求を満たしていないこと。
 - **現場での使い方**：「この点は OOC だから、OCAP に従ってまず装置を確認して」「OOS なら MRB で処置を決める」。
 - **関連用語**：管理限界、規格限界、OCAP、SPC
 - **よくある混同**：OOC は製品が不合格という意味ではないが、プロセスが悪くなりつつあるかもしれないので対処が必要である。OOS は製品そのものがすでに不合格である。
 
-</BookNote>
+</Callout>
 
 
 ## SPC：データを管理図にする
@@ -78,16 +82,20 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 - **R2R**（Run-to-Run）：前のロットの測定結果をもとに、次のロットのレシピを自動で微調整する。たとえば線幅が太めなら次のロットの露光量を調整し、パッドの摩耗で研磨が遅くなれば研磨時間を延ばす。シャワーの湯がぬるいと感じたら、お湯の蛇口を少し開けるようなもの。
 - **FDC**（Fault Detection and Classification）：処理中に、装置のセンサーデータ（圧力、温度、パワー、ガス流量など）をリアルタイムで監視する。波形がおかしければすぐに警報を出し、計測より前に問題を止めることさえできる。車のダッシュボードの警告灯のようなもの。
 
-<BookNote kind="term" title={"用語｜R2R と FDC"}>
+<Callout type="info">
+
+**用語｜R2R と FDC**
 
 - **定義**：R2R は、測定結果をもとに次のロットのプロセス条件を自動調整する制御方法。FDC は、装置のセンサーデータをリアルタイムで監視して異常を検出するシステム。どちらも APC（先進プロセス制御）に含まれる。
 - **現場での使い方**：「この数ロット、R2R がずっとプラス側に補正してる」「FDC が RF パワーの異常を捉えて、装置が自動停止した」。
 - **関連用語**：APC、SPC、センサーデータ、レシピ
 - **よくある混同**：R2R は「ロットとロットの間」の調整で、測定結果に基づく。FDC は「処理中」の監視で、装置のセンサーデータに基づく。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜白線を踏んだら直す。はみ出すまで待たない"}>
+<Callout type="default">
+
+**ノウハウ｜白線を踏んだら直す。はみ出すまで待たない**
 
 - **状況**：ある測定点が管理限界を外れたが、規格内には収まっている。
 - **やり方**：あらかじめ決めた手順に従い、すぐに装置とプロセスを確認する。「製品はまだ合格だから」と無視しない。
@@ -95,9 +103,11 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 - **やらないとどうなる**：本当に規格を外れたときには、すでに多くのロットが影響を受けているかもしれない。
 - **関連する章**：[第 19 章 異常処置と変更管理](/ja/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜自動補正は問題を隠すことがある"}>
+<Callout type="default">
+
+**ノウハウ｜自動補正は問題を隠すことがある**
 
 - **状況**：R2R システムが測定結果を目標付近に保ち続けていて、すべてが正常に見える。
 - **やり方**：測定結果だけでなく、R2R の「補正量」そのものも監視する。たとえば露光量がどんどん大きく補正されていないか。
@@ -105,7 +115,7 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 - **やらないとどうなる**：補正の余地を使い切って補えなくなったとき、長く積み重なった問題が一気に噴き出す。
 - **関連する章**：[第 16 章 計測と検査](/ja/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## この章のポイント
@@ -121,5 +131,3 @@ description: "第 18 章　プロセス制御：データでプロセスを安�
 
 - Douglas C. Montgomery『Introduction to Statistical Quality Control』
 - Gary S. May、Costas J. Spanos『Fundamentals of Semiconductor Manufacturing and Process Control』
-
-<ChapterAttribution lang="ja" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ja/4-yield-and-quality/18-process-control/README.md" />

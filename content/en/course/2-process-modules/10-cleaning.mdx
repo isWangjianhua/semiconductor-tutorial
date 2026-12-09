@@ -5,13 +5,15 @@ description: "Chapter 10: Cleaning and Contamination Control — The Invisible E
 
 # Chapter 10: Cleaning and Contamination Control — The Invisible Enemy
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: almost any process step
 - **This chapter: cleaning, removing contamination from the wafer surface**
 - Next stop: the next process step
 
-</BookNote>
+</Callout>
 
 
 ## The invisible enemy
@@ -44,14 +46,16 @@ The classic cleaning method is the **RCA clean**. It was developed in the 1960s,
 | DHF | Dilute hydrofluoric acid | Removes thin oxide |
 | SPM | Sulfuric acid, hydrogen peroxide | Removes organics and photoresist |
 
-<BookNote kind="term" title={"Term | RCA clean (RCA 清洗)"}>
+<Callout type="info">
+
+**Term | RCA clean (RCA 清洗)**
 
 - **Definition**: The standard wafer cleaning sequence built around SC1 and SC2.
 - **On the floor**: "Run an RCA clean before the furnace."
 - **Related terms**: SC1, SC2, DHF, pre-furnace clean
 - **Common confusion**: RCA is the name of the laboratory that first published the method, not a chemical.
 
-</BookNote>
+</Callout>
 
 There are two main types of cleaning tools:
 
@@ -67,14 +71,16 @@ The water used for cleaning is **ultrapure water**, with almost no ions, particl
 
 A freshly cleaned wafer surface is extremely clean, but that state does not last long. The surface slowly grows a native oxide and picks up contaminants from the air. So after cleaning, the wafer must move on to the next step within a set time.
 
-<BookNote kind="term" title={"Term | Q-time (Queue time, 等待時間限制)"}>
+<Callout type="info">
+
+**Term | Q-time (Queue time, 等待時間限制)**
 
 - **Definition**: The maximum time a wafer may wait between two process steps.
 - **On the floor**: "This lot's Q-time is almost up, run it first." "Q-time expired, it needs a re-clean."
 - **Related terms**: hold, rework, dispatching
 - **Common confusion**: Q-time is not how long the process itself takes. It is how long the wafer may wait between two steps. It is not limited to cleaning either; for example, there is also a Q-time limit between copper CMP and the cap layer deposition that follows.
 
-</BookNote>
+</Callout>
 
 The factory system automatically tracks the Q-time of every lot. Lots close to their limit get priority in dispatching; lots that exceed the limit are automatically held, and an engineer decides whether to re-clean them or handle them another way.
 
@@ -83,7 +89,9 @@ The factory system automatically tracks the Q-time of every lot. Lots close to t
 
 Copper diffuses through silicon extremely fast. Even a little copper reaching the area where the transistors are causes leakage or outright failure. That is why the tools, wafer carriers, and even tweezers and gloves used for copper processes are kept strictly separate from the front end.
 
-<BookNote kind="practice" title={"Know-how | Anything that has touched copper can never go back to the front end"}>
+<Callout type="default">
+
+**Know-how | Anything that has touched copper can never go back to the front end**
 
 - **Situation**: The wafer enters the metal wiring process and starts touching copper.
 - **Practice**: The fab assigns tools and wafer carriers to contamination classes, often marked by color or labels. The system also checks whether the class of the carrier matches the class of the tool, and blocks the wafer from entering the tool if it does not.
@@ -91,9 +99,11 @@ Copper diffuses through silicon extremely fast. Even a little copper reaching th
 - **If you skip it**: Copper contamination spreads across a large number of wafers, transistors leak, yield drops sharply, and the source is very hard to trace.
 - **Related chapters**: [Chapter 11: Metallization](/en/course/2-process-modules/11-metallization/), [Chapter 24: How Systems Run the Fab](/en/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | The back of the wafer must be clean too"}>
+<Callout type="default">
+
+**Know-how | The back of the wafer must be clean too**
 
 - **Situation**: A particle sticks to the back of a wafer.
 - **Practice**: Cleaning and inspection cannot focus only on the front. Particles and contamination on the back must be controlled as well.
@@ -101,7 +111,7 @@ Copper diffuses through silicon extremely fast. Even a little copper reaching th
 - **If you skip it**: Defocus defects keep appearing in the same spot, and one tool may contaminate many lots.
 - **Related chapters**: [Chapter 5: Lithography](/en/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -128,5 +138,3 @@ Copper diffuses through silicon extremely fast. Even a little copper reaching th
 
 - Karen A. Reinhardt and Werner Kern (eds.), *Handbook of Silicon Wafer Cleaning Technology*
 - Peter Van Zant, *Microchip Fabrication*, chapters on contamination control
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/2-process-modules/10-cleaning/README.md" />

@@ -1,0 +1,72 @@
+[
+  {
+    "lang": "zh-CN",
+    "licenses": [
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      },
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "lang": "zh-TW",
+    "licenses": [
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      },
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "licenses": [
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      },
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "lang": "ja",
+    "licenses": [
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      },
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "lang": "ko",
+    "licenses": [
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      },
+      {
+        "href": "https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE",
+        "external": true
+      }
+    ],
+    "errors": []
+  }
+]

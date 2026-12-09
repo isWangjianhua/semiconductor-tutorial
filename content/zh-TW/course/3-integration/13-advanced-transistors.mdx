@@ -5,13 +5,15 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 
 # 第 13 章　先進電晶體結構：從平面到立體
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：走完一條平面電晶體的 CMOS 流程
 - **本章：電晶體結構如何從平面走向立體**
 - 下一站：看記憶體的製程
 
-</BookNote>
+</Callout>
 
 
 ## 平面電晶體的極限
@@ -37,14 +39,16 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 
 
 
-<BookNote kind="term" title={"名詞｜FinFET（鰭式場效電晶體）"}>
+<Callout type="info">
+
+**名詞｜FinFET（鰭式場效電晶體）**
 
 - **定義**：通道做成垂直鰭狀、閘極從三面包覆通道的電晶體結構。
 - **現場用法**：「這個元件用了三根 Fin。」
 - **相關名詞**：Fin、多重曝光、GAA
 - **常見混淆**：FinFET 的名稱來自形狀像魚鰭，和材料無關。
 
-</BookNote>
+</Callout>
 
 
 ## GAA：閘極完全包住通道
@@ -59,14 +63,16 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 
 奈米片的寬度可以調整，所以設計者不再像 FinFET 一樣只能選擇鰭的數量。
 
-<BookNote kind="term" title={"名詞｜GAA 與奈米片（Gate-All-Around / Nanosheet）"}>
+<Callout type="info">
+
+**名詞｜GAA 與奈米片（Gate-All-Around / Nanosheet）**
 
 - **定義**：GAA 是閘極完全包住通道的電晶體結構；奈米片是目前最主流的 GAA 做法，通道是幾片水平堆疊的薄片。
 - **現場用法**：「這一代改成 GAA，Sheet 疊了三層。」
 - **相關名詞**：矽鍺、通道釋放、內側間隔物
 - **常見混淆**：GAA 是概念，奈米片是實現方式之一。還有奈米線等其他形式，名稱經常被混用。
 
-</BookNote>
+</Callout>
 
 
 ## 背面供電：把電源線搬到背面
@@ -86,7 +92,9 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 
 再往下走，產業正在研究把 NMOS 和 PMOS 上下疊在一起的結構，以及用新材料作為通道。
 
-<BookNote kind="practice" title={"Know-how｜先做一個假的，再換成真的"}>
+<Callout type="default">
+
+**Know-how｜先做一個假的，再換成真的**
 
 - **情境**：新人常常疑惑，為什麼很多材料鋪上去之後又被挖掉。
 - **做法**：先進製程大量使用**犧牲層**：例如先做假閘極再換成金屬閘極、先長矽鍺再把它挖掉，以及多重曝光中先做出、之後再移除的輔助圖形。
@@ -94,9 +102,11 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 - **沒做會怎樣**：很多先進結構根本做不出來。理解這個思維，就比較容易看懂複雜的製程流程。
 - **相關章節**：[第 5 章 微影](/zh-TW/course/2-process-modules/05-lithography/)、[第 14 章 記憶體製程](/zh-TW/course/3-integration/14-memory/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜結構越立體，量測越困難"}>
+<Callout type="default">
+
+**Know-how｜結構越立體，量測越困難**
 
 - **情境**：GAA 的通道藏在閘極裡面，從上方根本看不到。
 - **做法**：改用光學模型推算立體結構的尺寸，並定期把晶圓切開，用電子顯微鏡觀察剖面。
@@ -104,7 +114,7 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 - **沒做會怎樣**：結構異常無法在製程中被即時發現，要等到電性測試才知道。
 - **相關章節**：[第 16 章 量測與檢測](/zh-TW/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -120,5 +130,3 @@ description: "第 13 章　先進電晶體結構：從平面到立體"
 
 - IEEE IRDS（International Roadmap for Devices and Systems），More Moore 章節
 - IEEE IEDM（International Electron Devices Meeting）歷年論文
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/3-integration/13-advanced-transistors/README.md" />

@@ -5,13 +5,15 @@ description: "Chapter 23: Final Test and Reliability — Making Sure Chips Last 
 
 # Chapter 23: Final Test and Reliability — Making Sure Chips Last for Years
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: packaging is finished
 - **This chapter: final test and reliability, making sure the chips work now and keep working for years**
 - Next stop: shipment into products
 
-</BookNote>
+</Callout>
 
 
 ## Why test again after packaging
@@ -28,14 +30,16 @@ In final test, a **handler** places packaged chips into test sockets, and a test
 
 Some products also go through **system-level test** (SLT), in which the chip is placed in an environment close to a real product and runs actual software.
 
-<BookNote kind="term" title={"Term | FT (Final Test, 最終測試)"}>
+<Callout type="info">
+
+**Term | FT (Final Test, 最終測試)**
 
 - **Definition**: Functional and electrical testing of a chip after packaging and before shipment.
 - **On the floor**: "This lot lost quite a few units at the FT hot test."
 - **Related terms**: CP, handler, binning, SLT
 - **Common confusion**: CP tests dies on the wafer, while FT tests packaged chips. Their test items and purposes are not exactly the same.
 
-</BookNote>
+</Callout>
 
 
 ## Burn-in: weeding out weak chips early
@@ -50,14 +54,16 @@ How a chip's failure rate changes over time is often described by a curve shaped
 
 
 
-<BookNote kind="term" title={"Term | Bathtub curve (浴缸曲線)"}>
+<Callout type="info">
+
+**Term | Bathtub curve (浴缸曲線)**
 
 - **Definition**: A curve describing how a product's failure rate changes over time, high at both ends and low in the middle, shaped like a bathtub.
 - **On the floor**: "Burn-in is about burning off the left side of the bathtub."
 - **Related terms**: burn-in, early failure, wear-out, reliability
 - **Common confusion**: Burn-in can only screen out early failures. It cannot make chips last longer, and it cannot fix wear-out problems caused by the design or the process.
 
-</BookNote>
+</Callout>
 
 
 ## Reliability: how long it lasts
@@ -89,7 +95,9 @@ A chip ages because the materials and structures built during manufacturing are 
 
 These mechanisms are closely tied to earlier chapters. For the quality of the wiring, see [Chapter 11](/en/course/2-process-modules/11-metallization/); for the gate insulator, see [Chapter 13](/en/course/3-integration/13-advanced-transistors/).
 
-<BookNote kind="practice" title={"Know-how | Reliability is a matter of statistics"}>
+<Callout type="default">
+
+**Know-how | Reliability is a matter of statistics**
 
 - **Situation**: A customer asks, "Will this chip fail?"
 - **Practice**: Describe reliability as a failure rate. A common unit is the **FIT**, the number of failures per billion device-hours.
@@ -97,9 +105,11 @@ These mechanisms are closely tied to earlier chapters. For the quality of the wi
 - **If you skip it**: You cannot discuss quality with customers in a shared language, and you cannot estimate how many failures will occur after the product is on the market.
 - **Related chapters**: [Chapter 18: Process Control](/en/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Automotive chips face stricter requirements"}>
+<Callout type="default">
+
+**Know-how | Automotive chips face stricter requirements**
 
 - **Situation**: The same process is used to make both consumer chips and automotive chips.
 - **Practice**: Automotive chips use stricter qualification standards and more screening tests, and they must handle a wider operating temperature range and a longer lifetime. The goal is "zero defects."
@@ -107,7 +117,7 @@ These mechanisms are closely tied to earlier chapters. For the quality of the wi
 - **If you skip it**: A chip failing in a car costs far more than in a consumer product and can lead to large-scale recalls.
 - **Related chapters**: [Chapter 15: What Does "3 nm" Really Mean?](/en/course/3-integration/15-process-nodes/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -124,5 +134,3 @@ These mechanisms are closely tied to earlier chapters. For the quality of the wi
 - J. W. McPherson, *Reliability Physics and Engineering: Time-To-Failure Modeling*
 - JEDEC, JESD47, *Stress-Test-Driven Qualification of Integrated Circuits*
 - Automotive Electronics Council, AEC-Q100
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/5-backend/23-final-test-and-reliability/README.md" />

@@ -5,13 +5,15 @@ description: "第 25 章　工艺如何影响固件：给软件与固件工程�
 
 # 第 25 章　工艺如何影响固件：给软件与固件工程师的硬件真相
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：芯片出货，装进了产品里
 - **本章：芯片开始工作后，工艺如何影响固件和软件**
 - 下一站：旅程结束，附录有术语总表与延伸阅读
 
-</BookNote>
+</Callout>
 
 
 ## 软件看不见的硬件真相
@@ -27,14 +29,16 @@ description: "第 25 章　工艺如何影响固件：给软件与固件工程�
 
 温度越高，漏电越快。所以在高温环境下，刷新的频率通常要提高。刷新期间存储器无法正常存取，也会消耗电力，所以刷新是 DRAM 性能和功耗的固定成本。
 
-<BookNote kind="term" title={"名词｜刷新（Refresh）"}>
+<Callout type="info">
+
+**名词｜刷新（Refresh）**
 
 - **定义**：定期读出 DRAM 中的数据再写回，补充电容流失的电荷，避免数据消失。
 - **现场用法**：「高温时刷新频率加倍，带宽会掉一些。」
 - **相关名词**：DRAM、电容、数据保存时间、存储器控制器
 - **常见混淆**：刷新是由存储器控制器和 DRAM 在后台自动进行的，不是操作系统或应用程序在做，但固件会设定相关的参数。
 
-</BookNote>
+</Callout>
 
 
 ## Row Hammer：存储单元靠得太近
@@ -48,14 +52,16 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 
 即使芯片完全正常，数据也可能偶尔出错。例如封装材料中微量的放射性物质，或来自宇宙射线的粒子，都可能打翻一个比特，这种错误称为**软错误**。再加上工艺变异造成的体质较弱的单元，错误是无法完全避免的。
 
-<BookNote kind="term" title={"名词｜ECC（Error Correction Code，纠错码）"}>
+<Callout type="info">
+
+**名词｜ECC（Error Correction Code，纠错码）**
 
 - **定义**：在数据中加入额外的校验位，让系统能检测并更正少量的比特错误。
 - **现场用法**：「这台服务器的存储器一定要开 ECC。」
 - **相关名词**：软错误、比特翻转、奇偶校验
 - **常见混淆**：ECC 有能力上限，只能更正一定数量的错误，错误太多时只能检测、无法更正。新一代 DRAM 芯片内部的 ECC，和系统层级的 ECC 也是两件不同的事。
 
-</BookNote>
+</Callout>
 
 
 ## NAND Flash 的脾气
@@ -78,7 +84,9 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 
 有些芯片会在测试时，把每颗芯片的特性或校正值写进芯片内的熔丝，固件开机时读取这些数据，为每颗芯片设定最适合的电压和频率。芯片的温度和长期老化，也让固件需要做温度保护，并在规格中保留安全裕量。
 
-<BookNote kind="practice" title={"Know-how｜固件里的「魔术数字」常常来自工艺"}>
+<Callout type="default">
+
+**Know-how｜固件里的「魔术数字」常常来自工艺**
 
 - **情境**：固件代码里有一些看不出道理的时序参数、电压值或等待时间。
 - **做法**：修改之前，先找出这些数字的来源，例如芯片规格书、特性测量报告或厂商的建议值。
@@ -86,7 +94,7 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 - **没做会怎样**：在实验室的几片样品上看起来没问题，量产后却在某些芯片、某些温度下出现难以重现的错误。
 - **相关章节**：[第 23 章 最终测试与可靠性](/zh-CN/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
 
 ## Errata 与芯片改版
@@ -95,7 +103,9 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 
 真正修正问题，则需要推出新版本的芯片，版本通常称为 **Stepping**。常见的命名惯例是：字母改变（例如 A 改成 B）代表底层的晶体管也有修改，需要重做大部分掩模版；数字改变（例如 A0 改成 A1）代表只修改上层的金属导线。实际规则依各公司而定。
 
-<BookNote kind="practice" title={"Know-how｜只改金属层，修正又快又省"}>
+<Callout type="default">
+
+**Know-how｜只改金属层，修正又快又省**
 
 - **情境**：芯片发现一个设计错误，需要尽快推出修正版。
 - **做法**：设计时预先在芯片各处埋入一些备用的逻辑门。发现错误后，只要修改上层几道金属层的掩模版，就能把这些备用逻辑门接进电路。工厂甚至可以先把一些晶圆停在金属层之前等待，修正版掩模版一到就继续生产。
@@ -103,7 +113,7 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 - **没做会怎样**：每一次修正都要从头重做，等待好几个月，成本也高出许多。
 - **相关章节**：[第 12 章 走一遍完整的 CMOS 流程](/zh-CN/course/3-integration/12-cmos-process-flow/)、[第 19 章 异常处理与工程变更](/zh-CN/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -120,5 +130,3 @@ DRAM 的存储单元越做越密，相邻的单元之间也越容易互相干扰
 - Bruce Jacob、Spencer W. Ng、David T. Wang，《Memory Systems: Cache, DRAM, Disk》
 - Rino Micheloni、Luca Crippa、Alessia Marelli，《Inside NAND Flash Memories》
 - Yoongu Kim 等，〈Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors〉，ISCA 2014
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/6-beyond-the-fab/25-process-and-firmware/README.md" />

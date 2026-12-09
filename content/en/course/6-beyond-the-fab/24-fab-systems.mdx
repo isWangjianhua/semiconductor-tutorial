@@ -5,13 +5,15 @@ description: "Chapter 24: How Systems Run the Fab — Why a Wafer Never Takes a 
 
 # Chapter 24: How Systems Run the Fab — Why a Wafer Never Takes a Wrong Turn
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: we have followed the wafer through the whole journey
 - **This chapter: looking at the fab again, this time from the point of view of its systems**
 - Next stop: after the chips ship, how the process shapes firmware
 
-</BookNote>
+</Callout>
 
 
 ## A factory no one could keep in their head
@@ -33,14 +35,16 @@ No one could keep a factory like this in their head. In a modern fab, almost eve
 | Process control | SPC, FDC and R2R, which monitor and control process quality | The quality inspector |
 | Yield analysis | Combines process and test data to analyze yield | The detective |
 
-<BookNote kind="term" title={"Term | MES (Manufacturing Execution System, 製造執行系統)"}>
+<Callout type="info">
+
+**Term | MES (Manufacturing Execution System, 製造執行系統)**
 
 - **Definition**: The core system that manages the production floor. It records the location, status and history of every lot and controls whether wafers may move on to the next step.
 - **On the floor**: "This lot shows hold in the MES. Find out why first."
 - **Related terms**: track-in, track-out, route, hold, dispatching
 - **Common confusion**: The MES is not every system in the fab. It is the core, but tool connections, material handling, dispatching and process control are usually handled by other systems that work together with it.
 
-</BookNote>
+</Callout>
 
 
 ## What happens when a lot arrives at a tool
@@ -72,14 +76,16 @@ sequenceDiagram
     MES->>AMHS: Assign the next step and send the carrier
 ```
 
-<BookNote kind="term" title={"Term | Track-in and track-out (進站與出站)"}>
+<Callout type="info">
+
+**Term | Track-in and track-out (進站與出站)**
 
 - **Definition**: Track-in is the record in the system that a lot has started processing at a step. Track-out is the record that processing is finished, which also moves the lot on to its next step.
 - **On the floor**: "The tool went down right after this lot tracked in. Somebody needs to fix the records."
 - **Related terms**: MES, route, history
 - **Common confusion**: The status in the system must always match the physical wafers. If the system shows a lot as tracked out while the wafers are actually still being processed, the records and reality do not match. Taiwanese fabs call this 帳實不符 ("the books don't match reality"), and it must be fixed immediately.
 
-</BookNote>
+</Callout>
 
 Tools come from many different vendors around the world. So that systems can talk to every tool in the same way, the industry has defined common communication standards, the most widely used being **SECS/GEM**. It is like a common language between tools and systems.
 
@@ -96,7 +102,9 @@ Every check in step 2 above is an **interlock rule**. For example:
 
 Many of these checks used to be done by people. Now they are written as system rules and enforced automatically. People get tired and distracted, but the system checks every single time.
 
-<BookNote kind="practice" title={"Know-how | Behind every interlock rule, there is usually an incident"}>
+<Callout type="default">
+
+**Know-how | Behind every interlock rule, there is usually an incident**
 
 - **Situation**: A hot lot is rushing to ship, and someone wants to skip a system check "just this once."
 - **Practice**: Exceptions must go through a formal request and approval, be recorded, and be reviewed afterward to see whether the rule needs adjusting.
@@ -104,7 +112,7 @@ Many of these checks used to be done by people. Now they are written as system r
 - **If you skip it**: The same incident happens again, and because the rule was bypassed, it is also hard to trace afterward.
 - **Related chapters**: [Chapter 19: Handling Abnormalities and Engineering Changes](/en/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## History: the complete record of every wafer
@@ -127,7 +135,9 @@ A fab produces enormous amounts of data every day, including tool sensor data, m
 - **AI analysis**: Automatically recognizing wafer map patterns and finding the causes of yield loss.
 - **Automated dispatching**: Deciding the best production order automatically based on the real-time situation.
 
-<BookNote kind="practice" title={"Know-how | When the systems stop, the fab stops"}>
+<Callout type="default">
+
+**Know-how | When the systems stop, the fab stops**
 
 - **Situation**: The MES suddenly crashes.
 - **Practice**: Core systems run on redundant architectures, system changes are fully tested and released at the times of least impact, and the fab prepares contingency procedures for system outages in advance.
@@ -135,7 +145,7 @@ A fab produces enormous amounts of data every day, including tool sensor data, m
 - **If you skip it**: The whole fab stops, and lots that are waiting may exceed their Q-time and need rework or even be scrapped.
 - **Related chapters**: [Chapter 10: Cleaning and Contamination Control](/en/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -152,5 +162,3 @@ A fab produces enormous amounts of data every day, including tool sensor data, m
 - Heiko Meyer, Franz Fuchs and Klaus Thiel, *Manufacturing Execution Systems: Optimal Design, Planning, and Deployment*
 - Wallace J. Hopp and Mark L. Spearman, *Factory Physics*
 - SEMI standards for equipment communication (SECS/GEM)
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/6-beyond-the-fab/24-fab-systems/README.md" />

@@ -5,13 +5,15 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 
 # 第 16 章　测量与检测：工厂的眼睛
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：任何一个重要的工艺步骤完成之后
 - **本章：测量与检测，确认这一步做得对不对**
 - 下一站：合格就继续下一站，不合格就被挡下来处理
 
-</BookNote>
+</Callout>
 
 
 ## 工厂的眼睛
@@ -23,14 +25,16 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 
 ## 测量与检测不一样
 
-<BookNote kind="term" title={"名词｜测量与检测（Metrology / Inspection）"}>
+<Callout type="info">
+
+**名词｜测量与检测（Metrology / Inspection）**
 
 - **定义**：测量是测量具体的数值，例如膜厚、线宽；检测是在晶圆上寻找缺陷，例如微粒、刮伤、图形异常。
 - **现场用法**：「这站只有量膜厚，没有做缺陷扫描。」
 - **相关名词**：CD-SEM、膜厚测量、缺陷扫描、复检
 - **常见混淆**：现场常把两者都笼统地叫「测量」。但测量的结果是一组数字，检测的结果是一张标出缺陷位置的分布图，用途不同。
 
-</BookNote>
+</Callout>
 
 
 ## 常见的测量
@@ -57,14 +61,16 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 
 
 
-<BookNote kind="term" title={"名词｜缺陷（Defect）"}>
+<Callout type="info">
+
+**名词｜缺陷（Defect）**
 
 - **定义**：晶圆上任何不该出现的异常，例如微粒、刮伤、残留、图形变形或断裂。
 - **现场用法**：「这片的 Defect 数突然跳高，先 Hold 起来。」
 - **相关名词**：缺陷扫描、复检、Killer Defect、缺陷分布图
 - **常见混淆**：不是每个缺陷都会让芯片坏掉。会造成芯片失效的称为致命缺陷（Killer Defect），其他的则可能无伤大雅，见[第 17 章](/zh-CN/course/4-yield-and-quality/17-yield-analysis/)。
 
-</BookNote>
+</Callout>
 
 
 ## 抽样：不是每片都量
@@ -73,7 +79,9 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 
 稳定的工艺可以降低抽样比例；新产品、刚保养完的设备、最近出过问题的工艺，则会提高抽样比例。
 
-<BookNote kind="practice" title={"Know-how｜抽样是在风险和成本之间取舍"}>
+<Callout type="default">
+
+**Know-how｜抽样是在风险和成本之间取舍**
 
 - **情境**：要决定一个步骤多久量一次、每次量几片。
 - **做法**：依照工艺的稳定度和重要性订定抽样规则，并由系统自动执行，例如每几批抽一批、每批量哪几片。
@@ -81,14 +89,16 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 - **没做会怎样**：量太多会拖慢整座工厂；量太少则可能让异常的晶圆一路流到后面才被发现，影响的批数也更多。
 - **相关章节**：[第 19 章 异常处理与工程变更](/zh-CN/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 破坏性分析
 
 有些信息必须把晶圆切开才看得到，例如立体结构的剖面、每一层的厚度和形状。这时会用电子显微镜观察剖面。这种分析会破坏晶圆，所以主要用在工艺开发和失效分析，见[第 17 章](/zh-CN/course/4-yield-and-quality/17-yield-analysis/)。
 
-<BookNote kind="practice" title={"Know-how｜测量设备本身也要被管理"}>
+<Callout type="default">
+
+**Know-how｜测量设备本身也要被管理**
 
 - **情境**：两台测量设备量同一片晶圆，得到不一样的结果。
 - **做法**：测量设备要定期校正，确认同一台设备重复测量的一致性，也要让不同设备的结果互相匹配。
@@ -96,7 +106,7 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 - **没做会怎样**：好的晶圆被误判为不合格，或不合格的晶圆被放行；自动调整工艺的系统也会根据错误的数据「越调越歪」。
 - **相关章节**：[第 18 章 工艺控制](/zh-CN/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
 
 ## 测量常见的陷阱
@@ -122,5 +132,3 @@ description: "第 16 章　测量与检测：工厂的眼睛"
 
 - Alain C. Diebold 编，《Handbook of Silicon Semiconductor Metrology》
 - Michael Quirk、Julian Serda，《Semiconductor Manufacturing Technology》，测量与检测相关章节
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/4-yield-and-quality/16-metrology/README.md" />

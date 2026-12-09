@@ -5,13 +5,15 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 
 # 제10장 세정과 오염 관리: 보이지 않는 적
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 거의 모든 공정 단계
 - **이 장: 세정. 웨이퍼 표면의 오염을 없앤다**
 - 다음 단계: 다음 공정 단계
 
-</BookNote>
+</Callout>
 
 
 ## 보이지 않는 적
@@ -44,14 +46,16 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 | DHF | 묽은 불산 | 얇은 산화막 제거 |
 | SPM | 황산, 과산화수소 | 유기물과 감광액 제거 |
 
-<BookNote kind="term" title={"용어｜RCA 세정（RCA 清洗）"}>
+<Callout type="info">
+
+**용어｜RCA 세정（RCA 清洗）**
 
 - **정의**: SC1과 SC2를 중심으로 한 표준 웨이퍼 세정 순서.
 - **현장에서는**: "퍼니스 들어가기 전에 RCA 세정 한 번 돌려."
 - **관련 용어**: SC1, SC2, DHF, 퍼니스 전 세정
 - **흔한 혼동**: RCA는 이 방법을 처음 발표한 연구소의 이름이지, 화학약품이 아니다.
 
-</BookNote>
+</Callout>
 
 세정 장비는 크게 두 종류입니다.
 
@@ -67,14 +71,16 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 
 갓 세정한 웨이퍼 표면은 아주 깨끗하지만, 그 상태는 오래가지 않습니다. 표면에는 자연 산화막이 서서히 자라고 공기 중의 오염물이 붙습니다. 그래서 세정 후에는 정해진 시간 안에 다음 단계로 넘어가야 합니다.
 
-<BookNote kind="term" title={"용어｜Q-타임（Queue time, 等待時間限制）"}>
+<Callout type="info">
+
+**용어｜Q-타임（Queue time, 等待時間限制）**
 
 - **정의**: 두 공정 단계 사이에서 웨이퍼가 기다릴 수 있는 최대 시간.
 - **현장에서는**: "이 로트 Q-타임 거의 다 됐어. 먼저 돌려." "Q-타임 넘었어. 재세정해야 해."
 - **관련 용어**: 홀드, 리워크, 디스패칭
 - **흔한 혼동**: Q-타임은 공정 자체에 걸리는 시간이 아니라, 두 단계 사이에서 기다릴 수 있는 시간이다. 세정에만 있는 것도 아니다. 예를 들어 구리 CMP와 그 뒤의 캡층 증착 사이에도 Q-타임 제한이 있다.
 
-</BookNote>
+</Callout>
 
 공장 시스템은 로트마다 Q-타임을 자동으로 추적합니다. 한도에 가까운 로트는 디스패칭에서 우선권을 얻고, 한도를 넘은 로트는 자동으로 홀드되며, 엔지니어가 재세정할지 다른 방법으로 처리할지 결정합니다.
 
@@ -83,7 +89,9 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 
 구리는 실리콘 속에서 매우 빠르게 확산됩니다. 구리가 조금이라도 트랜지스터가 있는 영역에 닿으면 누설이 생기거나 아예 고장이 납니다. 그래서 구리 공정에 쓰는 장비, 웨이퍼 캐리어, 심지어 핀셋과 장갑까지 전공정과 엄격하게 분리합니다.
 
-<BookNote kind="practice" title={"노하우｜구리에 닿은 것은 다시는 전공정으로 돌아갈 수 없다"}>
+<Callout type="default">
+
+**노하우｜구리에 닿은 것은 다시는 전공정으로 돌아갈 수 없다**
 
 - **상황**: 웨이퍼가 금속 배선 공정에 들어가 구리와 닿기 시작한다.
 - **방법**: 팹은 장비와 웨이퍼 캐리어를 오염 등급으로 나누고, 흔히 색이나 라벨로 표시한다. 시스템은 캐리어의 등급과 장비의 등급이 맞는지 확인하고, 맞지 않으면 웨이퍼가 장비에 들어가지 못하게 막는다.
@@ -91,9 +99,11 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 - **안 하면 어떻게 되나**: 구리 오염이 많은 웨이퍼로 퍼져 트랜지스터가 누설되고 수율이 크게 떨어지며, 원인을 추적하기도 매우 어렵다.
 - **관련 장**: [제11장 금속 배선](/ko/course/2-process-modules/11-metallization/), [제24장 시스템이 팹을 운영하는 방법](/ko/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜웨이퍼 뒷면도 깨끗해야 한다"}>
+<Callout type="default">
+
+**노하우｜웨이퍼 뒷면도 깨끗해야 한다**
 
 - **상황**: 웨이퍼 뒷면에 입자가 붙었다.
 - **방법**: 세정과 검사는 앞면만 볼 수 없다. 뒷면의 입자와 오염도 관리해야 한다.
@@ -101,7 +111,7 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 - **안 하면 어떻게 되나**: 같은 위치에 디포커스 결함이 계속 나타나고, 장비 한 대가 많은 로트를 오염시킬 수 있다.
 - **관련 장**: [제5장 리소그래피](/ko/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## 흔한 문제
@@ -128,5 +138,3 @@ description: "제10장 세정과 오염 관리: 보이지 않는 적"
 
 - Karen A. Reinhardt, Werner Kern 편, 『Handbook of Silicon Wafer Cleaning Technology』
 - Peter Van Zant, 『Microchip Fabrication』 오염 관리에 관한 장
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/2-process-modules/10-cleaning/README.md" />

@@ -5,13 +5,15 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 
 # 第 8 章　離子佈植與熱處理：改變矽的電性
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：微影，光阻已經擋住不需要佈植的區域
 - **本章：離子佈植與退火，在指定區域加入雜質，改變電性**
 - 下一站：去除光阻、清洗
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼要佈植
@@ -40,14 +42,16 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 - **劑量**（Dose）：每單位面積打進多少個原子，決定摻雜的濃度。
 - **能量**（Energy）：離子的速度有多快，決定打得多深。
 
-<BookNote kind="term" title={"名詞｜劑量與能量（Dose / Energy）"}>
+<Callout type="info">
+
+**名詞｜劑量與能量（Dose / Energy）**
 
 - **定義**：劑量是單位面積植入的原子數量，能量是離子被加速的程度。
 - **現場用法**：「這道的劑量是 1E15」，意思是每平方公分植入 10 的 15 次方個原子。
 - **相關名詞**：佈植角度、片電阻、Vt 調整
 - **常見混淆**：能量越高是打得越深，不是打進越多原子。原子的數量由劑量決定。
 
-</BookNote>
+</Callout>
 
 矽的晶體裡有排列整齊的「隧道」。如果離子剛好沿著隧道方向射入，就會一路滑得太深，稱為**通道效應**。所以佈植時通常會讓晶圓稍微傾斜一個角度，避開這些隧道。
 
@@ -62,14 +66,16 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 - **快速熱退火**（RTA）：用強光在幾秒內把晶圓加熱到高溫。
 - **毫秒級退火**：用雷射或閃光燈，在極短的時間內只加熱晶圓表面。
 
-<BookNote kind="term" title={"名詞｜退火（Anneal）"}>
+<Callout type="info">
+
+**名詞｜退火（Anneal）**
 
 - **定義**：透過加熱修復晶格損傷，並讓雜質活化的製程。
 - **現場用法**：「佈植完還要過一道 RTA。」
 - **相關名詞**：活化、擴散、熱預算、RTA
 - **常見混淆**：退火不只會修復晶格，也會讓雜質往外擴散。溫度越高、時間越長，雜質跑得越遠，所以退火永遠是在「活化」和「擴散」之間取得平衡。
 
-</BookNote>
+</Callout>
 
 
 ## 熱預算：加熱是有額度的
@@ -80,7 +86,9 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 
 完成佈植和退火後，工廠通常會用控片量測**片電阻**（Sheet Resistance），確認摻雜的結果是否正確。
 
-<BookNote kind="practice" title={"Know-how｜佈植做錯，眼睛看不出來"}>
+<Callout type="default">
+
+**Know-how｜佈植做錯，眼睛看不出來**
 
 - **情境**：一片佈植錯誤的晶圓，外觀和正確的晶圓一模一樣。
 - **做法**：佈植機台的 Recipe 和參數受到特別嚴格的管控，系統會在開機前再次確認佈植的元素、劑量和能量，機台也會即時監測劑量。
@@ -88,9 +96,11 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 - **沒做會怎樣**：錯誤一路被帶到製程後段才發現，前面所有加工都白費，還可能已經影響了很多批晶圓。
 - **相關章節**：[第 20 章 晶圓測試](/zh-TW/course/5-backend/20-wafer-test/)、[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜高溫步驟要盡量排在前面"}>
+<Callout type="default">
+
+**Know-how｜高溫步驟要盡量排在前面**
 
 - **情境**：規劃一個產品的完整製程流程。
 - **做法**：需要高溫的步驟盡量安排在前面，越後面的步驟溫度越低；退火也盡量使用時間最短的方式。
@@ -98,7 +108,7 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 - **沒做會怎樣**：源極和汲極的摻雜擴散得太深、太寬，電晶體的漏電變大、Vt 偏移。
 - **相關章節**：[第 12 章 走一遍完整的 CMOS 流程](/zh-TW/course/3-integration/12-cmos-process-flow/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -125,5 +135,3 @@ description: "第 8 章　離子佈植與熱處理：改變矽的電性"
 
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，離子佈植與擴散章節
 - Peter Van Zant，《Microchip Fabrication》，摻雜相關章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/08-ion-implantation/README.md" />

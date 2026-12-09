@@ -5,13 +5,15 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 
 # 第 18 章　工艺控制：用数据让工艺保持稳定
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：测量与检测产生了大量数据
 - **本章：用这些数据让工艺保持稳定**
 - 下一站：当数据出现异常时，工厂如何处理
 
-</BookNote>
+</Callout>
 
 
 ## 每一次都会有一点不同
@@ -30,14 +32,16 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 
 可以用开车来比喻：规格界限是路的边缘，开出去就会出事；控制限是车道线，一压线就该修正方向，不必等到快掉出路面。
 
-<BookNote kind="term" title={"名词｜OOC 与 OOS（Out of Control / Out of Spec）"}>
+<Callout type="info">
+
+**名词｜OOC 与 OOS（Out of Control / Out of Spec）**
 
 - **定义**：OOC 是数据超出控制限，代表工艺出现异常信号；OOS 是数据超出规格界限，代表产品不符合要求。
 - **现场用法**：「这点 OOC 了，照 OCAP 先检查设备」「OOS 的话要开 MRB 判定」。
 - **相关名词**：控制限、规格界限、OCAP、SPC
 - **常见混淆**：OOC 不代表产品不合格，但代表工艺可能正在变坏，必须处理；OOS 则是产品本身已经不合格。
 
-</BookNote>
+</Callout>
 
 
 ## SPC：把数据画成控制图
@@ -78,16 +82,20 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 - **R2R**（Run-to-Run）：根据前几批的测量结果，自动微调下一批的 Recipe。例如线宽偏大，就自动调整下一批的曝光能量；抛光垫磨损让抛光变慢，就自动延长抛光时间。就像洗澡时感觉水温偏冷，就把热水转大一点。
 - **FDC**（Fault Detection and Classification）：在工艺进行时，实时监看设备传感器的数据，例如压力、温度、功率、气体流量。一旦曲线不正常，就立刻发出警报，甚至在测量之前就拦下问题。就像汽车仪表板上的警示灯。
 
-<BookNote kind="term" title={"名词｜R2R 与 FDC"}>
+<Callout type="info">
+
+**名词｜R2R 与 FDC**
 
 - **定义**：R2R 是根据测量结果自动调整下一批工艺参数的控制方法；FDC 是实时监控设备传感器数据、检测异常的系统。两者都属于先进工艺控制（APC）。
 - **现场用法**：「R2R 这几批一直往上补」「FDC 抓到 RF 功率异常，设备自动停了」。
 - **相关名词**：APC、SPC、传感器数据、Recipe
 - **常见混淆**：R2R 是「批与批之间」的调整，根据的是测量结果；FDC 是「工艺进行中」的监控，根据的是设备的传感器数据。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜压线就要修，不要等出界"}>
+<Callout type="default">
+
+**Know-how｜压线就要修，不要等出界**
 
 - **情境**：一个测量点超出控制限，但仍在规格以内。
 - **做法**：依照事先定好的处理步骤，立即检查设备和工艺，而不是因为「产品还合格」就忽略。
@@ -95,9 +103,11 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 - **没做会怎样**：等到真的超出规格时，可能已经有很多批晶圆受到影响。
 - **相关章节**：[第 19 章 异常处理与工程变更](/zh-CN/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜自动补偿会把问题藏起来"}>
+<Callout type="default">
+
+**Know-how｜自动补偿会把问题藏起来**
 
 - **情境**：R2R 系统让测量结果一直维持在目标附近，看起来一切正常。
 - **做法**：除了看测量结果，也要监控 R2R 的「调整量」本身，例如曝光能量是不是被越调越多。
@@ -105,7 +115,7 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 - **没做会怎样**：等到调整量用尽、补不回来时，问题才一次爆发，而且已经拖了很久。
 - **相关章节**：[第 16 章 测量与检测](/zh-CN/course/4-yield-and-quality/16-metrology/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -121,5 +131,3 @@ description: "第 18 章　工艺控制：用数据让工艺保持稳定"
 
 - Douglas C. Montgomery，《Introduction to Statistical Quality Control》
 - Gary S. May、Costas J. Spanos，《Fundamentals of Semiconductor Manufacturing and Process Control》
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/4-yield-and-quality/18-process-control/README.md" />

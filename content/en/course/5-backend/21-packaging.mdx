@@ -5,13 +5,15 @@ description: "Chapter 21: Packaging — Making the Chip Usable"
 
 # Chapter 21: Packaging — Making the Chip Usable
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: wafer test, we now know which dies are good
 - **This chapter: packaging, turning dies into chips that can be mounted on a circuit board**
 - Next stop: final test
 
-</BookNote>
+</Callout>
 
 
 ## Why chips need packages
@@ -39,14 +41,16 @@ A die freshly cut from the wafer is tiny and fragile, and its pads are far too s
 
 
 
-<BookNote kind="term" title={"Term | Wire bonding (打線接合)"}>
+<Callout type="info">
+
+**Term | Wire bonding (打線接合)**
 
 - **Definition**: A technique that connects the pads of a die to the package contacts with extremely fine metal wires. It is the most traditional and most common way to connect a die to its package.
 - **On the floor**: "This lot failed the wire pull test."
 - **Related terms**: bond pad, lead frame, flip chip
 - **Common confusion**: Wire bonding is an old technology, but it is still used in more packages than any other method, because it is cheap and mature.
 
-</BookNote>
+</Callout>
 
 
 ## Flip chip: turning the die over
@@ -57,14 +61,16 @@ Compared with wire bonding, flip chip has shorter connections, can place contact
 
 
 
-<BookNote kind="term" title={"Term | Flip chip (覆晶)"}>
+<Callout type="info">
+
+**Term | Flip chip (覆晶)**
 
 - **Definition**: A packaging method in which the die faces down and connects directly to the substrate through bumps.
 - **On the floor**: "This is a flip-chip package. Check the underfill for voids."
 - **Related terms**: bump, underfill, substrate, BGA
 - **Common confusion**: Bumps and solder balls are not the same. Bumps connect the die to the substrate, while solder balls sit on the bottom of the package and connect the package to the circuit board.
 
-</BookNote>
+</Callout>
 
 
 ## Common package types
@@ -75,7 +81,9 @@ Compared with wire bonding, flip chip has shorter connections, can place contact
 | BGA (ball grid array) | The whole bottom is covered with solder balls, giving many contacts | Processors, graphics chips |
 | Wafer-level packaging | Packaging is done directly on the wafer, and the package is about the size of the die | Small chips in phones |
 
-<BookNote kind="practice" title={"Know-how | Chips can \"get damp\" too"}>
+<Callout type="default">
+
+**Know-how | Chips can "get damp" too**
 
 - **Situation**: Packaged chips stored in ordinary air slowly absorb moisture into the package material.
 - **Practice**: Chips are classified by how sensitive they are to moisture and shipped vacuum-sealed in moisture barrier bags with desiccant. If they are not used within a set time after the bag is opened, they must be baked dry before soldering.
@@ -83,9 +91,11 @@ Compared with wire bonding, flip chip has shorter connections, can place contact
 - **If you skip it**: The package delaminates internally or even cracks open. This is vividly called the "popcorn effect."
 - **Related chapters**: [Chapter 23: Final Test and Reliability](/en/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Thinned wafers are extremely fragile"}>
+<Callout type="default">
+
+**Know-how | Thinned wafers are extremely fragile**
 
 - **Situation**: After backgrinding, a wafer may be only about a hundred micrometers thick or even thinner, and it bends like paper.
 - **Practice**: Before grinding, the front is covered with protective tape or bonded to a carrier wafer, and later handling uses dedicated mechanisms to support the wafer.
@@ -93,7 +103,7 @@ Compared with wire bonding, flip chip has shorter connections, can place contact
 - **If you skip it**: Wafers break, or develop microcracks invisible to the eye that cause chips to fail after some time in use.
 - **Related chapters**: [Chapter 22: Advanced Packaging](/en/course/5-backend/22-advanced-packaging/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -120,5 +130,3 @@ Compared with wire bonding, flip chip has shorter connections, can place contact
 
 - Rao R. Tummala, *Fundamentals of Microsystems Packaging*
 - Peter Van Zant, *Microchip Fabrication*, chapters on packaging
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/5-backend/21-packaging/README.md" />

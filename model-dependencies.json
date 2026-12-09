@@ -1,36 +1,7 @@
 {
   "schema_version": 1,
   "producer_project": "../models",
-  "consumers": [
-    {
-      "id": "cmp-lesson",
-      "chapter": "09-cmp",
-      "status": "legacy-unregistered-snapshot",
-      "producer_id": null,
-      "producer_version": null,
-      "files": [
-        {
-          "path": "components/cmp/engine/cmp-experience.js",
-          "sha256": "6aef5ce5921dc2b20bf6fd2735b3f8d93f6f05490b8cf2f5a33fd83e8a265779"
-        },
-        {
-          "path": "components/cmp/engine/cmp-process.js",
-          "sha256": "d4a46aea95345fedd8fb671d48f36a23a33c663fd4fc75bec07f345c1684c2a3"
-        },
-        {
-          "path": "components/cmp/lesson.jsx",
-          "sha256": "09877d99da02a47ae368acaecc5de0a6c3cc946f8307d877c9aa5b3de027a8b2"
-        }
-      ],
-      "candidate": {
-        "producer_id": "cmp",
-        "version": "1.0.0",
-        "status": "ported-not-integrated",
-        "manifest": "../models/projects/cmp/project.json"
-      },
-      "note": "最新母版及双尺度观察尚未适配到教程；升级后重新核对五语讲解与API。"
-    }
-  ],
+  "consumers": [],
   "publication_target": "github-pages",
-  "static_export_status": "ready-ai-hidden"
+  "static_export_status": "text-only-ai-hidden"
 }

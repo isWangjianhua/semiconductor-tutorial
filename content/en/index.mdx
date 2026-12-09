@@ -6,7 +6,6 @@ title: "Introduction to Semiconductor Manufacturing"
 
 Follow one wafer on its journey from sand to chip
 
-
 ## What this book is about
 
 A fingernail-sized chip holds billions of transistors. Every one of them is built on a thin silicon wafer through hundreds to more than a thousand process steps over several months.
@@ -19,6 +18,7 @@ The book skips heavy physics and equations and focuses on three things:
 - **Terminology**: the English and Chinese names, and how people in a fab actually use these words.
 - **Know-how**: the things textbooks rarely mention but everyone on the fab floor runs into.
 
+
 ## Who it is for
 
 - Readers with a science or engineering background who want to know how chips are made, such as software, firmware and electrical engineers and students.
@@ -26,44 +26,6 @@ The book skips heavy physics and equations and focuses on three things:
 - People already in the industry who know their own area well and want to see the whole picture.
 
 No background in semiconductor physics or chemistry is needed. High-school science is enough.
-
-## Three helpers in every chapter
-
-| Marker | What it shows |
-|---|---|
-| 📍 Where the wafer is | Which stop of the journey the wafer has reached, and what comes before and after |
-| 📖 Term box | Definition, how the term is used in the fab, related terms, and what it is often confused with |
-| 🔧 Know-how box | What the fab actually does, why, and what goes wrong if you skip it |
-
-Here is a know-how box from Chapter 5, Lithography:
-
-<BookNote kind="practice" title={"Know-how | Lithography is the last chance to start over"}>
-
-- **Situation**: Inspection finds that the pattern size or alignment is out of spec.
-- **Practice**: Strip off all the photoresist and coat and expose the wafer again. This is called **rework**.
-- **Why**: At this point the wafer has only gained a layer of photoresist. The material underneath has not been touched.
-- **If you skip it**: Once the wafer goes through etching, the wrong pattern is permanently carved into the material, and the wafer may have to be scrapped.
-
-</BookNote>
-
-
-## Map of the book
-
-```mermaid
-flowchart LR
-    S["Sand"] --> W["Blank wafer<br>Ch. 3"]
-    subgraph FAB["The fab (Ch. 4–19)"]
-        M["Process modules<br>Ch. 4–11"] --> Q["Metrology and control<br>Ch. 16–19"]
-        Q -- "next layer" --> M
-    end
-    W --> M
-    Q --> T["Wafer test<br>Ch. 20"]
-    T --> P["Packaging<br>Ch. 21–22"]
-    P --> F["Final test<br>Ch. 23"]
-    F --> C["Chips shipped"]
-```
-
-Inside the fab, the wafer goes around the same loop again and again: deposit a material, pattern it with lithography, etch or implant, clean, and measure. Each loop builds one more layer. Chapters 12 to 15 connect these modules into a complete flow, and Chapters 24 and 25 look at the whole journey again from the point of view of factory systems and firmware.
 
 
 ## Contents
@@ -148,30 +110,3 @@ Reading in order gives you the full picture, but you can also start with the pat
 | 💻 Software and firmware engineers | Chapters 0, 2, 12, 14, 15, 23, 24 and 25 |
 | 🏭 Joining the industry | The whole book in order, with extra attention to Chapters 1, 4, 12 and 16–19 and Appendix B |
 | 📦 Interested in packaging and test | Chapters 0, 12 and 20–23 |
-
-
-## Contributing
-
-This is an open project, and help is always welcome:
-
-- **Found a mistake?** Open an [issue](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/../../issues) with the "Erratum" template.
-- **Want to add content or figures?** Read the [contributing guide](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/CONTRIBUTING.md) and the [style guide](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/STYLE_GUIDE.md).
-- **Want to translate the book into another language?** Read the [translation guide](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/TRANSLATIONS.md).
-
-If this book helps you, please give it a ⭐ star so that more people can find it.
-
-
-## Disclaimer
-
-- This book is based on public information and general industry knowledge. It contains no confidential information, process parameters or internal procedures of any company.
-- It is not affiliated with any semiconductor company, and it uses only generic technical terms.
-- Most numbers are orders of magnitude or approximate values. Actual values vary by process, product and company.
-- If you find anything wrong or out of date, please let us know by opening an issue.
-
-## License
-
-The text and images of this book are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/LICENSE) (CC BY-NC-SA 4.0). You may share, adapt and translate them for non-commercial purposes, as long as you give credit and share your work under the same license.
-
-The original text is written in Traditional Chinese. If the English and Chinese versions differ, the Chinese version is the reference.
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/README.md" />

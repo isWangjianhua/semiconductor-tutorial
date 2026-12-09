@@ -5,13 +5,15 @@ description: "第 11 章　金属化：把晶体管连起来"
 
 # 第 11 章　金属化：把晶体管连起来
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：晶体管已经做好，完整顺序见第 12 章
 - **本章：金属化，做出连接晶体管的金属导线**
 - 下一站：一层一层往上叠，最后铺上钝化层
 
-</BookNote>
+</Callout>
 
 
 ## 把数十亿个晶体管连起来
@@ -33,14 +35,16 @@ description: "第 11 章　金属化：把晶体管连起来"
 
 金属层与金属层之间的连接孔，则叫做**通孔**（Via）。
 
-<BookNote kind="term" title={"名词｜接触孔与通孔（Contact / Via）"}>
+<Callout type="info">
+
+**名词｜接触孔与通孔（Contact / Via）**
 
 - **定义**：接触孔连接晶体管和第一层金属；通孔连接上下两层金属。
 - **现场用法**：「这颗 Via 开不通」，意思是通孔没有接好，形成断路。
 - **相关名词**：钨塞、阻挡层、Via Chain
 - **常见混淆**：两者都是「填满金属的孔」，差别在连接的位置：接触孔在晶体管上方，通孔在金属层之间。
 
-</BookNote>
+</Callout>
 
 
 ## 从铝到铜
@@ -68,16 +72,20 @@ description: "第 11 章　金属化：把晶体管连起来"
 
 
 
-<BookNote kind="term" title={"名词｜大马士革工艺（Damascene）"}>
+<Callout type="info">
+
+**名词｜大马士革工艺（Damascene）**
 
 - **定义**：先在绝缘层挖出沟槽，填入金属，再用 CMP 磨掉多余部分的导线制作方法。
 - **现场用法**：「这几层是铜的双大马士革。」
 - **相关名词**：电镀、阻挡层、种子层、铜 CMP
 - **常见混淆**：铝导线是「先铺金属再刻蚀」，铜导线是「先挖沟再填金属」，两者顺序刚好相反。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜电镀铜要从底部往上填"}>
+<Callout type="default">
+
+**Know-how｜电镀铜要从底部往上填**
 
 - **情境**：要把又窄又深的沟槽完全填满铜。
 - **做法**：电镀液中会加入特殊的添加剂，让孔洞底部的铜长得比开口处快，由下往上填满。
@@ -85,7 +93,7 @@ description: "第 11 章　金属化：把晶体管连起来"
 - **没做会怎样**：导线内部留下空洞，电阻变高，长期使用时也更容易断线。
 - **相关章节**：[第 6 章 薄膜](/zh-CN/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## 低介电常数材料
@@ -102,7 +110,9 @@ description: "第 11 章　金属化：把晶体管连起来"
 - **电阻变高**：导线太细时，阻挡层占的比例变大，电子也更容易被散射，产业正在研究以其他金属制作最细的导线。
 - **电迁移**：电流长时间流过时，会把金属原子一点一点推走，最后形成空洞而断线，见[第 23 章](/zh-CN/course/5-backend/23-final-test-and-reliability/)。
 
-<BookNote kind="practice" title={"Know-how｜铜磨完之后不能放太久"}>
+<Callout type="default">
+
+**Know-how｜铜磨完之后不能放太久**
 
 - **情境**：铜 CMP 完成，晶圆表面的铜直接暴露在空气中。
 - **做法**：CMP 到铺上覆盖层之间设有 Q-Time 限制，超过时间要由工程师判断处理方式。
@@ -110,7 +120,7 @@ description: "第 11 章　金属化：把晶体管连起来"
 - **没做会怎样**：铜表面劣化，通孔的接触电阻变高，可靠性也会下降。
 - **相关章节**：[第 10 章 清洗与污染控制](/zh-CN/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 常见异常
@@ -137,5 +147,3 @@ description: "第 11 章　金属化：把晶体管连起来"
 
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，后段工艺章节
 - Hong Xiao，《Introduction to Semiconductor Manufacturing Technology》，金属化章节
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/2-process-modules/11-metallization/README.md" />

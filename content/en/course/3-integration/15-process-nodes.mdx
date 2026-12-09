@@ -5,13 +5,15 @@ description: "Chapter 15: What Does \"3 nm\" Really Mean? — Understanding Proc
 
 # Chapter 15: What Does "3 nm" Really Mean? — Understanding Process Nodes
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the structures of logic and memory chips
 - **This chapter: understanding the "X-nanometer process" you hear about in the news**
 - Next stop: the world of quality and yield
 
-</BookNote>
+</Callout>
 
 
 ## There is nothing 3 nm in "3 nm"
@@ -29,14 +31,16 @@ The industry habit was to shrink dimensions to about 0.7 times each generation. 
 
 Later, transistor structures became more and more complex, the real dimensions could not keep up with the names, and the two gradually came apart. Recently, some companies have also started naming new generations in angstroms (Å, 0.1 nm), which are likewise just generation labels.
 
-<BookNote kind="term" title={"Term | Process node (製程節點)"}>
+<Callout type="info">
+
+**Term | Process node (製程節點)**
 
 - **Definition**: The name of a generation of process technology, usually given in nanometers.
 - **On the floor**: "This product is moving from 7 nm to 5 nm."
 - **Related terms**: scaling, Moore's law, transistor density
 - **Common confusion**: A node name is a generation label, not the real size of any structure on the chip. It is also a different thing from the CD measured in lithography.
 
-</BookNote>
+</Callout>
 
 
 ## The dimensions that actually matter
@@ -50,14 +54,16 @@ To compare two processes, these numbers are more meaningful:
 
 
 
-<BookNote kind="term" title={"Term | Pitch (間距)"}>
+<Callout type="info">
+
+**Term | Pitch (間距)**
 
 - **Definition**: In a repeating pattern, the total width of one line plus one space.
 - **On the floor**: "The pitch on this layer is too tight to print in a single exposure."
 - **Related terms**: CPP, MMP, half pitch, CD
 - **Common confusion**: Pitch is line plus space, while CD usually refers only to the line itself. Half of the pitch is called the half pitch.
 
-</BookNote>
+</Callout>
 
 
 ## Why different companies' "nanometers" cannot be compared directly
@@ -73,7 +79,9 @@ Much of the recent scaling has come from **design-technology co-optimization** (
 
 The fab gives designers a package of data that includes the **design rules** they must follow and the electrical models of the transistors. This is called the **PDK** (process design kit). Designing according to the PDK ensures that the chip can actually be made and will behave as expected.
 
-<BookNote kind="practice" title={"Know-how | To compare processes, look at density and pitch, not the name"}>
+<Callout type="default">
+
+**Know-how | To compare processes, look at density and pitch, not the name**
 
 - **Situation**: A news story says one company's "N nm" beats another company's "M nm."
 - **Practice**: Compare transistor density, gate pitch, metal pitch, SRAM area, and performance and power under the same conditions.
@@ -81,14 +89,16 @@ The fab gives designers a package of data that includes the **design rules** the
 - **If you skip it**: You reach wrong conclusions, such as believing that the process with the smaller number must be denser or better.
 - **Related chapters**: [Chapter 13: Advanced Transistor Structures](/en/course/3-integration/13-advanced-transistors/)
 
-</BookNote>
+</Callout>
 
 
 ## Mature processes matter just as much
 
 The most advanced processes get the most attention, but a huge number of chips in the world still use **mature processes** of twenty-something nanometers and above, such as automotive electronics, power management, microcontrollers, sensors and display drivers.
 
-<BookNote kind="practice" title={"Know-how | Not every chip needs the most advanced process"}>
+<Callout type="default">
+
+**Know-how | Not every chip needs the most advanced process**
 
 - **Situation**: A new product has to choose which process generation to use.
 - **Practice**: Choose based on performance needs, cost, volume, and any analog or high-voltage requirements, rather than always chasing the newest generation.
@@ -96,7 +106,7 @@ The most advanced processes get the most attention, but a huge number of chips i
 - **If you skip it**: The product costs too much to compete, or fails to meet its analog, voltage and reliability requirements.
 - **Related chapters**: [Chapter 23: Final Test and Reliability](/en/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -112,5 +122,3 @@ The most advanced processes get the most attention, but a huge number of chips i
 
 - IEEE IRDS (International Roadmap for Devices and Systems), More Moore chapter
 - WikiChip pages on technology nodes
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/3-integration/15-process-nodes/README.md" />

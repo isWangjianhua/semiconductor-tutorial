@@ -5,13 +5,15 @@ description: "第 21 章　封裝：讓晶片能被使用"
 
 # 第 21 章　封裝：讓晶片能被使用
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：晶圓測試，已經知道哪些晶粒是好的
 - **本章：封裝，把晶粒變成可以裝到電路板上的晶片**
 - 下一站：最終測試
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼要封裝
@@ -39,14 +41,16 @@ description: "第 21 章　封裝：讓晶片能被使用"
 
 
 
-<BookNote kind="term" title={"名詞｜打線接合（Wire Bonding）"}>
+<Callout type="info">
+
+**名詞｜打線接合（Wire Bonding）**
 
 - **定義**：用極細的金屬線連接晶粒焊墊與封裝接點的技術，是最傳統、最普遍的封裝連接方式。
 - **現場用法**：「這批打線的拉力測試沒過。」
 - **相關名詞**：焊墊、導線架、覆晶
 - **常見混淆**：打線雖然是傳統技術，但至今仍是數量最多的封裝方式，因為成本低、技術成熟。
 
-</BookNote>
+</Callout>
 
 
 ## 覆晶：把晶片翻過來
@@ -57,14 +61,16 @@ description: "第 21 章　封裝：讓晶片能被使用"
 
 
 
-<BookNote kind="term" title={"名詞｜覆晶（Flip Chip）"}>
+<Callout type="info">
+
+**名詞｜覆晶（Flip Chip）**
 
 - **定義**：把晶粒正面朝下，透過凸塊直接與基板連接的封裝方式。
 - **現場用法**：「這顆是覆晶封裝，要確認底部填充有沒有空洞。」
 - **相關名詞**：凸塊（Bump）、底部填充、基板、BGA
 - **常見混淆**：凸塊和錫球不一樣。凸塊連接晶粒和基板，錫球則在封裝的底部，連接封裝和電路板。
 
-</BookNote>
+</Callout>
 
 
 ## 常見的封裝形式
@@ -75,7 +81,9 @@ description: "第 21 章　封裝：讓晶片能被使用"
 | BGA（球柵陣列） | 底部整面布滿錫球，接點多 | 處理器、繪圖晶片 |
 | 晶圓級封裝 | 直接在晶圓上完成封裝，尺寸接近晶粒本身 | 手機中的小型晶片 |
 
-<BookNote kind="practice" title={"Know-how｜晶片也會「受潮」"}>
+<Callout type="default">
+
+**Know-how｜晶片也會「受潮」**
 
 - **情境**：封裝好的晶片放在一般環境中，封裝材料會慢慢吸收空氣中的水氣。
 - **做法**：晶片依照對濕氣的敏感程度分級，出貨時用防潮袋加乾燥劑真空包裝。拆封後超過規定時間沒用完，焊接前要先烘烤除濕。
@@ -83,9 +91,11 @@ description: "第 21 章　封裝：讓晶片能被使用"
 - **沒做會怎樣**：封裝內部脫層甚至爆裂，這種現象被形象地稱為「爆米花效應」。
 - **相關章節**：[第 23 章 最終測試與可靠度](/zh-TW/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜磨薄的晶圓非常脆弱"}>
+<Callout type="default">
+
+**Know-how｜磨薄的晶圓非常脆弱**
 
 - **情境**：晶圓經過晶背研磨後，可能只剩一百微米左右甚至更薄，像紙一樣會彎曲。
 - **做法**：研磨前先在正面貼上保護膠膜或接合到承載晶圓上，之後的搬運也使用專用的機構支撐。
@@ -93,7 +103,7 @@ description: "第 21 章　封裝：讓晶片能被使用"
 - **沒做會怎樣**：晶圓破片，或是產生肉眼看不見的微小裂痕，等到晶片使用一段時間後才失效。
 - **相關章節**：[第 22 章 先進封裝](/zh-TW/course/5-backend/22-advanced-packaging/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -120,5 +130,3 @@ description: "第 21 章　封裝：讓晶片能被使用"
 
 - Rao R. Tummala，《Fundamentals of Microsystems Packaging》
 - Peter Van Zant，《Microchip Fabrication》，封裝相關章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/5-backend/21-packaging/README.md" />

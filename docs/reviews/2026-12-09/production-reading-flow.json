@@ -1,0 +1,191 @@
+[
+  {
+    "title": "第 0 部　开始之前",
+    "path": "/semiconductor-tutorial/zh-CN/course/0-before-you-start/",
+    "next": "/semiconductor-tutorial/zh-CN/course/0-before-you-start/00-overview/"
+  },
+  {
+    "title": "第 0 章　半导体制造全景：一颗芯片的一生",
+    "path": "/semiconductor-tutorial/zh-CN/course/0-before-you-start/00-overview/",
+    "next": "/semiconductor-tutorial/zh-CN/course/0-before-you-start/01-how-a-fab-works/"
+  },
+  {
+    "title": "第 1 章　晶圆厂如何运行：洁净室、自动搬运、设备与人",
+    "path": "/semiconductor-tutorial/zh-CN/course/0-before-you-start/01-how-a-fab-works/",
+    "next": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/"
+  },
+  {
+    "title": "第 1 部　基础",
+    "path": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/",
+    "next": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/02-transistor-basics/"
+  },
+  {
+    "title": "第 2 章　从物理到晶体管：认识我们要制造的东西",
+    "path": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/02-transistor-basics/",
+    "next": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/03-sand-to-wafer/"
+  },
+  {
+    "title": "第 3 章　从沙子到晶圆：一切的起点",
+    "path": "/semiconductor-tutorial/zh-CN/course/1-fundamentals/03-sand-to-wafer/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/"
+  },
+  {
+    "title": "第 2 部　工艺模块",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/04-fab-modules/"
+  },
+  {
+    "title": "第 4 章　晶圆厂的七个 Module：谁负责哪一段工艺",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/04-fab-modules/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/05-lithography/"
+  },
+  {
+    "title": "第 5 章　光刻：把电路图「印」到晶圆上",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/05-lithography/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/06-thin-films/"
+  },
+  {
+    "title": "第 6 章　薄膜：一层一层铺上材料",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/06-thin-films/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/07-etching/"
+  },
+  {
+    "title": "第 7 章　刻蚀：照着图形把材料挖掉",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/07-etching/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/08-ion-implantation/"
+  },
+  {
+    "title": "第 8 章　离子注入与热处理：改变硅的电学特性",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/08-ion-implantation/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/09-cmp/"
+  },
+  {
+    "title": "第 9 章　CMP：把晶圆磨平",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/09-cmp/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/10-cleaning/"
+  },
+  {
+    "title": "第 10 章　清洗与污染控制：看不见的敌人",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/10-cleaning/",
+    "next": "/semiconductor-tutorial/zh-CN/course/2-process-modules/11-metallization/"
+  },
+  {
+    "title": "第 11 章　金属化：把晶体管连起来",
+    "path": "/semiconductor-tutorial/zh-CN/course/2-process-modules/11-metallization/",
+    "next": "/semiconductor-tutorial/zh-CN/course/3-integration/"
+  },
+  {
+    "title": "第 3 部　工艺集成",
+    "path": "/semiconductor-tutorial/zh-CN/course/3-integration/",
+    "next": "/semiconductor-tutorial/zh-CN/course/3-integration/12-cmos-process-flow/"
+  },
+  {
+    "title": "第 12 章　走一遍完整的 CMOS 流程：把模块串起来",
+    "path": "/semiconductor-tutorial/zh-CN/course/3-integration/12-cmos-process-flow/",
+    "next": "/semiconductor-tutorial/zh-CN/course/3-integration/13-advanced-transistors/"
+  },
+  {
+    "title": "第 13 章　先进晶体管结构：从平面到立体",
+    "path": "/semiconductor-tutorial/zh-CN/course/3-integration/13-advanced-transistors/",
+    "next": "/semiconductor-tutorial/zh-CN/course/3-integration/14-memory/"
+  },
+  {
+    "title": "第 14 章　存储器工艺：DRAM、3D NAND 与 HBM",
+    "path": "/semiconductor-tutorial/zh-CN/course/3-integration/14-memory/",
+    "next": "/semiconductor-tutorial/zh-CN/course/3-integration/15-process-nodes/"
+  },
+  {
+    "title": "第 15 章　「几纳米」是什么意思：读懂工艺节点",
+    "path": "/semiconductor-tutorial/zh-CN/course/3-integration/15-process-nodes/",
+    "next": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/"
+  },
+  {
+    "title": "第 4 部　质量与良率",
+    "path": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/",
+    "next": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/16-metrology/"
+  },
+  {
+    "title": "第 16 章　测量与检测：工厂的眼睛",
+    "path": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/16-metrology/",
+    "next": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/17-yield-analysis/"
+  },
+  {
+    "title": "第 17 章　良率与失效分析：找出芯片坏掉的原因",
+    "path": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/17-yield-analysis/",
+    "next": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/18-process-control/"
+  },
+  {
+    "title": "第 18 章　工艺控制：用数据让工艺保持稳定",
+    "path": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/18-process-control/",
+    "next": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/19-abnormality-handling/"
+  },
+  {
+    "title": "第 19 章　异常处理与工程变更：出事时工厂怎么反应",
+    "path": "/semiconductor-tutorial/zh-CN/course/4-yield-and-quality/19-abnormality-handling/",
+    "next": "/semiconductor-tutorial/zh-CN/course/5-backend/"
+  },
+  {
+    "title": "第 5 部　后段：测试与封装",
+    "path": "/semiconductor-tutorial/zh-CN/course/5-backend/",
+    "next": "/semiconductor-tutorial/zh-CN/course/5-backend/20-wafer-test/"
+  },
+  {
+    "title": "第 20 章　晶圆测试：WAT 与 CP",
+    "path": "/semiconductor-tutorial/zh-CN/course/5-backend/20-wafer-test/",
+    "next": "/semiconductor-tutorial/zh-CN/course/5-backend/21-packaging/"
+  },
+  {
+    "title": "第 21 章　封装：让芯片能被使用",
+    "path": "/semiconductor-tutorial/zh-CN/course/5-backend/21-packaging/",
+    "next": "/semiconductor-tutorial/zh-CN/course/5-backend/22-advanced-packaging/"
+  },
+  {
+    "title": "第 22 章　先进封装：把多颗芯片集成在一起",
+    "path": "/semiconductor-tutorial/zh-CN/course/5-backend/22-advanced-packaging/",
+    "next": "/semiconductor-tutorial/zh-CN/course/5-backend/23-final-test-and-reliability/"
+  },
+  {
+    "title": "第 23 章　最终测试与可靠性：确保芯片能用很多年",
+    "path": "/semiconductor-tutorial/zh-CN/course/5-backend/23-final-test-and-reliability/",
+    "next": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/"
+  },
+  {
+    "title": "第 6 部　走出晶圆厂",
+    "path": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/",
+    "next": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/24-fab-systems/"
+  },
+  {
+    "title": "第 24 章　工厂如何被系统管理：一片晶圆为什么不会走错路",
+    "path": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/24-fab-systems/",
+    "next": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/25-process-and-firmware/"
+  },
+  {
+    "title": "第 25 章　工艺如何影响固件：给软件与固件工程师的硬件真相",
+    "path": "/semiconductor-tutorial/zh-CN/course/6-beyond-the-fab/25-process-and-firmware/",
+    "next": "/semiconductor-tutorial/zh-CN/appendix/"
+  },
+  {
+    "title": "附录",
+    "path": "/semiconductor-tutorial/zh-CN/appendix/",
+    "next": "/semiconductor-tutorial/zh-CN/appendix/glossary/"
+  },
+  {
+    "title": "附录 A　术语总表",
+    "path": "/semiconductor-tutorial/zh-CN/appendix/glossary/",
+    "next": "/semiconductor-tutorial/zh-CN/appendix/fab-jargon/"
+  },
+  {
+    "title": "附录 B　现场行话",
+    "path": "/semiconductor-tutorial/zh-CN/appendix/fab-jargon/",
+    "next": "/semiconductor-tutorial/zh-CN/appendix/further-reading/"
+  },
+  {
+    "title": "附录 C　延伸阅读",
+    "path": "/semiconductor-tutorial/zh-CN/appendix/further-reading/",
+    "next": "/semiconductor-tutorial/zh-CN/about/"
+  },
+  {
+    "title": "关于原书与本站",
+    "path": "/semiconductor-tutorial/zh-CN/about/"
+  }
+]

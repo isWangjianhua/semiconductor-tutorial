@@ -5,13 +5,15 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 
 # 제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 엮기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 공정 모듈을 하나씩 알아보았다
 - **이 장: 모듈들을 하나의 완전한 CMOS 흐름으로 잇는다**
 - 다음 단계: 트랜지스터가 평면에서 입체로 바뀐 과정을 본다
 
-</BookNote>
+</Callout>
 
 
 ## 부품에서 움직이는 기계로
@@ -29,14 +31,16 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 
 리소그래피 한 번에 마스크 한 장을 쓰며, 이를 **마스크 레이어**라고 합니다. 전체 흐름은 목적에 따라 FEOL, MOL, BEOL의 세 큰 단계로 나눌 수 있습니다.
 
-<BookNote kind="term" title={"용어｜FEOL, MOL, BEOL（前段、中段、後段製程）"}>
+<Callout type="info">
+
+**용어｜FEOL, MOL, BEOL（前段、中段、後段製程）**
 
 - **정의**: FEOL(Front End of Line)은 트랜지스터를 만들고, MOL(Middle of Line)은 트랜지스터를 위의 배선과 잇고, BEOL(Back End of Line)은 다층 금속 배선을 만든다.
 - **현장에서는**: "이건 BEOL 문제야. FEOL과는 상관없어."
 - **관련 용어**: 전공정, 후공정, 콘택, 금속층
 - **흔한 혼동**: 세 단계를 나누는 경계는 팹마다 조금씩 다르며, MOL을 FEOL이나 BEOL에 포함하기도 한다. 또 여기서 말하는 '프런트 엔드'와 '백 엔드'는 모두 팹 안에서 일어나는 일로, 패키징과 테스트를 가리키는 '후공정'과는 다르다. [제0장](/ko/course/0-before-you-start/00-overview/)을 참고하자.
 
-</BookNote>
+</Callout>
 
 
 ## 1단계: FEOL, 트랜지스터 만들기
@@ -51,14 +55,16 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 
 
 
-<BookNote kind="term" title={"용어｜STI（Shallow Trench Isolation, 淺溝槽隔離）"}>
+<Callout type="info">
+
+**용어｜STI（Shallow Trench Isolation, 淺溝槽隔離）**
 
 - **정의**: 트랜지스터 사이에 얕은 트렌치를 식각하고 절연 재료로 채워 소자를 분리하는 구조.
 - **현장에서는**: "STI 깊이가 약간 얕다." "STI CMP 후에 남은 질화막 두께 확인해."
 - **관련 용어**: 활성 영역, CMP, 소자 분리
 - **흔한 혼동**: STI는 보통 흐름에서 가장 먼저 만드는 구조 중 하나다. 전기는 통하지 않지만, 그 모양이 트랜지스터의 특성과 누설에 영향을 준다.
 
-</BookNote>
+</Callout>
 
 ### 현대의 게이트는 어떻게 만드나
 
@@ -87,7 +93,9 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 
 단순한 CMOS 공정에는 마스크가 20장 정도 필요합니다. 멀티 패터닝을 쓰는 가장 앞선 공정은 수십 장 이상이 필요할 수 있습니다. 한 층이 늘 때마다 '증착, 리소그래피, 식각, 세정, 계측'을 한 번 더 해야 하므로 비용과 사이클 타임이 늘어납니다.
 
-<BookNote kind="practice" title={"노하우｜효율은 '마스크 레이어당 일수'로 비교한다"}>
+<Callout type="default">
+
+**노하우｜효율은 '마스크 레이어당 일수'로 비교한다**
 
 - **상황**: 마스크 수가 다른 두 제품 중 어느 쪽이 더 효율적으로 생산되고 있는지 비교하고 싶다.
 - **방법**: 사이클 타임을 마스크 레이어 수로 나눠 레이어당 평균 일수를 구한다. 업계는 팹 효율을 비교할 때 이 지표를 자주 쓴다. 일반적인 값은 레이어당 대략 1～2일이며, 낮을수록 좋다.
@@ -95,9 +103,11 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 - **안 하면 어떻게 되나**: 총 일수만 보면, 레이어가 많은 제품이 덜 효율적으로 만들어지고 있다고 잘못 판단하게 된다.
 - **관련 장**: [제1장 팹은 어떻게 돌아가는가](/ko/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜웨이퍼는 같은 장비로 여러 번 돌아온다"}>
+<Callout type="default">
+
+**노하우｜웨이퍼는 같은 장비로 여러 번 돌아온다**
 
 - **상황**: 전체 흐름에서 웨이퍼는 리소그래피 구역으로 수십 번 돌아온다.
 - **방법**: 디스패칭은 각 로트가 흐름의 어디쯤에 있는지 고려해야 하고, 가장 바쁜 장비(보통 리소그래피)가 놀지 않게 해야 한다.
@@ -105,7 +115,7 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 - **안 하면 어떻게 되나**: 병목 장비 앞에 웨이퍼가 쌓이고, 팹 전체의 사이클 타임이 길어진다.
 - **관련 장**: [제24장 시스템이 팹을 운영하는 방법](/ko/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -121,5 +131,3 @@ description: "제12장 CMOS 공정 흐름 한눈에 보기: 모듈을 하나로 
 
 - James D. Plummer, Michael D. Deal, Peter B. Griffin, 『Silicon VLSI Technology』 제2장(완전한 CMOS 흐름)
 - Michael Quirk, Julian Serda, 『Semiconductor Manufacturing Technology』 공정 통합에 관한 장
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/3-integration/12-cmos-process-flow/README.md" />

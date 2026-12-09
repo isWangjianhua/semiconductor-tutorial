@@ -5,13 +5,15 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 
 # 第 23 章　最終テストと信頼性：長年使えることを確かめる
 
-<BookNote kind="journey" title={"ウェーハの現在地"}>
+<Callout type="default">
+
+**ウェーハの現在地**
 
 - 前の工程：パッケージングが終わった
 - **この章：最終テストと信頼性。チップが今使えて、この先何年も使えることを確かめる**
 - 次の工程：出荷され、製品に組み込まれる
 
-</BookNote>
+</Callout>
 
 
 ## なぜパッケージ後にもう一度テストするのか
@@ -28,14 +30,16 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 
 製品によっては **システムレベルテスト**（SLT）も行います。実際の製品に近い環境にチップを入れ、本物のソフトウェアを動かしてテストするものです。
 
-<BookNote kind="term" title={"用語｜FT（Final Test、最終テスト、最終測試）"}>
+<Callout type="info">
+
+**用語｜FT（Final Test、最終テスト、最終測試）**
 
 - **定義**：チップのパッケージングが終わってから出荷までに行う、機能と電気特性のテスト。
 - **現場での使い方**：「このロットは FT の高温テストでけっこう落ちた」。
 - **関連用語**：CP、ハンドラー、選別、SLT
 - **よくある混同**：CP はウェーハ上でダイをテストし、FT はパッケージ済みのチップをテストする。テスト項目も目的も完全には同じではない。
 
-</BookNote>
+</Callout>
 
 
 ## バーンイン：体質の弱いチップを早めにふるい落とす
@@ -50,14 +54,16 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 
 
 
-<BookNote kind="term" title={"用語｜バスタブ曲線（浴缸曲線）"}>
+<Callout type="info">
+
+**用語｜バスタブ曲線（浴缸曲線）**
 
 - **定義**：製品の故障率が時間とともにどう変わるかを表す曲線。両端が高く真ん中が低い、浴槽のような形をしている。
 - **現場での使い方**：「バーンインは、バスタブの左側を先に焼き切っておくためのもの」。
 - **関連用語**：バーンイン、初期故障、摩耗、信頼性
 - **よくある混同**：バーンインがふるい落とせるのは初期故障だけで、チップを長持ちさせることはできない。設計やプロセスに起因する摩耗の問題も解決できない。
 
-</BookNote>
+</Callout>
 
 
 ## 信頼性：どれだけ長く使えるか
@@ -89,7 +95,9 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 
 これらのメカニズムは、これまでの章と深く関係しています。配線の品質は[第 11 章](/ja/course/2-process-modules/11-metallization/)、ゲート絶縁膜は[第 13 章](/ja/course/3-integration/13-advanced-transistors/)を参照してください。
 
-<BookNote kind="practice" title={"ノウハウ｜信頼性は統計の問題である"}>
+<Callout type="default">
+
+**ノウハウ｜信頼性は統計の問題である**
 
 - **状況**：顧客に「このチップは壊れますか」と聞かれた。
 - **やり方**：信頼性を故障率で表す。よく使われる単位は **FIT** で、10 億デバイス時間あたりに何回故障が起きるかを表す。
@@ -97,9 +105,11 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 - **やらないとどうなる**：顧客と同じ言葉で品質を議論できず、製品が市場に出たあとにどれだけ故障が起きるかも見積もれない。
 - **関連する章**：[第 18 章 プロセス制御](/ja/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"ノウハウ｜車載チップの要求はもっと厳しい"}>
+<Callout type="default">
+
+**ノウハウ｜車載チップの要求はもっと厳しい**
 
 - **状況**：同じプロセスで、民生用チップと車載用チップの両方を作る。
 - **やり方**：車載用チップには、より厳しい認定基準とより多くのスクリーニング試験を適用し、より広い動作温度範囲とより長い寿命も求める。目標は「ゼロ不良」である。
@@ -107,7 +117,7 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 - **やらないとどうなる**：チップが車の中で故障すると、その代償は民生品よりはるかに大きく、大規模なリコールにつながることもある。
 - **関連する章**：[第 15 章 「何ナノ」とは何か](/ja/course/3-integration/15-process-nodes/)
 
-</BookNote>
+</Callout>
 
 
 ## この章のポイント
@@ -124,5 +134,3 @@ description: "第 23 章　最終テストと信頼性：長年使えること�
 - J. W. McPherson『Reliability Physics and Engineering: Time-To-Failure Modeling』
 - JEDEC、JESD47『Stress-Test-Driven Qualification of Integrated Circuits』
 - Automotive Electronics Council、AEC-Q100
-
-<ChapterAttribution lang="ja" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ja/5-backend/23-final-test-and-reliability/README.md" />

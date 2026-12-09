@@ -5,13 +5,15 @@ description: "Chapter 7: Etching — Carving Out the Pattern"
 
 # Chapter 7: Etching — Carving Out the Pattern
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: lithography, the photoresist now carries the circuit pattern
 - **This chapter: etching, removing the material underneath according to the resist pattern**
 - Next stop: strip the resist, clean, and then measure
 
-</BookNote>
+</Callout>
 
 
 ## What etching does
@@ -29,14 +31,16 @@ Imagine sticking a cut-out stencil onto a sheet of glass and sandblasting it. Wh
 
 
 
-<BookNote kind="term" title={"Term | Isotropic and anisotropic (等向與非等向)"}>
+<Callout type="info">
+
+**Term | Isotropic and anisotropic (等向與非等向)**
 
 - **Definition**: Isotropic etching proceeds at the same speed in all directions. Anisotropic etching proceeds mainly in one direction, usually downward.
 - **On the floor**: "This step has to be anisotropic. We need vertical sidewalls."
 - **Related terms**: dry etch, wet etch, undercut, profile
 - **Common confusion**: Dry etching is not always anisotropic. Some dry etches are deliberately tuned to be isotropic to remove material from the side. The result depends on the process conditions.
 
-</BookNote>
+</Callout>
 
 
 ## Plasma: the etching tool
@@ -54,14 +58,16 @@ The reactive fragments in the plasma react chemically with the material, while t
 - **Profile**: Whether the sidewalls are straight or bow inward or outward.
 - **CD change**: How much the line width changes after etching compared with after lithography.
 
-<BookNote kind="term" title={"Term | Selectivity (選擇比)"}>
+<Callout type="info">
+
+**Term | Selectivity (選擇比)**
 
 - **Definition**: The ratio between the etch rate of the target material and the etch rate of another material. The higher the selectivity, the better the etch removes only what you want.
 - **On the floor**: "Selectivity to nitride isn't high enough. We punched through the stop layer."
 - **Related terms**: etch stop layer, over etch, resist consumption
 - **Common confusion**: Always say "selectivity to what." Selectivity to the photoresist and selectivity to the layer underneath are two different numbers.
 
-</BookNote>
+</Callout>
 
 
 ## How to know when to stop
@@ -82,7 +88,9 @@ Unlike lithography, etching usually cannot be redone if it goes wrong, because t
 
 Products such as memory need extremely deep and narrow holes, with depths dozens of times their width. The deeper the hole, the harder it is for ions to reach the bottom. The etch slows down, and the hole may bend, twist, or become wider in the middle. This is one of the hardest processes today. See [Chapter 14](/en/course/3-integration/14-memory/).
 
-<BookNote kind="practice" title={"Know-how | A freshly cleaned chamber needs \"seasoning\" first"}>
+<Callout type="default">
+
+**Know-how | A freshly cleaned chamber needs "seasoning" first**
 
 - **Situation**: An etch chamber has just been maintained, and its inner walls are spotless.
 - **Practice**: Run some dummy wafers first so that a stable layer of deposits coats the chamber walls, and only then start running product. This step is called **seasoning**.
@@ -90,9 +98,11 @@ Products such as memory need extremely deep and narrow holes, with depths dozens
 - **If you skip it**: The first few lots after maintenance etch differently, which can push line width or depth out of spec.
 - **Related chapters**: [Chapter 1: How a Fab Works](/en/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | On the same tool, different chambers must be matched"}>
+<Callout type="default">
+
+**Know-how | On the same tool, different chambers must be matched**
 
 - **Situation**: An etch tool usually has several chambers, and the wafers of one lot are spread across them.
 - **Practice**: Engineers regularly compare the results of each chamber and keep them as close as possible. The system also records which chamber processed each wafer.
@@ -100,7 +110,7 @@ Products such as memory need extremely deep and narrow holes, with depths dozens
 - **If you skip it**: A few wafers in a lot perform noticeably worse, and nobody can find out why. With chamber records, you can see that "all the problems came from the same chamber."
 - **Related chapters**: [Chapter 17: Yield and Failure Analysis](/en/course/4-yield-and-quality/17-yield-analysis/)
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -127,5 +137,3 @@ Products such as memory need extremely deep and narrow holes, with depths dozens
 
 - Peter Van Zant, *Microchip Fabrication*, chapters on etching
 - James D. Plummer, Michael D. Deal and Peter B. Griffin, *Silicon VLSI Technology*, chapter on etching
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/2-process-modules/07-etching/README.md" />

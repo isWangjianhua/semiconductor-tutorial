@@ -5,13 +5,15 @@ description: "第 24 章　工厂如何被系统管理：一片晶圆为什么�
 
 # 第 24 章　工厂如何被系统管理：一片晶圆为什么不会走错路
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：跟着晶圆走完了整趟旅程
 - **本章：从系统的角度重新看一次工厂**
 - 下一站：芯片出货后，工艺如何影响固件
 
-</BookNote>
+</Callout>
 
 
 ## 一座不可能靠人记住的工厂
@@ -33,14 +35,16 @@ description: "第 24 章　工厂如何被系统管理：一片晶圆为什么�
 | 工艺控制系统 | SPC、FDC、R2R，监控与控制工艺质量 | 质量控制员 |
 | 良率分析系统 | 集成工艺和测试数据，分析良率 | 侦探 |
 
-<BookNote kind="term" title={"名词｜MES（Manufacturing Execution System，制造执行系统）"}>
+<Callout type="info">
+
+**名词｜MES（Manufacturing Execution System，制造执行系统）**
 
 - **定义**：管理生产现场的核心系统，记录每批晶圆的位置、状态与历程，并控制晶圆能不能进入下一个步骤。
 - **现场用法**：「MES 上这批显示 Hold，要先查原因。」
 - **相关名词**：Track-in、Track-out、Route、Hold、派工
 - **常见混淆**：MES 不等于工厂的所有系统。它是核心，但设备连接、搬运、派工、工艺控制通常由其他系统负责，彼此互相配合。
 
-</BookNote>
+</Callout>
 
 
 ## 一批晶圆到站时，发生了什么事
@@ -72,14 +76,16 @@ sequenceDiagram
     MES->>AMHS: 指定下一站，送出晶圆盒
 ```
 
-<BookNote kind="term" title={"名词｜进站与出站（Track-in / Track-out）"}>
+<Callout type="info">
+
+**名词｜进站与出站（Track-in / Track-out）**
 
 - **定义**：进站是晶圆开始在某一站加工时，在系统上的登记；出站是完成加工后的登记，并把晶圆推进到下一个步骤。
 - **现场用法**：「这批进站之后设备就 Down 了，要处理一下帐。」
 - **相关名词**：MES、Route、履历
 - **常见混淆**：系统上的状态和实物晶圆必须一致。系统显示已出站、但晶圆其实还没做完，就是现场说的「账实不符」，必须立即处理。
 
-</BookNote>
+</Callout>
 
 设备来自世界各地不同的厂商，为了让系统能用同样的方式和每一台设备沟通，产业制定了共同的通信标准，最常见的是 **SECS/GEM**。它就像设备与系统之间的共同语言。
 
@@ -96,7 +102,9 @@ sequenceDiagram
 
 以前很多确认靠人工核对，现在则写成系统规则，由系统自动挡下。人会疲倦、会分心，但系统每一次都会检查。
 
-<BookNote kind="practice" title={"Know-how｜每一条防呆规则背后，通常都有一次事故"}>
+<Callout type="default">
+
+**Know-how｜每一条防呆规则背后，通常都有一次事故**
 
 - **情境**：急件赶着出货，有人希望暂时跳过某个系统检查。
 - **做法**：例外处理必须经过正式的申请和核准，并且留下记录，事后也要检讨规则是否需要调整。
@@ -104,7 +112,7 @@ sequenceDiagram
 - **没做会怎样**：同样的事故再次发生，而且因为规则被跳过，事后也很难追查。
 - **相关章节**：[第 19 章 异常处理与工程变更](/zh-CN/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 履历：每一片晶圆的完整记录
@@ -127,7 +135,9 @@ sequenceDiagram
 - **人工智能分析**：自动辨识晶圆图的形态、找出良率损失的原因。
 - **自动化派工**：根据实时状态，自动决定最佳的生产顺序。
 
-<BookNote kind="practice" title={"Know-how｜系统停摆，工厂就停摆"}>
+<Callout type="default">
+
+**Know-how｜系统停摆，工厂就停摆**
 
 - **情境**：MES 突然宕机。
 - **做法**：核心系统采用冗余备份架构，系统的修改要经过完整测试，并安排在影响最小的时段上线；工厂也会事先准备系统停摆时的应急程序。
@@ -135,7 +145,7 @@ sequenceDiagram
 - **没做会怎样**：整座工厂停线，正在等待的晶圆还可能因为超过 Q-Time 而需要返工或报废。
 - **相关章节**：[第 10 章 清洗与污染控制](/zh-CN/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -152,5 +162,3 @@ sequenceDiagram
 - Heiko Meyer、Franz Fuchs、Klaus Thiel，《Manufacturing Execution Systems: Optimal Design, Planning, and Deployment》
 - Wallace J. Hopp、Mark L. Spearman，《Factory Physics》
 - SEMI 的设备通信相关标准（SECS/GEM）
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/6-beyond-the-fab/24-fab-systems/README.md" />

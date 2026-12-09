@@ -5,13 +5,15 @@ description: "第 5 章　光刻：把电路图「印」到晶圆上"
 
 # 第 5 章　光刻：把电路图「印」到晶圆上
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：薄膜沉积，晶圆表面已经铺好一层材料
 - **本章：光刻，在这层材料上定义出电路图形**
 - 下一站：刻蚀，依照图形把材料挖出形状
 
-</BookNote>
+</Callout>
 
 
 ## 为什么光刻这么重要
@@ -28,14 +30,16 @@ description: "第 5 章　光刻：把电路图「印」到晶圆上"
 
 
 
-<BookNote kind="term" title={"名词｜光刻（Lithography）"}>
+<Callout type="info">
+
+**名词｜光刻（Lithography）**
 
 - **定义**：利用光把掩模版上的图形转移到晶圆光刻胶上的工艺。
 - **现场用法**：光刻区使用黄色照明，现场通常直接叫「黄光」，例如「这批卡在黄光」。
 - **相关名词**：掩模版、光刻胶、曝光机
 - **常见混淆**：光刻只负责「定义图形」，真正把材料挖掉的是下一站的刻蚀。
 
-</BookNote>
+</Callout>
 
 
 ## 光刻的三个主角
@@ -63,7 +67,9 @@ description: "第 5 章　光刻：把电路图「印」到晶圆上"
 
 
 
-<BookNote kind="practice" title={"Know-how｜光刻是「可以重来」的最后机会"}>
+<Callout type="default">
+
+**Know-how｜光刻是「可以重来」的最后机会**
 
 - **情境**：检查发现图形尺寸或对准不合格。
 - **做法**：把光刻胶全部去掉，重新涂布、曝光，这叫 **Rework**。
@@ -71,7 +77,7 @@ description: "第 5 章　光刻：把电路图「印」到晶圆上"
 - **没做会怎样**：一旦进入刻蚀，错误的图形就会永久刻进材料里，晶圆可能只能报废。所以工厂的系统会在检查不合格时自动挡下这批晶圆。
 - **相关章节**：[第 7 章 刻蚀](/zh-CN/course/2-process-modules/07-etching/)、[第 19 章 异常处理与工程变更](/zh-CN/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 怎么印得更小
@@ -96,14 +102,16 @@ description: "第 5 章　光刻：把电路图「印」到晶圆上"
 
 EUV 的波长只有 13.5 nm，可以印出极细的图形，但它非常难做：空气和玻璃都会吸收 EUV，所以整台机器的光路必须在真空中，而且不能用透镜，只能用特殊的反射镜。EUV 从研究到量产花了二十多年。
 
-<BookNote kind="term" title={"名词｜EUV（Extreme Ultraviolet，极紫外光光刻）"}>
+<Callout type="info">
+
+**名词｜EUV（Extreme Ultraviolet，极紫外光光刻）**
 
 - **定义**：使用 13.5 nm 波长光源的光刻技术，最先进工艺的关键层都依赖它。
 - **现场用法**：「这层是 EUV 层」代表这层图形最细、成本最高。
 - **相关名词**：DUV（深紫外光，指 248 nm 和 193 nm 的光源）、反射式掩模版
 - **常见混淆**：一个产品并不是每层都用 EUV，只有最关键的几层才用，其他层仍然用 DUV 以控制成本。
 
-</BookNote>
+</Callout>
 
 
 ## 对准：每一层都要对得刚好
@@ -112,14 +120,16 @@ EUV 的波长只有 13.5 nm，可以印出极细的图形，但它非常难做�
 
 在先进工艺中，层与层之间容许的对准误差只有几纳米，大约是几十个原子的宽度。
 
-<BookNote kind="term" title={"名词｜CD 与 Overlay"}>
+<Callout type="info">
+
+**名词｜CD 与 Overlay**
 
 - **定义**：CD（Critical Dimension，关键尺寸）是图形最需要控制的尺寸，例如线宽；Overlay 是这一层和前一层的对准误差。
 - **现场用法**：「CD 偏大 2 nm」「Overlay 往 X 方向偏」，这是光刻工程师最常讲的两个词。
 - **相关名词**：ADI、对准标记
 - **常见混淆**：CD 不等于工艺节点的「几纳米」，见[第 15 章](/zh-CN/course/3-integration/15-process-nodes/)。
 
-</BookNote>
+</Callout>
 
 
 ## 常见异常
@@ -131,7 +141,9 @@ EUV 的波长只有 13.5 nm，可以印出极细的图形，但它非常难做�
 | Overlay 超规 | 设备对准误差、晶圆变形 | 上下层接不上 |
 | 光刻胶缺陷 | 涂布时有气泡或颗粒 | 图形缺损 |
 
-<BookNote kind="practice" title={"Know-how｜为什么光刻区是黄色的？"}>
+<Callout type="default">
+
+**Know-how｜为什么光刻区是黄色的？**
 
 - **情境**：第一次进晶圆厂的人，常会注意到光刻区的灯光是黄色的。
 - **做法**：光刻区的照明会滤掉短波长的光，只留下黄光。
@@ -139,7 +151,7 @@ EUV 的波长只有 13.5 nm，可以印出极细的图形，但它非常难做�
 - **没做会怎样**：还没曝光的光刻胶被环境光照到，图形质量会变差。
 - **相关章节**：[第 1 章 晶圆厂如何运行](/zh-CN/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -156,5 +168,3 @@ EUV 的波长只有 13.5 nm，可以印出极细的图形，但它非常难做�
 - Peter Van Zant，《Microchip Fabrication》，光刻相关章节
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，光刻章节
 - Chris Mack，《Fundamental Principles of Optical Lithography》
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/2-process-modules/05-lithography/README.md" />

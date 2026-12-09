@@ -5,13 +5,15 @@ description: "第 2 章　从物理到晶体管：认识我们要制造的东西
 
 # 第 2 章　从物理到晶体管：认识我们要制造的东西
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：认识晶圆厂这个场地
 - **本章：认识晶圆厂要制造的东西：晶体管**
 - 下一站：准备原料，做出一片空白晶圆
 
-</BookNote>
+</Callout>
 
 
 ## 先认识要做的东西
@@ -40,14 +42,16 @@ description: "第 2 章　从物理到晶体管：认识我们要制造的东西
 
 即使只是在几百万个硅原子中加入一个杂质原子，导电能力也会大幅改变。
 
-<BookNote kind="term" title={"名词｜掺杂（Doping）"}>
+<Callout type="info">
+
+**名词｜掺杂（Doping）**
 
 - **定义**：刻意在半导体中加入少量特定元素，改变它的导电特性。
 - **现场用法**：「这一区的掺杂浓度偏高」「这层是 N 型掺杂」。
 - **相关名词**：N 型、P 型、离子注入、退火
 - **常见混淆**：掺杂是刻意、精准控制的加入；不想要的杂质（例如金属）进入晶圆则是污染，见[第 10 章](/zh-CN/course/2-process-modules/10-cleaning/)。
 
-</BookNote>
+</Callout>
 
 当 P 型和 N 型区域相邻，交界处就形成 **PN 结**。PN 结让电流容易往一个方向流、很难往另一个方向流，这就是二极管的原理，也是晶体管的重要组成。
 
@@ -68,14 +72,16 @@ description: "第 2 章　从物理到晶体管：认识我们要制造的东西
 
 
 
-<BookNote kind="term" title={"名词｜MOSFET（金属氧化物半导体场效应晶体管）"}>
+<Callout type="info">
+
+**名词｜MOSFET（金属氧化物半导体场效应晶体管）**
 
 - **定义**：用栅极电压控制沟道导通与否的晶体管，是现代芯片最基本的器件。
 - **现场用法**：通常简称 MOS，例如「这颗 NMOS 的 Vt 偏高」。
 - **相关名词**：NMOS、PMOS、CMOS、阈值电压
 - **常见混淆**：名称中的「金属、氧化物」来自早期结构。后来栅极改用多晶硅，现在又改回金属，绝缘层也不只是氧化硅，但名称一直沿用。
 
-</BookNote>
+</Callout>
 
 
 ## NMOS、PMOS 与 CMOS
@@ -103,7 +109,9 @@ MOSFET 有两种：
 
 但晶体管缩小到一定程度后，问题就出现了：栅极越来越难完全控制沟道，关掉时仍有电流漏过去，就像水龙头关不紧。为了解决这个问题，晶体管的结构从平面走向立体，见[第 13 章](/zh-CN/course/3-integration/13-advanced-transistors/)。
 
-<BookNote kind="practice" title={"Know-how｜同一个工艺，可以做出快的和省电的晶体管"}>
+<Callout type="default">
+
+**Know-how｜同一个工艺，可以做出快的和省电的晶体管**
 
 - **情境**：一颗手机芯片同时需要高速运算，也需要在待机时尽量省电。
 - **做法**：同一个工艺通常会提供几种不同 Vt 的晶体管：低 Vt 的开关快但漏电多，高 Vt 的开关慢但很省电。设计者可以在同一颗芯片上混合使用。
@@ -111,9 +119,11 @@ MOSFET 有两种：
 - **没做会怎样**：只能在「全部快但耗电」和「全部省电但慢」之间二选一。代价是每多一种 Vt，就要多几道光刻和注入步骤，成本也会增加。
 - **相关章节**：[第 8 章 离子注入与热处理](/zh-CN/course/2-process-modules/08-ion-implantation/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜工艺偏一点，电学特性就偏一点"}>
+<Callout type="default">
+
+**Know-how｜工艺偏一点，电学特性就偏一点**
 
 - **情境**：栅极的线宽做得比目标小了一点。
 - **做法**：每片晶圆完成前段工艺后，都会测量晶体管的电学特性参数，例如 Vt、导通电流和漏电流。
@@ -121,7 +131,7 @@ MOSFET 有两种：
 - **没做会怎样**：工艺慢慢偏移却没有发现，最后芯片速度或耗电不符合规格，甚至到客户端才出问题。
 - **相关章节**：[第 20 章 晶圆测试](/zh-CN/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重点
@@ -137,5 +147,3 @@ MOSFET 有两种：
 
 - S. M. Sze、M. K. Lee，《Semiconductor Devices: Physics and Technology》
 - Michael Quirk、Julian Serda，《Semiconductor Manufacturing Technology》，半导体材料与器件相关章节
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/1-fundamentals/02-transistor-basics/README.md" />

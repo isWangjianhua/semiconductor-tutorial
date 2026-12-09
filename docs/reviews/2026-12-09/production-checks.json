@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "scope": "正式教程代码与最终静态构建，本地验证；未推送或部署线上",
+  "previewUrl": "http://127.0.0.1:5188/semiconductor-tutorial/zh-CN/",
+  "design": {
+    "framework": "Nextra Docs 4.6.1",
+    "nativeComponents": [
+      "Layout",
+      "Navbar",
+      "Sidebar",
+      "TOC",
+      "Search",
+      "LocaleSwitch",
+      "ThemeSwitch",
+      "Callout",
+      "Table",
+      "Pagination",
+      "LastUpdated"
+    ],
+    "customizations": [
+      "共用内容宽度变量设为 100%，与已确认预览一致",
+      "术语总表局部横向滚动"
+    ],
+    "removed": [
+      "CMP 实验、模型说明和实验来源子页",
+      "CMP 实验入口与 Three.js 前端及依赖",
+      "自制语言、提示框和章末来源组件",
+      "重复版权页脚及其空容器",
+      "整栏折叠和 Copy page 可选控件"
+    ],
+    "attribution": "原书来源、作者、许可及参考集中于关于页；models 项目未修改"
+  },
+  "checks": {
+    "automated": {
+      "command": "npm test",
+      "passed": 11,
+      "failed": 0,
+      "includes": "185 篇规范正文全文等价、提示框保留、五语结构、195 页文字内容边界与路径处理"
+    },
+    "build": {
+      "command": "NEXT_PUBLIC_BASE_PATH=/semiconductor-tutorial npm run build",
+      "passed": true,
+      "htmlFiles": 199,
+      "searchablePages": 195,
+      "languages": 5,
+      "indexedWords": 60449
+    },
+    "staticLinksAndAssets": {
+      "checked": 22190,
+      "failed": 0,
+      "includes": [
+        "本地链接",
+        "章节锚点",
+        "脚本",
+        "样式",
+        "图片"
+      ]
+    },
+    "desktopPages": {
+      "count": 195,
+      "viewport": [
+        1440,
+        1000
+      ],
+      "passed": 195,
+      "activeSidebarItemsPerPage": 1,
+      "horizontalOverflow": 0,
+      "experimentalEntries": 0,
+      "footerContainers": 0,
+      "copyPageControls": 0,
+      "maxSidebarShiftAtBottomPx": 0
+    },
+    "responsive": {
+      "cases": 160,
+      "widths": [
+        320,
+        390,
+        768,
+        2560
+      ],
+      "height": 1000,
+      "languages": 5,
+      "pageTypes": [
+        "首页",
+        "分部导读",
+        "正文",
+        "CMP 正文",
+        "附录导读",
+        "术语表",
+        "关于页",
+        "长章节"
+      ],
+      "passed": 160,
+      "horizontalOverflow": 0,
+      "wideTable": "在自身容器内横向滚动"
+    },
+    "wheelInput": {
+      "cases": 4,
+      "widths": [
+        1440,
+        390
+      ],
+      "routes": [
+        "CMP 长正文",
+        "第 0 部短导读"
+      ],
+      "method": "真实滚轮输入到末尾，再继续向下滚动",
+      "result": "均到达底部；侧栏及其语言/主题区位置保持不变，无页脚或页面横向溢出"
+    },
+    "readingFlow": {
+      "steps": 38,
+      "chapters": 26,
+      "from": "第 0 部",
+      "to": "关于原书与本站",
+      "method": "逐次点击 Nextra 下一页链接",
+      "cmpNext": "10 清洗与污染控制",
+      "passed": true
+    },
+    "search": {
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ja",
+        "ko"
+      ],
+      "query": "CMP",
+      "perLanguageResults": 30,
+      "currentLanguageOnly": true,
+      "retiredRoutesInResults": 0,
+      "keyboardShortcut": "ControlOrMeta+K 聚焦原生搜索",
+      "emptyResult": "显示本地化的没有找到相关内容提示",
+      "mobileFlow": "菜单搜索 firmware，键盘选择后进入英文第 25 章并关闭菜单"
+    },
+    "interactions": {
+      "nativeFolderExpansion": true,
+      "desktopLanguageKeepsChapter": true,
+      "mobileLanguageKeepsChapter": true,
+      "darkThemePersistsAcrossLanguageSwitch": true,
+      "tocAnchorNavigation": true,
+      "themeChangeKeepsScrollPosition": true,
+      "mobileMenuOpensAndCloses": true
+    },
+    "retiredRoutes": {
+      "count": 15,
+      "result": "全部 HTTP 404，无旧实验、模型和来源子页导出"
+    },
+    "licenseRegression": {
+      "languages": 5,
+      "result": "固定版本的外部 LICENSE 链接；逐页浏览器复查无错误或警告",
+      "fixedDuringReview": "本地 .txt 许可链接触发 Next Link 的 RSC 预取 404，改为固定原书提交的 LICENSE 链接"
+    },
+    "gitDiffCheck": {
+      "command": "git diff --check",
+      "passed": true
+    }
+  },
+  "evidence": {
+    "cases": [
+      "production-desktop-checks.json",
+      "production-responsive-checks.json",
+      "production-reading-flow.json",
+      "production-search-checks.json",
+      "production-retired-routes.json",
+      "production-license-regression.json",
+      "production-wheel-checks.json"
+    ],
+    "screenshots": [
+      "production-text-desktop.png",
+      "production-text-mobile.png",
+      "production-text-footer.png",
+      "production-glossary-mobile.png",
+      "production-mobile-search-result.png",
+      "production-home-desktop.png",
+      "production-part-desktop.png",
+      "production-appendix-desktop.png",
+      "production-about-desktop.png",
+      "production-mobile-menu.png",
+      "production-cmp-mobile-dark.png"
+    ]
+  },
+  "limits": [
+    "手机、平板与宽屏使用 Chromium 视口模拟，未使用实体设备",
+    "正文保持规范原文；本次未进行五语专业校译或新增科学内容"
+  ]
+}

@@ -5,13 +5,15 @@ description: "第 5 章　微影：把電路圖「印」到晶圓上"
 
 # 第 5 章　微影：把電路圖「印」到晶圓上
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：薄膜沉積，晶圓表面已經鋪好一層材料
 - **本章：微影，在這層材料上定義出電路圖形**
 - 下一站：蝕刻，依照圖形把材料挖出形狀
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼微影這麼重要
@@ -28,14 +30,16 @@ description: "第 5 章　微影：把電路圖「印」到晶圓上"
 
 
 
-<BookNote kind="term" title={"名詞｜微影（Lithography）"}>
+<Callout type="info">
+
+**名詞｜微影（Lithography）**
 
 - **定義**：利用光把光罩上的圖形轉移到晶圓光阻上的製程。
 - **現場用法**：微影區使用黃色照明，現場通常直接叫「黃光」，例如「這批卡在黃光」。
 - **相關名詞**：光罩、光阻、曝光機
 - **常見混淆**：微影只負責「定義圖形」，真正把材料挖掉的是下一站的蝕刻。
 
-</BookNote>
+</Callout>
 
 
 ## 微影的三個主角
@@ -63,7 +67,9 @@ description: "第 5 章　微影：把電路圖「印」到晶圓上"
 
 
 
-<BookNote kind="practice" title={"Know-how｜微影是「可以重來」的最後機會"}>
+<Callout type="default">
+
+**Know-how｜微影是「可以重來」的最後機會**
 
 - **情境**：檢查發現圖形尺寸或對準不合格。
 - **做法**：把光阻全部去掉，重新塗佈、曝光，這叫 **Rework**。
@@ -71,7 +77,7 @@ description: "第 5 章　微影：把電路圖「印」到晶圓上"
 - **沒做會怎樣**：一旦進入蝕刻，錯誤的圖形就會永久刻進材料裡，晶圓可能只能報廢。所以工廠的系統會在檢查不合格時自動擋下這批晶圓。
 - **相關章節**：[第 7 章 蝕刻](/zh-TW/course/2-process-modules/07-etching/)、[第 19 章 異常處理與工程變更](/zh-TW/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## 怎麼印得更小
@@ -96,14 +102,16 @@ description: "第 5 章　微影：把電路圖「印」到晶圓上"
 
 EUV 的波長只有 13.5 nm，可以印出極細的圖形，但它非常難做：空氣和玻璃都會吸收 EUV，所以整台機器的光路必須在真空中，而且不能用透鏡，只能用特殊的反射鏡。EUV 從研究到量產花了二十多年。
 
-<BookNote kind="term" title={"名詞｜EUV（Extreme Ultraviolet，極紫外光微影）"}>
+<Callout type="info">
+
+**名詞｜EUV（Extreme Ultraviolet，極紫外光微影）**
 
 - **定義**：使用 13.5 nm 波長光源的微影技術，最先進製程的關鍵層都依賴它。
 - **現場用法**：「這層是 EUV 層」代表這層圖形最細、成本最高。
 - **相關名詞**：DUV（深紫外光，指 248 nm 和 193 nm 的光源）、反射式光罩
 - **常見混淆**：一個產品並不是每層都用 EUV，只有最關鍵的幾層才用，其他層仍然用 DUV 以控制成本。
 
-</BookNote>
+</Callout>
 
 
 ## 對準：每一層都要對得剛好
@@ -112,14 +120,16 @@ EUV 的波長只有 13.5 nm，可以印出極細的圖形，但它非常難做�
 
 在先進製程中，層與層之間容許的對準誤差只有幾奈米，大約是幾十個原子的寬度。
 
-<BookNote kind="term" title={"名詞｜CD 與 Overlay"}>
+<Callout type="info">
+
+**名詞｜CD 與 Overlay**
 
 - **定義**：CD（Critical Dimension，關鍵尺寸）是圖形最需要控制的尺寸，例如線寬；Overlay 是這一層和前一層的對準誤差。
 - **現場用法**：「CD 偏大 2 nm」「Overlay 往 X 方向偏」，這是微影工程師最常講的兩個詞。
 - **相關名詞**：ADI、對準記號
 - **常見混淆**：CD 不等於製程節點的「幾奈米」，見[第 15 章](/zh-TW/course/3-integration/15-process-nodes/)。
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -131,7 +141,9 @@ EUV 的波長只有 13.5 nm，可以印出極細的圖形，但它非常難做�
 | Overlay 超規 | 機台對準誤差、晶圓變形 | 上下層接不上 |
 | 光阻缺陷 | 塗佈時有氣泡或顆粒 | 圖形缺損 |
 
-<BookNote kind="practice" title={"Know-how｜為什麼微影區是黃色的？"}>
+<Callout type="default">
+
+**Know-how｜為什麼微影區是黃色的？**
 
 - **情境**：第一次進晶圓廠的人，常會注意到微影區的燈光是黃色的。
 - **做法**：微影區的照明會濾掉短波長的光，只留下黃光。
@@ -139,7 +151,7 @@ EUV 的波長只有 13.5 nm，可以印出極細的圖形，但它非常難做�
 - **沒做會怎樣**：還沒曝光的光阻被環境光照到，圖形品質會變差。
 - **相關章節**：[第 1 章 晶圓廠如何運作](/zh-TW/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -156,5 +168,3 @@ EUV 的波長只有 13.5 nm，可以印出極細的圖形，但它非常難做�
 - Peter Van Zant，《Microchip Fabrication》，微影相關章節
 - James D. Plummer、Michael D. Deal、Peter B. Griffin，《Silicon VLSI Technology》，微影章節
 - Chris Mack，《Fundamental Principles of Optical Lithography》
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/05-lithography/README.md" />

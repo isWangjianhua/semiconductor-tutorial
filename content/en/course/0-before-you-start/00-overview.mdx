@@ -5,13 +5,15 @@ description: "Chapter 0: The Big Picture — The Life of a Chip"
 
 # Chapter 0: The Big Picture — The Life of a Chip
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: the journey has not started yet
 - **This chapter: a bird's-eye view of a chip's whole journey, from design to shipment**
 - Next stop: step inside the fab and see how it runs
 
-</BookNote>
+</Callout>
 
 
 ## The journey of one wafer
@@ -35,14 +37,16 @@ A chip usually goes from idea to product through the hands of several kinds of c
 | Outsourced semiconductor assembly and test (OSAT) | Cuts wafers into individual chips, packages them and tests them |
 | Equipment and materials suppliers | Provide the tools, chemicals, gases and wafers used in manufacturing |
 
-<BookNote kind="term" title={"Term | Foundry (晶圓代工)"}>
+<Callout type="info">
+
+**Term | Foundry (晶圓代工)**
 
 - **Definition**: A business model in which a company does not design its own chip products but manufactures chips for customers.
 - **On the floor**: "The customer just started wafers on this product." Foundries usually call each customer design a product.
 - **Related terms**: Fabless, IDM, OSAT
 - **Common confusion**: Both IDMs and foundries own fabs. The difference is that an IDM mainly makes its own products, while a foundry makes products for others.
 
-</BookNote>
+</Callout>
 
 
 ## Map of the journey
@@ -69,14 +73,16 @@ The most common way to divide semiconductor manufacturing is into the **front en
 - **Front end**: Inside the fab, the circuit is built on the wafer layer by layer. This is the subject of Parts 2 to 4 of this book. It is also the most time-consuming part, usually taking two to three months or longer.
 - **Back end**: The finished wafers are tested, cut and packaged into individual chips that can be soldered onto circuit boards.
 
-<BookNote kind="term" title={"Term | Front end and back end (前段與後段)"}>
+<Callout type="info">
+
+**Term | Front end and back end (前段與後段)**
 
 - **Definition**: The front end is wafer fabrication; the back end is packaging and test.
 - **On the floor**: "She does process work in the front end." "This chip is stuck in the back end."
 - **Related terms**: FEOL, BEOL, assembly and test
 - **Common confusion**: "Front end" and "back end" have two meanings. Besides splitting wafer fabrication from packaging and test, people inside a fab also call the steps that build transistors the front end of line (FEOL) and the steps that build metal wiring the back end of line (BEOL). See [Chapter 12](/en/course/3-integration/12-cmos-process-flow/). Use the context to tell which one is meant.
 
-</BookNote>
+</Callout>
 
 
 ## Wafers, dies and chips
@@ -107,7 +113,9 @@ The front end has hundreds to more than a thousand steps, but most of them are t
 
 It is like building a skyscraper: every floor goes through similar work before the next floor goes on top. Part 2 of this book introduces each of these actions, and Part 3 connects them into a complete flow.
 
-<BookNote kind="practice" title={"Know-how | Why chip supply cannot be increased overnight"}>
+<Callout type="default">
+
+**Know-how | Why chip supply cannot be increased overnight**
 
 - **Situation**: Demand for a certain chip suddenly jumps.
 - **Practice**: Chips are usually ordered and started months in advance, and fabs plan their capacity ahead of time.
@@ -115,9 +123,11 @@ It is like building a skyscraper: every floor goes through similar work before t
 - **If you skip it**: When demand jumps, even wafers started immediately will not become chips for several months. This is one reason why supply cannot recover quickly during a chip shortage.
 - **Related chapters**: [Chapter 1: How a Fab Works](/en/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how | Wafers are round, but chips are square"}>
+<Callout type="default">
+
+**Know-how | Wafers are round, but chips are square**
 
 - **Situation**: Near the edge of the wafer, there is only room for incomplete dies.
 - **Practice**: When deciding how dies are laid out on the wafer, designers try to fit as many complete dies as possible.
@@ -125,7 +135,7 @@ It is like building a skyscraper: every floor goes through similar work before t
 - **If you skip it**: More area is wasted, and every chip costs more. This is also one reason why the industry keeps moving to larger wafers.
 - **Related chapters**: [Chapter 3: From Sand to Wafer](/en/course/1-fundamentals/03-sand-to-wafer/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -141,5 +151,3 @@ It is like building a skyscraper: every floor goes through similar work before t
 
 - Peter Van Zant, *Microchip Fabrication*, Chapter 1
 - Michael Quirk and Julian Serda, *Semiconductor Manufacturing Technology*, Chapter 1
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/0-before-you-start/00-overview/README.md" />

@@ -1,5 +1,4 @@
 export default {
-  "index": "本部导读",
   "04-fab-modules": "04 晶圆厂的七个 Module",
   "05-lithography": "05 光刻",
   "06-thin-films": "06 薄膜",

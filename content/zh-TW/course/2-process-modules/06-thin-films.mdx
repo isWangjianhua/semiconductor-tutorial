@@ -5,13 +5,15 @@ description: "第 6 章　薄膜：一層一層鋪上材料"
 
 # 第 6 章　薄膜：一層一層鋪上材料
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：清洗，晶圓表面已經處理乾淨
 - **本章：薄膜沉積，在晶圓表面鋪上一層新材料**
 - 下一站：微影，在這層材料上定義圖形
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼需要薄膜
@@ -46,14 +48,16 @@ description: "第 6 章　薄膜：一層一層鋪上材料"
 - **LPCVD**（低壓 CVD）：靠高溫提供能量，薄膜均勻、品質好，但溫度高。
 - **PECVD**（電漿輔助 CVD）：用電漿提供能量，可以在較低溫度下沉積，適合已經有金屬的晶圓，因為金屬承受不了高溫。
 
-<BookNote kind="term" title={"名詞｜CVD（Chemical Vapor Deposition，化學氣相沉積）"}>
+<Callout type="info">
+
+**名詞｜CVD（Chemical Vapor Deposition，化學氣相沉積）**
 
 - **定義**：讓氣體在晶圓表面發生化學反應，形成固態薄膜的方法。
 - **現場用法**：「這層氮化矽是 CVD 長的」，現場常把沉積薄膜說成「長膜」。
 - **相關名詞**：LPCVD、PECVD、ALD、磊晶
 - **常見混淆**：CVD 是一大類方法的總稱。ALD 和磊晶從原理上看也屬於 CVD 的特殊形式，但現場通常把它們當成獨立的製程來稱呼。
 
-</BookNote>
+</Callout>
 
 
 ## PVD：把原子「撞」下來
@@ -93,16 +97,20 @@ PVD 主要用來沉積金屬，例如鋁、鈦、氮化鈦，以及銅製程中�
 - **應力**：薄膜內部的拉扯力量，太大會讓晶圓翹曲或薄膜剝落。
 - **微粒**：沉積過程中有沒有帶進顆粒。
 
-<BookNote kind="term" title={"名詞｜階梯覆蓋（Step Coverage）"}>
+<Callout type="info">
+
+**名詞｜階梯覆蓋（Step Coverage）**
 
 - **定義**：在有溝槽或孔洞的表面上，薄膜在頂部、側壁和底部的厚度是否一致。
 - **現場用法**：「這個孔的覆蓋不好，底部太薄。」
 - **相關名詞**：保形性（Conformality）、深寬比、空洞（Void）
 - **常見混淆**：覆蓋均勻不一定是好事。要把窄溝填滿時，如果側壁同時長厚，開口可能先被封住，裡面就留下空洞，所以填溝時反而希望從底部往上長。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜清洗完要趕快進爐管"}>
+<Callout type="default">
+
+**Know-how｜清洗完要趕快進爐管**
 
 - **情境**：晶圓完成爐前清洗，正在等待進入氧化爐管。
 - **做法**：兩站之間設定等待時間上限（Q-Time），超過時間就必須重新清洗。
@@ -110,9 +118,11 @@ PVD 主要用來沉積金屬，例如鋁、鈦、氮化鈦，以及銅製程中�
 - **沒做會怎樣**：長出來的氧化層品質變差，影響電晶體的電性和可靠度。
 - **相關章節**：[第 10 章 清洗與污染控制](/zh-TW/course/2-process-modules/10-cleaning/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜爐管一次決定上百片晶圓的命運"}>
+<Callout type="default">
+
+**Know-how｜爐管一次決定上百片晶圓的命運**
 
 - **情境**：爐管一次處理好幾批晶圓，一跑就是好幾個小時。
 - **做法**：進爐前，系統會檢查同一爐的晶圓是否都在相同步驟、使用相同的 Recipe；爐內也會放幾片控片，事後量測膜厚，確認這一爐的結果。
@@ -120,7 +130,7 @@ PVD 主要用來沉積金屬，例如鋁、鈦、氮化鈦，以及銅製程中�
 - **沒做會怎樣**：只要一個設定出錯，同一爐的好幾批晶圓會同時受影響。
 - **相關章節**：[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 常見異常
@@ -147,5 +157,3 @@ PVD 主要用來沉積金屬，例如鋁、鈦、氮化鈦，以及銅製程中�
 
 - Peter Van Zant，《Microchip Fabrication》，氧化與沉積相關章節
 - Hong Xiao，《Introduction to Semiconductor Manufacturing Technology》，CVD 與 PVD 章節
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/06-thin-films/README.md" />

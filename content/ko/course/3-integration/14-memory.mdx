@@ -5,13 +5,15 @@ description: "제14장 메모리 공정: DRAM, 3D NAND, HBM"
 
 # 제14장 메모리 공정: DRAM, 3D NAND, HBM
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 로직 칩의 트랜지스터 구조
 - **이 장: 메모리는 어떻게 만드나. DRAM, 3D NAND, HBM**
 - 다음 단계: 공정 이름의 '나노'가 실제로 무엇을 뜻하는지
 
-</BookNote>
+</Callout>
 
 
 ## 메모리와 로직은 어떻게 다른가
@@ -41,14 +43,16 @@ DRAM 제조의 가장 큰 과제는 커패시터입니다. 셀 면적은 계속 
 
 
 
-<BookNote kind="term" title={"용어｜DRAM（Dynamic Random Access Memory, 動態隨機存取記憶體）"}>
+<Callout type="info">
+
+**용어｜DRAM（Dynamic Random Access Memory, 動態隨機存取記憶體）**
 
 - **정의**: 커패시터에 저장한 전하로 데이터를 기록하는 메모리. 빠르지만 정기적으로 리프레시해야 하며, 전원을 끄면 데이터가 사라진다.
 - **현장에서는**: "이번 DRAM 세대는 1β다."
 - **관련 용어**: 1T1C, 커패시터, 워드 라인, 비트 라인, 리프레시
 - **흔한 혼동**: DRAM 세대는 1x, 1y, 1z, 1α, 1β, 1γ 같은 코드로 부른다. 모두 10 nm급에 속하며, 로직 공정의 '나노'와 직접 비교할 수 없다. [제15장](/ko/course/3-integration/15-process-nodes/)을 참고하자.
 
-</BookNote>
+</Callout>
 
 
 ## 3D NAND: 위로 쌓기
@@ -69,16 +73,20 @@ NAND 플래시는 특수한 저장층에 전하를 저장합니다. 전원을 �
 
 
 
-<BookNote kind="term" title={"용어｜3D NAND"}>
+<Callout type="info">
+
+**용어｜3D NAND**
 
 - **정의**: 메모리 셀을 수직으로 쌓아, 층을 늘려 용량을 키우는 NAND 플래시.
 - **현장에서는**: "이번 세대는 층을 수십 층 더 올렸다."
 - **관련 용어**: 채널 홀, 계단, 워드 라인 교체, 고종횡비 식각
 - **흔한 혼동**: 층수만이 유일한 지표는 아니다. 셀 하나에 몇 비트를 저장하는지, 셀이 얼마나 큰지, 주변 회로가 어디에 있는지가 모두 실제 밀도와 비용에 영향을 준다.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜높이 쌓을수록 웨이퍼가 휜다"}>
+<Callout type="default">
+
+**노하우｜높이 쌓을수록 웨이퍼가 휜다**
 
 - **상황**: 3D NAND는 웨이퍼 위에 수백 층의 박막을 쌓는다.
 - **방법**: 각 막의 응력을 세심하게 조정해 인장과 압축이 서로 상쇄되게 하고, 웨이퍼가 얼마나 휘는지 계속 측정하며, 필요하면 웨이퍼 뒷면에 보정용 막을 증착한다.
@@ -86,7 +94,7 @@ NAND 플래시는 특수한 저장층에 전하를 저장합니다. 전원을 �
 - **안 하면 어떻게 되나**: 웨이퍼가 노광 장비 위에 평평하게 놓이지 않아 정렬 오차가 생긴다. 심하면 로봇 팔이 웨이퍼를 제대로 집고 놓지도 못한다.
 - **관련 장**: [제6장 박막](/ko/course/2-process-modules/06-thin-films/)
 
-</BookNote>
+</Callout>
 
 
 ## HBM: DRAM을 쌓기
@@ -95,16 +103,20 @@ AI 연산에서는 프로세서와 메모리 사이에 막대한 양의 데이�
 
 쌓인 DRAM 다이는 다이를 관통하는 수직 배선으로 연결되며, 이를 **TSV**라고 합니다. HBM을 만드는 주요 단계는 TSV를 만들고, 웨이퍼를 수십 마이크로미터 두께까지 갈아 내고, 아주 작은 범프를 만든 다음, 다이 8개, 12개, 또는 그 이상을 쌓아 접합하는 것입니다. HBM을 프로세서와 어떻게 통합하는지는 [제22장](/ko/course/5-backend/22-advanced-packaging/)을 참고하세요.
 
-<BookNote kind="term" title={"용어｜TSV（Through-Silicon Via, 矽穿孔）"}>
+<Callout type="info">
+
+**용어｜TSV（Through-Silicon Via, 矽穿孔）**
 
 - **정의**: 다이 전체를 수직으로 관통하는, 금속으로 채운 배선. 위아래로 쌓은 다이를 직접 연결할 수 있게 한다.
 - **현장에서는**: "TSV가 너무 깊어서 구리가 다 안 찼다."
 - **관련 용어**: HBM, 웨이퍼 박화, 마이크로 범프, 3D 적층
 - **흔한 혼동**: TSV는 칩 안의 비아와 다르다. 비아는 칩 안에서 이웃한 금속층만 잇지만, TSV는 실리콘 기판 전체를 관통한다.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜메모리에는 예비 회로가 숨어 있다"}>
+<Callout type="default">
+
+**노하우｜메모리에는 예비 회로가 숨어 있다**
 
 - **상황**: 메모리 칩에는 셀이 수십억 개 있고, 그 하나하나가 모두 완벽하기는 거의 불가능하다.
 - **방법**: 설계 단계에서 예비 행과 열을 넣어 둔다. 테스트에서 불량 셀이 발견되면 퓨즈로 예비 회로로 바꿔 연결한다. 이를 **리페어**라고 한다.
@@ -112,7 +124,7 @@ AI 연산에서는 프로세서와 메모리 사이에 막대한 양의 데이�
 - **안 하면 어떻게 되나**: 불량 셀 하나 때문에 칩 전체를 버려야 하고, 메모리 수율은 받아들일 수 없을 만큼 낮아진다.
 - **관련 장**: [제20장 웨이퍼 테스트](/ko/course/5-backend/20-wafer-test/)
 
-</BookNote>
+</Callout>
 
 
 ## 이 장의 핵심
@@ -128,5 +140,3 @@ AI 연산에서는 프로세서와 메모리 사이에 막대한 양의 데이�
 
 - Rino Micheloni, Luca Crippa, Alessia Marelli, 『Inside NAND Flash Memories』
 - Bruce Jacob, Spencer W. Ng, David T. Wang, 『Memory Systems: Cache, DRAM, Disk』
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/3-integration/14-memory/README.md" />

@@ -5,13 +5,15 @@ description: "Chapter 5: Lithography — Printing the Circuit onto the Wafer"
 
 # Chapter 5: Lithography — Printing the Circuit onto the Wafer
 
-<BookNote kind="journey" title={"Where the wafer is"}>
+<Callout type="default">
+
+**Where the wafer is**
 
 - Previous stop: thin film deposition, a new layer of material now covers the wafer
 - **This chapter: lithography, defining the circuit pattern on that layer**
 - Next stop: etching, carving the material into the shape of the pattern
 
-</BookNote>
+</Callout>
 
 
 ## Why lithography matters so much
@@ -28,14 +30,16 @@ The difference is that the patterns printed by lithography must be accurate to t
 
 
 
-<BookNote kind="term" title={"Term | Lithography (微影)"}>
+<Callout type="info">
+
+**Term | Lithography (微影)**
 
 - **Definition**: The process of using light to transfer the pattern on a mask into the photoresist on a wafer.
 - **On the floor**: Lithography areas use yellow lighting, so people often call the area the "photo bay" or "yellow room," as in "This lot is stuck in photo." In Taiwanese fabs it is simply called "yellow light" (黃光).
 - **Related terms**: mask, photoresist, scanner
 - **Common confusion**: Lithography only defines the pattern. The material is actually removed in the next step, etching.
 
-</BookNote>
+</Callout>
 
 
 ## The three key players
@@ -63,7 +67,9 @@ Lithography is not just "exposure." It is a whole sequence of steps. The track, 
 
 
 
-<BookNote kind="practice" title={"Know-how | Lithography is the last chance to start over"}>
+<Callout type="default">
+
+**Know-how | Lithography is the last chance to start over**
 
 - **Situation**: Inspection finds that the pattern size or alignment is out of spec.
 - **Practice**: Strip off all the photoresist and coat and expose the wafer again. This is called **rework**.
@@ -71,7 +77,7 @@ Lithography is not just "exposure." It is a whole sequence of steps. The track, 
 - **If you skip it**: Once the wafer goes through etching, the wrong pattern is permanently carved into the material, and the wafer may have to be scrapped. That is why the factory system automatically holds the lot when inspection fails.
 - **Related chapters**: [Chapter 7: Etching](/en/course/2-process-modules/07-etching/), [Chapter 19: Handling Abnormalities and Engineering Changes](/en/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
 
 ## How to print smaller
@@ -96,14 +102,16 @@ The industry used 193 nm light for many years and developed a series of tricks t
 
 EUV light has a wavelength of only 13.5 nm and can print extremely fine patterns, but it is very hard to work with. Air and glass both absorb EUV, so the whole light path inside the machine must be in a vacuum, and no lenses can be used, only special mirrors. EUV took more than twenty years to go from research to volume production.
 
-<BookNote kind="term" title={"Term | EUV (Extreme Ultraviolet lithography, 極紫外光微影)"}>
+<Callout type="info">
+
+**Term | EUV (Extreme Ultraviolet lithography, 極紫外光微影)**
 
 - **Definition**: Lithography that uses a 13.5 nm light source. The critical layers of the most advanced processes depend on it.
 - **On the floor**: "This is an EUV layer" means the layer has the finest patterns and costs the most.
 - **Related terms**: DUV (deep ultraviolet, the 248 nm and 193 nm light sources), reflective mask
 - **Common confusion**: Not every layer of a product uses EUV. Only the most critical layers do, and the rest still use DUV to keep costs down.
 
-</BookNote>
+</Callout>
 
 
 ## Alignment: every layer must line up exactly
@@ -112,14 +120,16 @@ A circuit is a stack of layers. For example, a metal line must land exactly on t
 
 In advanced processes, the allowed misalignment between layers is only a few nanometers, roughly the width of a few dozen atoms.
 
-<BookNote kind="term" title={"Term | CD and overlay"}>
+<Callout type="info">
+
+**Term | CD and overlay**
 
 - **Definition**: CD (critical dimension) is the dimension of a pattern that most needs to be controlled, such as a line width. Overlay is the alignment error between the current layer and the previous one.
 - **On the floor**: "CD is 2 nm large." "Overlay is shifted in X." These are the two phrases lithography engineers say most often.
 - **Related terms**: ADI, alignment mark
 - **Common confusion**: CD is not the "nanometer" in a process node name. See [Chapter 15](/en/course/3-integration/15-process-nodes/).
 
-</BookNote>
+</Callout>
 
 
 ## Common problems
@@ -131,7 +141,9 @@ In advanced processes, the allowed misalignment between layers is only a few nan
 | Overlay out of spec | Tool alignment error, wafer distortion | Layers do not connect |
 | Resist defects | Bubbles or particles during coating | Missing or damaged patterns |
 
-<BookNote kind="practice" title={"Know-how | Why is the lithography area yellow?"}>
+<Callout type="default">
+
+**Know-how | Why is the lithography area yellow?**
 
 - **Situation**: People visiting a fab for the first time often notice that the lithography area is lit in yellow.
 - **Practice**: The lighting in the lithography area filters out short wavelengths and leaves only yellow light.
@@ -139,7 +151,7 @@ In advanced processes, the allowed misalignment between layers is only a few nan
 - **If you skip it**: Unexposed photoresist gets hit by room light, and pattern quality suffers.
 - **Related chapters**: [Chapter 1: How a Fab Works](/en/course/0-before-you-start/01-how-a-fab-works/)
 
-</BookNote>
+</Callout>
 
 
 ## Key takeaways
@@ -156,5 +168,3 @@ In advanced processes, the allowed misalignment between layers is only a few nan
 - Peter Van Zant, *Microchip Fabrication*, chapters on lithography
 - James D. Plummer, Michael D. Deal and Peter B. Griffin, *Silicon VLSI Technology*, chapter on lithography
 - Chris Mack, *Fundamental Principles of Optical Lithography*
-
-<ChapterAttribution lang="en" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/en/2-process-modules/05-lithography/README.md" />

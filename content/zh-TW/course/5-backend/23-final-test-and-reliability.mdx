@@ -5,13 +5,15 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 
 # 第 23 章　最終測試與可靠度：確保晶片能用很多年
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：封裝完成
 - **本章：最終測試與可靠度，確保晶片現在能用、未來也能用很多年**
 - 下一站：出貨，裝進產品裡
 
-</BookNote>
+</Callout>
 
 
 ## 封裝後為什麼還要再測
@@ -28,14 +30,16 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 
 有些產品還會進行**系統級測試**（SLT），把晶片放進接近真實產品的環境中，執行實際的軟體來測試。
 
-<BookNote kind="term" title={"名詞｜FT（Final Test，最終測試）"}>
+<Callout type="info">
+
+**名詞｜FT（Final Test，最終測試）**
 
 - **定義**：晶片封裝完成後、出貨前的功能與電性測試。
 - **現場用法**：「這批在 FT 的高溫測試掉了不少。」
 - **相關名詞**：CP、分類機、分級、SLT
 - **常見混淆**：CP 是在晶圓上測晶粒，FT 是測封裝好的晶片。兩者的測試項目和目的不完全相同。
 
-</BookNote>
+</Callout>
 
 
 ## 預燒：提早篩掉體質不好的晶片
@@ -50,14 +54,16 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 
 
 
-<BookNote kind="term" title={"名詞｜浴缸曲線（Bathtub Curve）"}>
+<Callout type="info">
+
+**名詞｜浴缸曲線（Bathtub Curve）**
 
 - **定義**：描述產品失效率隨時間變化的曲線，兩端高、中間低，形狀像浴缸。
 - **現場用法**：「預燒就是把浴缸左邊那段先燒掉。」
 - **相關名詞**：預燒、早期失效、老化、可靠度
 - **常見混淆**：預燒只能篩掉早期失效，無法讓晶片更耐用，也無法解決設計或製程造成的老化問題。
 
-</BookNote>
+</Callout>
 
 
 ## 可靠度：能用多久
@@ -89,7 +95,9 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 
 這些機制和前面的章節息息相關，例如導線的品質見[第 11 章](/zh-TW/course/2-process-modules/11-metallization/)，閘極絕緣層見[第 13 章](/zh-TW/course/3-integration/13-advanced-transistors/)。
 
-<BookNote kind="practice" title={"Know-how｜可靠度是統計問題"}>
+<Callout type="default">
+
+**Know-how｜可靠度是統計問題**
 
 - **情境**：客戶問：「這顆晶片會不會壞？」
 - **做法**：用失效率來描述可靠度，常用的單位是 **FIT**，代表每十億個元件小時中發生幾次失效。
@@ -97,9 +105,11 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 - **沒做會怎樣**：無法和客戶用相同的語言討論品質，也無法估計產品上市後會有多少失效。
 - **相關章節**：[第 18 章 製程控制](/zh-TW/course/4-yield-and-quality/18-process-control/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜車用晶片的要求更嚴格"}>
+<Callout type="default">
+
+**Know-how｜車用晶片的要求更嚴格**
 
 - **情境**：同一種製程，要同時生產消費性晶片和車用晶片。
 - **做法**：車用晶片採用更嚴格的驗證標準和更多的篩選測試，也要求更寬的工作溫度範圍和更長的壽命，目標是「零缺陷」。
@@ -107,7 +117,7 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 - **沒做會怎樣**：晶片在車上失效，代價遠高於消費性產品，可能導致大規模的召回。
 - **相關章節**：[第 15 章 「幾奈米」是什麼意思](/zh-TW/course/3-integration/15-process-nodes/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -124,5 +134,3 @@ description: "第 23 章　最終測試與可靠度：確保晶片能用很多�
 - J. W. McPherson，《Reliability Physics and Engineering: Time-To-Failure Modeling》
 - JEDEC，JESD47《Stress-Test-Driven Qualification of Integrated Circuits》
 - Automotive Electronics Council，AEC-Q100
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/5-backend/23-final-test-and-reliability/README.md" />

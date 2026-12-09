@@ -5,13 +5,15 @@ description: "第 4 章　晶圓廠的七個 Module：誰負責哪一段製程"
 
 # 第 4 章　晶圓廠的七個 Module：誰負責哪一段製程
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：從沙子到晶圓，一片空白晶圓準備進入晶圓廠
 - **本章：先認識工廠裡負責各段製程的七個 Module**
 - 下一站：微影，晶圓走進第一個 Module
 
-</BookNote>
+</Callout>
 
 
 ## 為什麼要先認識 Module
@@ -22,14 +24,16 @@ description: "第 4 章　晶圓廠的七個 Module：誰負責哪一段製程"
 
 晶圓也一樣。它在工廠裡要走數百個步驟，每一步都屬於某一個 Module。看懂 Module 的分工，就看得懂晶圓的生產流程，也知道出問題時該找誰。
 
-<BookNote kind="term" title={"名詞｜Module（製程模組）"}>
+<Callout type="info">
+
+**名詞｜Module（製程模組）**
 
 - **定義**：晶圓廠裡負責某一類製程的部門，包含機台、製程工程師與設備工程師。
 - **現場用法**：常用縮寫稱呼，例如「這站是 DF 的」「這個問題要找 ET」。
 - **相關名詞**：Route、Step、Recipe、機台群
 - **常見混淆**：Module 是「部門」，不是「技術」。同一種技術可能分屬不同 Module，例如氧化層可以在 DF 長，也可以在 TF 鋪。
 
-</BookNote>
+</Callout>
 
 
 ## 七個 Module 一覽
@@ -68,14 +72,16 @@ description: "第 4 章　晶圓廠的七個 Module：誰負責哪一段製程"
 
 **WET（濕式）**：用化學溶液清洗或蝕刻。例如進爐管前的 RCA 清洗、用 HF 去掉氧化層、用熱磷酸去掉氮化矽。
 
-<BookNote kind="term" title={"名詞｜爐管（Furnace，現場常稱 Diffusion，DF）"}>
+<Callout type="info">
+
+**名詞｜爐管（Furnace，現場常稱 Diffusion，DF）**
 
 - **定義**：一次處理上百片晶圓的直立式高溫機台，負責氧化、LPCVD 與退火。
 - **現場用法**：「這批在等 DF 組批。」「爐管這爐跑完要等降溫。」
 - **相關名詞**：LPCVD、退火、擋片、組批
 - **常見混淆**：叫「擴散」是歷史名稱。早期靠高溫讓雜質擴散進矽裡，現代的摻雜大多交給 IMP，爐管已經很少做擴散摻雜。
 
-</BookNote>
+</Callout>
 
 
 ## 同一種技術，可能分屬不同 Module
@@ -119,7 +125,9 @@ flowchart LR
 
 整座工廠的流程，幾乎都是這個循環重複幾十次。[第 12 章](/zh-TW/course/3-integration/12-cmos-process-flow/)會走完整條 CMOS 流程。
 
-<BookNote kind="practice" title={"Know-how｜發現問題的 Module，不一定是造成問題的 Module"}>
+<Callout type="default">
+
+**Know-how｜發現問題的 Module，不一定是造成問題的 Module**
 
 - **情境**：PH 的 ADI 量到線寬偏移，或 CMP 後發現膜厚不均。
 - **做法**：除了檢查發現問題的那一站，也要往前查上幾站的履歷，例如上一層薄膜的厚度、爐管的位置、清洗後等了多久。
@@ -127,9 +135,11 @@ flowchart LR
 - **沒做會怎樣**：只調整發現問題的那一站，等於把上游的問題蓋過去。真正的原因還在，下一批會繼續出問題。
 - **相關章節**：[第 17 章 良率與故障分析](/zh-TW/course/4-yield-and-quality/17-yield-analysis/)、[第 19 章 異常處理與工程變更](/zh-TW/course/4-yield-and-quality/19-abnormality-handling/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜跨 Module 的交接，是最容易出事的地方"}>
+<Callout type="default">
+
+**Know-how｜跨 Module 的交接，是最容易出事的地方**
 
 - **情境**：晶圓在 WET 清洗完，要等 DF 組滿一爐才能進爐管。
 - **做法**：兩個 Module 一起訂好 Q-Time，並且協調派工，讓清洗的時間配合爐管組批的時間。
@@ -137,7 +147,7 @@ flowchart LR
 - **沒做會怎樣**：Q-Time 超過，表面重新長出氧化層或沾上污染，晶圓只能重洗，甚至影響電性。
 - **相關章節**：[第 10 章 清洗與污染控制](/zh-TW/course/2-process-modules/10-cleaning/)、[第 24 章 工廠如何被系統管理](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)
 
-</BookNote>
+</Callout>
 
 
 ## 本章重點
@@ -154,5 +164,3 @@ flowchart LR
 - Hong Xiao，《Introduction to Semiconductor Manufacturing Technology》，以製程模組為架構的章節
 - Michael Quirk、Julian Serda，《Semiconductor Manufacturing Technology》
 - Peter Van Zant，《Microchip Fabrication》
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/2-process-modules/04-fab-modules/README.md" />

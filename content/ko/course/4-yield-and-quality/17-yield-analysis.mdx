@@ -5,13 +5,15 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 
 # 제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아내기
 
-<BookNote kind="journey" title={"웨이퍼의 현재 위치"}>
+<Callout type="default">
+
+**웨이퍼의 현재 위치**
 
 - 이전 단계: 웨이퍼가 공정을 마치고 전기적 테스트를 거쳤다
 - **이 장: 수율을 분석하고 칩이 왜 불량인지 찾아낸다**
 - 다음 단계: 원인을 공정에 되돌려 지속적으로 개선한다
 
-</BookNote>
+</Callout>
 
 
 ## 수율은 곧 돈이다
@@ -31,14 +33,16 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 
 전체 수율은 이 단계들의 곱입니다. 예를 들어 98% × 90% × 99%이면 전체 수율은 약 87%밖에 남지 않습니다.
 
-<BookNote kind="term" title={"용어｜수율（良率）"}>
+<Callout type="info">
+
+**용어｜수율（良率）**
 
 - **정의**: 만든 제품 전체 가운데 양품의 비율.
 - **현장에서는**: "이 로트 CP 수율이 80%까지 떨어졌어."
 - **관련 용어**: 라인 수율, 다이 수율, 최종 테스트 수율, 수율 학습 곡선
 - **흔한 혼동**: '수율'이라는 말을 들으면 먼저 어느 수율인지 물어야 한다. 라인 수율 98%와 다이 수율 98%는 전혀 다른 뜻이다.
 
-</BookNote>
+</Callout>
 
 
 ## 결함과 다이 크기
@@ -70,16 +74,20 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 
 *그림: 웨이퍼 맵의 흔한 패턴. 파란 다이는 양품, 주황 다이는 불량이다. ① 중앙에 몰림 ② 가장자리의 고리 ③ 호 모양 스크래치 ④ 모든 노광 필드의 같은 위치(흰 선은 필드 경계) ⑤ 덩어리 ⑥ 무작위로 흩어짐.*
 
-<BookNote kind="term" title={"용어｜웨이퍼 맵（晶圓圖）"}>
+<Callout type="info">
+
+**용어｜웨이퍼 맵（晶圓圖）**
 
 - **정의**: 웨이퍼 위 다이 하나하나의 테스트 결과를 그 위치에 표시한 지도.
 - **현장에서는**: "이 웨이퍼 맵에 스크래치가 있다."
 - **관련 용어**: 빈, 웨이퍼 테스트, 결함 맵
 - **흔한 혼동**: 웨이퍼 맵은 전기적 테스트 결과를, 결함 맵은 결함 검사 결과를 보여 준다. 둘을 겹쳐 보면 어떤 결함이 실제로 칩 불량을 일으켰는지 알 수 있다.
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"노하우｜모든 노광 필드의 같은 위치가 불량이면 먼저 마스크를 의심한다"}>
+<Callout type="default">
+
+**노하우｜모든 노광 필드의 같은 위치가 불량이면 먼저 마스크를 의심한다**
 
 - **상황**: 웨이퍼 맵에서 불량 다이가 모든 노광 필드의 같은 위치에 나타난다.
 - **방법**: 먼저 그 층에 쓴 마스크와 관련 노광 조건을 확인한다.
@@ -87,7 +95,7 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 - **안 하면 어떻게 되나**: 일반적인 랜덤 결함으로 여기면 엉뚱한 방향으로 시간을 많이 쓰게 되고, 불량 마스크가 뒤따르는 웨이퍼에 계속 영향을 준다.
 - **관련 장**: [제5장 리소그래피](/ko/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## 공통성 분석
@@ -96,7 +104,9 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 
 이를 **공통성 분석**이라고 하며, 공장 시스템이 기록한 웨이퍼마다의 완전한 이력에 의존합니다. [제24장](/ko/course/6-beyond-the-fab/24-fab-systems/)을 참고하세요.
 
-<BookNote kind="practice" title={"노하우｜원인을 찾기 전에 공통점부터 찾는다"}>
+<Callout type="default">
+
+**노하우｜원인을 찾기 전에 공통점부터 찾는다**
 
 - **상황**: 여러 로트의 수율이 이상한데, 아무도 이유를 모른다.
 - **방법**: 수율이 낮은 웨이퍼와 정상인 웨이퍼를 단계별로 비교해, 거친 장비, 챔버, 시간, 재료를 살펴보고, 불량 웨이퍼만 공유하는 것을 찾는다.
@@ -104,7 +114,7 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 - **안 하면 어떻게 되나**: 조사가 방향 없이 헤매고, 문제는 계속 더 많은 웨이퍼에 영향을 준다.
 - **관련 장**: [제7장 식각](/ko/course/2-process-modules/07-etching/)
 
-</BookNote>
+</Callout>
 
 
 ## 불량 분석: 범인 찾기
@@ -130,5 +140,3 @@ description: "제17장 수율과 불량 분석: 칩이 왜 불량인지 찾아�
 
 - Gary S. May, Costas J. Spanos, 『Fundamentals of Semiconductor Manufacturing and Process Control』 수율에 관한 장
 - EDFAS / ASM International, 『Microelectronics Failure Analysis Desk Reference』
-
-<ChapterAttribution lang="ko" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/ko/4-yield-and-quality/17-yield-analysis/README.md" />

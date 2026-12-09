@@ -5,13 +5,15 @@ description: "第 21 章　封装：让芯片能被使用"
 
 # 第 21 章　封装：让芯片能被使用
 
-<BookNote kind="journey" title={"晶圆位置"}>
+<Callout type="default">
+
+**晶圆位置**
 
 - 前一站：晶圆测试，已经知道哪些裸片是好的
 - **本章：封装，把裸片变成可以装到电路板上的芯片**
 - 下一站：最终测试
 
-</BookNote>
+</Callout>
 
 
 ## 为什么要封装
@@ -39,14 +41,16 @@ description: "第 21 章　封装：让芯片能被使用"
 
 
 
-<BookNote kind="term" title={"名词｜引线键合（Wire Bonding）"}>
+<Callout type="info">
+
+**名词｜引线键合（Wire Bonding）**
 
 - **定义**：用极细的金属线连接裸片焊盘与封装连接点的技术，是最传统、最普遍的封装连接方式。
 - **现场用法**：「这批引线键合的拉力测试没过。」
 - **相关名词**：焊盘、引线框架、倒装芯片
 - **常见混淆**：引线键合虽然是传统技术，但至今仍是数量最多的封装方式，因为成本低、技术成熟。
 
-</BookNote>
+</Callout>
 
 
 ## 倒装芯片：把芯片翻过来
@@ -57,14 +61,16 @@ description: "第 21 章　封装：让芯片能被使用"
 
 
 
-<BookNote kind="term" title={"名词｜倒装芯片（Flip Chip）"}>
+<Callout type="info">
+
+**名词｜倒装芯片（Flip Chip）**
 
 - **定义**：把裸片正面朝下，通过凸块直接与基板连接的封装方式。
 - **现场用法**：「这颗是倒装芯片封装，要确认底部填充有没有空洞。」
 - **相关名词**：凸块（Bump）、底部填充、基板、BGA
 - **常见混淆**：凸块和锡球不一样。凸块连接裸片和基板，锡球则在封装的底部，连接封装和电路板。
 
-</BookNote>
+</Callout>
 
 
 ## 常见的封装形式
@@ -75,7 +81,9 @@ description: "第 21 章　封装：让芯片能被使用"
 | BGA（球栅阵列） | 底部整面布满锡球，连接点多 | 处理器、图形芯片 |
 | 晶圆级封装 | 直接在晶圆上完成封装，尺寸接近裸片本身 | 手机中的小型芯片 |
 
-<BookNote kind="practice" title={"Know-how｜芯片也会「受潮」"}>
+<Callout type="default">
+
+**Know-how｜芯片也会「受潮」**
 
 - **情境**：封装好的芯片放在一般环境中，封装材料会慢慢吸收空气中的水气。
 - **做法**：芯片依照对湿气的敏感程度分级，出货时用防潮袋加干燥剂真空包装。拆封后超过规定时间没用完，焊接前要先烘烤除湿。
@@ -83,9 +91,11 @@ description: "第 21 章　封装：让芯片能被使用"
 - **没做会怎样**：封装内部脱层甚至爆裂，这种现象被形象地称为「爆米花效应」。
 - **相关章节**：[第 23 章 最终测试与可靠性](/zh-CN/course/5-backend/23-final-test-and-reliability/)
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜磨薄的晶圆非常脆弱"}>
+<Callout type="default">
+
+**Know-how｜磨薄的晶圆非常脆弱**
 
 - **情境**：晶圆经过背面研磨后，可能只剩一百微米左右甚至更薄，像纸一样会弯曲。
 - **做法**：研磨前先在正面贴上保护胶膜或键合到承载晶圆上，之后的搬运也使用专用的机构支撑。
@@ -93,7 +103,7 @@ description: "第 21 章　封装：让芯片能被使用"
 - **没做会怎样**：晶圆破片，或是产生肉眼看不见的微小裂痕，等到芯片使用一段时间后才失效。
 - **相关章节**：[第 22 章 先进封装](/zh-CN/course/5-backend/22-advanced-packaging/)
 
-</BookNote>
+</Callout>
 
 
 ## 常见异常
@@ -120,5 +130,3 @@ description: "第 21 章　封装：让芯片能被使用"
 
 - Rao R. Tummala，《Fundamentals of Microsystems Packaging》
 - Peter Van Zant，《Microchip Fabrication》，封装相关章节
-
-<ChapterAttribution lang="zh-CN" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-CN/5-backend/21-packaging/README.md" />

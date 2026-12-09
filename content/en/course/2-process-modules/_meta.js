@@ -1,5 +1,4 @@
 export default {
-  "index": "Part introduction",
   "04-fab-modules": "04 The Seven Fab Modules",
   "05-lithography": "05 Lithography",
   "06-thin-films": "06 Thin Films",

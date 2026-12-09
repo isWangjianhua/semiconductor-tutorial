@@ -5,13 +5,15 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 
 # 第 17 章　良率與故障分析：找出晶片壞掉的原因
 
-<BookNote kind="journey" title={"晶圓位置"}>
+<Callout type="default">
+
+**晶圓位置**
 
 - 前一站：晶圓完成製程，並經過電性測試
 - **本章：分析良率，找出晶片壞掉的原因**
 - 下一站：把找到的原因回饋給製程，持續改善
 
-</BookNote>
+</Callout>
 
 
 ## 良率就是錢
@@ -31,14 +33,16 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 
 整體良率是這幾個階段相乘。例如 98% × 90% × 99%，整體良率大約只剩 87%。
 
-<BookNote kind="term" title={"名詞｜良率（Yield）"}>
+<Callout type="info">
+
+**名詞｜良率（Yield）**
 
 - **定義**：產出的好產品占全部產品的比例。
 - **現場用法**：「這批的 CP 良率掉到八成。」
 - **相關名詞**：晶圓良率、晶粒良率、最終測試良率、良率學習曲線
 - **常見混淆**：聽到「良率」一定要先確認是哪一種。晶圓良率 98% 和晶粒良率 98% 代表的意義完全不同。
 
-</BookNote>
+</Callout>
 
 
 ## 缺陷和晶粒大小
@@ -70,16 +74,20 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 
 *圖：常見的晶圓圖型態。藍色是好的晶粒，橘色是壞的晶粒。① 集中在中心 ② 環狀集中在邊緣 ③ 弧線狀的刮痕 ④ 每個曝光區的相同位置（白線是曝光區的邊界） ⑤ 群聚成一團 ⑥ 隨機散佈。*
 
-<BookNote kind="term" title={"名詞｜晶圓圖（Wafer Map）"}>
+<Callout type="info">
+
+**名詞｜晶圓圖（Wafer Map）**
 
 - **定義**：把晶圓上每一顆晶粒的測試結果，依照位置畫出來的分佈圖。
 - **現場用法**：「這片的 Map 有一條刮痕。」
 - **相關名詞**：Bin、晶圓測試、缺陷分佈圖
 - **常見混淆**：晶圓圖是電性測試的結果，缺陷分佈圖則是缺陷檢測的結果。把兩張圖疊起來比對，可以判斷哪些缺陷真的造成晶片失效。
 
-</BookNote>
+</Callout>
 
-<BookNote kind="practice" title={"Know-how｜每個曝光區都壞在同一個位置，先查光罩"}>
+<Callout type="default">
+
+**Know-how｜每個曝光區都壞在同一個位置，先查光罩**
 
 - **情境**：晶圓圖上的壞晶粒，在每一個曝光區裡都出現在相同的位置。
 - **做法**：優先檢查這一層使用的光罩，以及相關的曝光條件。
@@ -87,7 +95,7 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 - **沒做會怎樣**：如果把它當成一般的隨機缺陷，會花很多時間在錯誤的方向上，而有問題的光罩還會持續影響後面的晶圓。
 - **相關章節**：[第 5 章 微影](/zh-TW/course/2-process-modules/05-lithography/)
 
-</BookNote>
+</Callout>
 
 
 ## 共通性分析
@@ -96,7 +104,9 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 
 這種分析叫做**共通性分析**，靠的是工廠系統記錄下來的每片晶圓的完整履歷，見[第 24 章](/zh-TW/course/6-beyond-the-fab/24-fab-systems/)。
 
-<BookNote kind="practice" title={"Know-how｜先找共同點，再找原因"}>
+<Callout type="default">
+
+**Know-how｜先找共同點，再找原因**
 
 - **情境**：好幾批晶圓良率異常，但原因不明。
 - **做法**：把良率差的晶圓和良率正常的晶圓，逐站比對經過的機台、腔體、時間與材料，找出只有壞晶圓才有的共同點。
@@ -104,7 +114,7 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 - **沒做會怎樣**：調查漫無目標，問題持續影響更多晶圓。
 - **相關章節**：[第 7 章 蝕刻](/zh-TW/course/2-process-modules/07-etching/)
 
-</BookNote>
+</Callout>
 
 
 ## 故障分析：找到「兇手」
@@ -130,5 +140,3 @@ description: "第 17 章　良率與故障分析：找出晶片壞掉的原因"
 
 - Gary S. May、Costas J. Spanos，《Fundamentals of Semiconductor Manufacturing and Process Control》，良率相關章節
 - EDFAS／ASM International，《Microelectronics Failure Analysis Desk Reference》
-
-<ChapterAttribution lang="zh-TW" href="https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction/blob/c0a2b06f7a8112d36903ac687fa425dfa0b2fe26/zh-TW/4-yield-and-quality/17-yield-analysis/README.md" />
